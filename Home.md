@@ -4,4 +4,4 @@
 
 ## Use Case 9 -- "Private Group Chat"
 
-This use case allows the teacher to chat with students in the private group (classroom). For each teacher, the chat exists only in the private classroom. It must not exist on any other pages. The chat exists only when the teacher is online.
+This use case allows the teacher to chat with students in the private group (classroom). The chat exists only on the private classroom pages. It must not exist on any other pages. The chat exists only when the teacher is online.
