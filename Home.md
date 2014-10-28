@@ -1,6 +1,6 @@
 # Major Functionalities for Phase I Development
 
-<a href="https://raw.githubusercontent.com/alpha-social-club/alpha-social-development/master/images/Alpha-Social-Club-Use-Case-Diagram-Phase-1.png" target="_blank"></a>
+<a href="https://raw.githubusercontent.com/alpha-social-club/alpha-social-development/master/images/Alpha-Social-Club-Use-Case-Diagram-Phase-1.png" target="_blank"><img src="https://raw.githubusercontent.com/alpha-social-club/alpha-social-development/master/images/Alpha-Social-Club-Use-Case-Diagram-Phase-1.png" alt="Alfa Social Club Phase 1 - Use Case Diagram"></a>
 
 ## Use Case 9 -- "Private Group Chat"
 
