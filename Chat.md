@@ -22,10 +22,10 @@ A student must previously join the teacher's classroom. The teacher must be curr
 
 ## Subflows
 
-### S-1: Teacher Logs Out
+### *(S-1)* Teacher Logs Out
 
 ## Alternative Flows
-
-    None.
+None.
 
 ## Additional System Requirements
+None.
