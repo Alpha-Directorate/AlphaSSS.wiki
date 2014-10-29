@@ -16,13 +16,12 @@ A student must previously join the teacher's classroom. The teacher must be curr
 
 3. The teacher acts as the administrator of the chat in his/her own classroom chat room. Of course, the global website admin has the same privileges (capabilities) as the teacher.
 
-4. When the teacher goes offline [*(S-1)*](Chat#s-1-teacher-logs-out), the group chat terminates. 
+4. When the teacher goes offline, the group chat terminates. 
 
 5. The Use Case ends.
 
 ## Subflows
-
-### *(S-1)* Teacher Logs Out
+None.
 
 ## Alternative Flows
 None.
