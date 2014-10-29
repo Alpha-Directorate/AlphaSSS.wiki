@@ -2,7 +2,7 @@
 
 This use case allows any single teacher to chat with many students inside the chat room (classroom). The chat is used only on individual teacher classroom pages (i.e. private groups in BuddyPress), and on no other pages. There are no private (1-on-1) chat rooms anywhere on the site.
 
-# Flow of Events for *Chat* Use Case
+# Flow of Events for *Private Group Chat* Use Case
 
 ## Preconditions
 
