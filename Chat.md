@@ -10,9 +10,22 @@ A student must previously join the teacher's classroom. The teacher must be curr
 
 ## Main Flow
 
-1. The student starts this use case by clicking/tapping on a link leading to the teacher classroom.
+1. The student starts this use case by clicking/tapping on a link leading to the teacher's classroom.
 
 2. The student may participate in live online exchange of messages with other students and the teacher. This is a group chat. All messages are contained within this classroom chat room and not visible to anybody else who does not belong to the classroom.
 
-3. The teacher acts as the administrator of the chat in his/her own classroom chat room. Of course, the global website admin has the same privileges (capabilities, TODO: What privileges specifically?) as the teacher.
-4.	When the teacher goes offline (S-1), the group chat terminates, and the Use Case ends.
+3. The teacher acts as the administrator of the chat in his/her own classroom chat room. Of course, the global website admin has the same privileges (capabilities) as the teacher.
+
+4. When the teacher goes offline [*(S-1)*](Chat#S-1: Teacher Logs Out), the group chat terminates. 
+
+5. The Use Case ends.
+
+## Subflows
+
+### S-1: Teacher Logs Out
+
+## Alternative Flows
+
+    None.
+
+## Additional System Requirements
