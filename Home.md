@@ -10,6 +10,10 @@ In this case, we use invitation codes. Admin must manually assign a code that is
 
 This use case has been designed using the [Gravity Forms](http://www.gravityforms.com/) plugin with their [User Registration](http://www.gravityforms.com/add-ons/user-registration/) add-on, and integrated with [BuddyPress](https://buddypress.org/). In the near future, we will need to customize it with separate registration flows for Teachers vs. Students.
 
+## Use Case 3 -- "Browse Listings"
+
+This use case is satisfied using the simple off-the-shelf functionality of BuddyPress. In the future, it should be extended with additional functionality -- especially clever sorting of member profiles. But in the beginning, it's not immediately necessary.
+
 ## [Use Case 9 -- "Private Group Chat"](https://github.com/alpha-social-club/alpha-social-development/wiki/Chat)
 
 This use case allows a teacher to chat with students in a private group (classroom). The chat exists only on the classroom pages. It must not exist on any other pages. The chat is active only when the teacher is online.
