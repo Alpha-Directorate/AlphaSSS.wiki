@@ -38,8 +38,8 @@ None.
 
 2. A teacher should be able to moderate his own chat room. But he should not be permitted to moderate any other chat rooms. The system must make any such actions impossible.
 
-3. Any teacher "A" can enter any other teacher's "B" classroom. In this case, the teacher "A" assumes the role of the student in the classroom owned by the teacher "B". Note that the requirement 1. above (no overlaps) must always hold.
+3. Any teacher "A" can enter any other teacher's "B" classroom. In this case, the teacher "A" assumes the role of the student in the classroom owned by the teacher "B". Note that the requirement 1 above (no overlaps) must always hold.
 
 4. Students and the teacher inside a classroom can talk within the classroom only as a group. Nobody -- not even the teacher -- is allowed to open separate 1-to-1 or any other additional chat windows embedded within the main group classroom chat.
 
-5. Site admin can enter any live chatroom. Note that the requirement (1) above (no overlaps) still holds.
+5. Site admin can enter any live chatroom. Note that the requirement 1 above (no overlaps) still holds.
