@@ -8,7 +8,7 @@ In this case, we use invitation codes. Admin must manually assign a code that is
 
 ## Use Case 2 -- "Register"
 
-This use case has been designed using the excellent [Gravity Forms](http://www.gravityforms.com/) plugin with their [User Registration](http://www.gravityforms.com/add-ons/user-registration/) add-on and integrated with [BuddyPress](https://buddypress.org/). In the near future, we will need to customize it to have separate registration flows for Teachers vs. Students.
+This use case has been designed using the [Gravity Forms](http://www.gravityforms.com/) plugin with their [User Registration](http://www.gravityforms.com/add-ons/user-registration/) add-on, and integrated with [BuddyPress](https://buddypress.org/). In the near future, we will need to customize it with separate registration flows for Teachers vs. Students.
 
 ## [Use Case 9 -- "Private Group Chat"](https://github.com/alpha-social-club/alpha-social-development/wiki/Chat)
 
