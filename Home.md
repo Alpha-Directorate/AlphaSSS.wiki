@@ -6,6 +6,10 @@
 
 In this case, we use invitation codes. Admin must manually assign a code that is tracked by the system. This is not ideal. Most user-friendly solution would be to extend [Invite Anyone]( https://wordpress.org/plugins/invite-anyone/) plugin. Also see the issue [#2](https://github.com/alpha-social-club/alpha-social-development/issues/2).
 
+## Use Case 2 -- "Register"
+
+This use case has been designed using the excellent [Gravity Forms](http://www.gravityforms.com/) plugin with their [User Registration](http://www.gravityforms.com/add-ons/user-registration/) add-on and integrated with [BuddyPress](https://buddypress.org/). In the near future, we will need to customize it to have a separate registration flows for Teachers vs. Students.
+
 ## [Use Case 9 -- "Private Group Chat"](https://github.com/alpha-social-club/alpha-social-development/wiki/Chat)
 
-This use case allows the teacher to chat with students in the private group (classroom). The chat exists only on the private classroom pages. It must not exist on any other pages. The chat exists only when the teacher is online.
+This use case allows a teacher to chat with students in a private group (classroom). The chat exists only on the classroom pages. It must not exist on any other pages. The chat is active only when the teacher is online.
