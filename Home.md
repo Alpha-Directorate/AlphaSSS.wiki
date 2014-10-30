@@ -12,7 +12,7 @@ This use case has been designed using the [Gravity Forms](http://www.gravityform
 
 ## Use Case 3 -- "Browse Listings"
 
-This use case is satisfied using the simple off-the-shelf functionality of BuddyPress. In the future, it should be extended with additional functionality -- especially clever sorting of member profiles. But in the beginning, it's not immediately necessary.
+This use case is satisfied using the simple off-the-shelf functionality of BuddyPress. In the future, it should be extended with additional functionality -- especially clever sorting of member listings. But in the beginning, it's not necessary.
 
 ## [Use Case 9 -- "Private Group Chat"](https://github.com/alpha-social-club/alpha-social-development/wiki/Chat)
 
