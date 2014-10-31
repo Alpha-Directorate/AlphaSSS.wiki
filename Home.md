@@ -30,6 +30,10 @@ This use case is only relevant to searching member profiles. Many great plugins 
 
 Oh... this is just the plain vanilla, out-of-the-box functionality which existed in WordPress since its very inception. Long live [Matt Mullenweg](http://ma.tt/), the super-stud and my hero!
 
+## Use Case 8 -- *Participate in Forum*
+
+The forum functionality is provided by [bbPress](https://bbpress.org/). There is one general forum, and every Teacher owns his/her private group thanks to [bbP Private Groups](https://wordpress.org/plugins/bbp-private-groups/) plugin. And private forum groups are related to UC 9 below.
+
 ## [Use Case 9 -- *Private Group Chat*](https://github.com/alpha-social-club/alpha-social-development/wiki/Chat)
 
 This use case allows a teacher to chat with students in a private group (classroom). The chat exists only on the classroom pages. It must not exist on any other pages. The chat is active only when the teacher is online.
