@@ -22,6 +22,10 @@ This functionality is kindly provided by the BuddyPress/WordPress combo. It woul
 
 This is provided by Gravity Forms and BuddyPress. However, need to verify that GF and BP play nicely together. In the future, different forms will be required for editing Teacher/Student profiles. See Use Case 2.
 
+## Use Case 6 -- *Search*
+
+This use case is only relevant to searching member profiles. Many great plugins are available. Currently, using [BP Profile Search](https://wordpress.org/plugins/bp-profile-search/). Related to this UC, see Use Case 3.
+
 ## [Use Case 9 -- *Private Group Chat*](https://github.com/alpha-social-club/alpha-social-development/wiki/Chat)
 
 This use case allows a teacher to chat with students in a private group (classroom). The chat exists only on the classroom pages. It must not exist on any other pages. The chat is active only when the teacher is online.
