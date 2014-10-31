@@ -1,6 +1,8 @@
 # Use Case Diagram with Summaries
 
-<a href="https://raw.githubusercontent.com/alpha-social-club/alpha-social-development/master/images/Alpha-Social-Club-Use-Case-Diagram-Phase-1.png" target="_blank"><img src="https://raw.githubusercontent.com/alpha-social-club/alpha-social-development/master/images/Alpha-Social-Club-Use-Case-Diagram-Phase-1.png" alt="Alfa Social Club Phase 1 - Use Case Diagram"></a>
+<a href="https://raw.githubusercontent.com/wiki/alpha-social-club/alpha-social-development/images/Alpha-Social-Club-Use-Case-Diagram-Phase-1.png" target="_blank"><img src="https://raw.githubusercontent.com/wiki/alpha-social-club/alpha-social-development/images/Alpha-Social-Club-Use-Case-Diagram-Phase-1.png" alt="Alfa Social Club Phase 1 - Use Case Diagram"></a>
+
+
 
 ## Use Case 1 -- *Invite Someone*
 
