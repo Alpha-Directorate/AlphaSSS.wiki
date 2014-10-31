@@ -24,7 +24,11 @@ This is provided by Gravity Forms and BuddyPress. However, need to verify that G
 
 ## Use Case 6 -- *Search*
 
-This use case is only relevant to searching member profiles. Many great plugins are available. Currently, using [BP Profile Search](https://wordpress.org/plugins/bp-profile-search/). Related to this UC, see Use Case 3.
+This use case is only relevant to searching member profiles. Many great plugins are available, and can be further extended if needed. Currently, using [BP Profile Search](https://wordpress.org/plugins/bp-profile-search/). Related to this UC, see Use Case 3.
+
+## Use Case 7 -- *Comment in Blog*
+
+Oh... this is just the plain vanilla, out-of-the-box functionality which existed in WordPress since its very inception. Long live [Matt Mullenweg](http://ma.tt/), the super-stud and my hero!
 
 ## [Use Case 9 -- *Private Group Chat*](https://github.com/alpha-social-club/alpha-social-development/wiki/Chat)
 
