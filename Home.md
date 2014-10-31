@@ -2,18 +2,22 @@
 
 <a href="https://raw.githubusercontent.com/alpha-social-club/alpha-social-development/master/images/Alpha-Social-Club-Use-Case-Diagram-Phase-1.png" target="_blank"><img src="https://raw.githubusercontent.com/alpha-social-club/alpha-social-development/master/images/Alpha-Social-Club-Use-Case-Diagram-Phase-1.png" alt="Alfa Social Club Phase 1 - Use Case Diagram"></a>
 
-## Use Case 1 -- "Invite Someone"
+## Use Case 1 -- *Invite Someone*
 
 In this case, we use invitation codes. Admin must manually assign a code that is tracked by the system. This is not ideal. Most user-friendly solution would be to extend [Invite Anyone]( https://wordpress.org/plugins/invite-anyone/) plugin. Also see the issue [#2](https://github.com/alpha-social-club/alpha-social-development/issues/2).
 
-## Use Case 2 -- "Register"
+## Use Case 2 -- *Register*
 
 This use case has been designed using the [Gravity Forms](http://www.gravityforms.com/) plugin with their [User Registration](http://www.gravityforms.com/add-ons/user-registration/) add-on, and integrated with [BuddyPress](https://buddypress.org/). In the near future, we will need to customize it with separate registration flows for Teachers vs. Students.
 
-## Use Case 3 -- "Browse Listings"
+## Use Case 3 -- *Browse Listings*
 
-This use case is satisfied using the off-the-shelf functionality of BuddyPress. In the future, it should be extended with additional functionality -- especially clever sorting of member listings. But in the beginning, it's not necessary.
+This use case is satisfied using the off-the-shelf functionality of BuddyPress. In the future, it should be extended with additional feaures -- especially clever sorting of member listings. But in the beginning, it's not necessary.
 
-## [Use Case 9 -- "Private Group Chat"](https://github.com/alpha-social-club/alpha-social-development/wiki/Chat)
+## Use Case 4 -- *Log In/Out*
+
+This functionality is kindly provided by the BuddyPress/WordPress combo. It would be cool to customize the appearance of the login form though. Perhaps there is a plugin... I haven't looked for it yet.
+
+## [Use Case 9 -- *Private Group Chat*](https://github.com/alpha-social-club/alpha-social-development/wiki/Chat)
 
 This use case allows a teacher to chat with students in a private group (classroom). The chat exists only on the classroom pages. It must not exist on any other pages. The chat is active only when the teacher is online.
