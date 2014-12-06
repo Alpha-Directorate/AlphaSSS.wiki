@@ -2,7 +2,7 @@
 
 ## Preconditions
 
-* <code id="9.1">9.1</code> A student must have previously joined the teacher's classroom. The teacher must be presently logged-in to the site for the chat to be open and available.
+* <span id="9.1">`9.1`</span> A student must have previously joined the teacher's classroom. The teacher must be presently logged-in to the site for the chat to be open and available.
 
 ## Main Flow
 
@@ -16,7 +16,7 @@
 
 * <code id="9.6">9.6</code> Naturally, the site administrator has the same role (capabilities) as the pilot for any circle and any lounge chat.
 
-* <code id="9.7">9.7</code> When the pilot goes offline, the lounge chat terminates (S-XXX), and the Use Case ends.
+* <span id="9.7">`9.7`</span> When the pilot goes offline, the lounge chat terminates (S-XXX), and the Use Case ends.
 
 ## Subflows
 ### *(S-1)* The teacher goes offline.
