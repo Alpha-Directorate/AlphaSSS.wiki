@@ -2,19 +2,19 @@
 
 ## Preconditions
 
-* <span id="9.1">`9.1`</span> A student must have previously joined the teacher's classroom. The teacher must be presently logged-in to the site for the chat to be open and available.
+* <a name="9.1"></a>`9.1`</span> A student must have previously joined the teacher's classroom. The teacher must be presently logged-in to the site for the chat to be open and available.
 
 ## Main Flow
 
-* <code id="9.2">9.2</code> (TODO – this req. is flawed!) This use begins when the pilot is detected logged-in and online. When this happens, the chat UI (user interface) elements become available to other members.
+* <a name="9.2"></a>`9.2` (TODO – this req. is flawed!) This use begins when the pilot is detected logged-in and online. When this happens, the chat UI (user interface) elements become available to other members.
 
-* <code id="9.3">9.3</code> A member enters the pilot's lounge by clicking/tapping on a link or a button. (S-XXX, member is not in the circle, redirection)
+* <a name="9.3"></a>`9.3` A member enters the pilot's lounge by clicking/tapping on a link or a button. (S-XXX, member is not in the circle, redirection)
 
-* <code id="9.4">9.4</code> With members who are currently in the lounge chat, the members and the pilot may participate in real-time exchange of text messages. This is a group chat. 
+* <a name="9.4"></a>`9.4` With members who are currently in the lounge chat, the members and the pilot may participate in real-time exchange of text messages. This is a group chat. 
 
-* <code id="9.5">9.5</code> The pilot acts in the role of the administrator of the lounge chat, but only within his/her own circle.
+* <a name="9.5"></a>`9.5` The pilot acts in the role of the administrator of the lounge chat, but only within his/her own circle.
 
-* <code id="9.6">9.6</code> Naturally, the site administrator has the same role (capabilities) as the pilot for any circle and any lounge chat.
+* <a name="9.6"></a>`9.6` Naturally, the site administrator has the same role (capabilities) as the pilot for any circle and any lounge chat.
 
 * <a name="9.7"></a>`9.7` When the pilot goes offline, the lounge chat terminates (S-XXX), and the Use Case ends.
 
