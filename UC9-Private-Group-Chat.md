@@ -16,7 +16,7 @@
 
 * <code id="9.6">9.6</code> Naturally, the site administrator has the same role (capabilities) as the pilot for any circle and any lounge chat.
 
-* <span id="9.7">`9.7`</span> When the pilot goes offline, the lounge chat terminates (S-XXX), and the Use Case ends.
+* <a name="9.7"></a>`9.7` When the pilot goes offline, the lounge chat terminates (S-XXX), and the Use Case ends.
 
 ## Subflows
 ### *(S-1)* The teacher goes offline.
