@@ -2,7 +2,7 @@
 
 ## Preconditions
 
-* <a name="9.1"></a>`9.1`</span> A student must have previously joined the teacher's classroom. The teacher must be presently logged-in to the site for the chat to be open and available.
+* <a name="9.1"></a>`9.1` A member must belong to the pilot's private group—further referred to as the pilot's *circle*—for this use case to begin. (*S-XXX*, member is not in the circle, redirection)
 
 ## Main Flow
 
