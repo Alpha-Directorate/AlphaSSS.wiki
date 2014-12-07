@@ -6,7 +6,7 @@
 
 ## Main Flow
 
-* <a name="9.2"></a>`9.2` This use begins when the pilot's presence online is detected *[(S-2)](https://github.com/alpha-social-club/alpha-social-development/wiki/UC9-Private-Group-Chat#s-2-attempt-to-enter-lounge-when-the-teacher-is-offline)*. When this happens, the lounge (the chat room) is created and the user interface elements become available to other members.
+* <a name="9.2"></a>`9.2` This use begins when the pilot's presence online is detected *[(S-2)](https://github.com/alpha-social-club/alpha-social-development/wiki/UC9-Private-Group-Chat#s-2-attempt-to-enter-lounge-when-the-pilot-is-offline)*. When this happens, the lounge (the chat room) is created and the user interface elements become available to other members.
 
 * <a name="9.3"></a>`9.3` A member enters the pilot's lounge by clicking/tapping on a link or a button *[(S-3)](https://github.com/alpha-social-club/alpha-social-development/wiki/UC9-Private-Group-Chat#s-3-member-who-is-not-in-the-pilots-circle-attempts-to-enter-hisher-lounge)*.
 
@@ -16,7 +16,7 @@
 
 * <a name="9.6"></a>`9.6` Naturally, the site administrator has the highest role (capabilities) to administer and moderate all circles and all lounges.
 
-* <a name="9.7"></a>`9.7` When the pilot goes offline, the lounge terminates *[(S-1)](https://github.com/alpha-social-club/alpha-social-development/wiki/UC9-Private-Group-Chat#s-1-the-teacher-goes-offline)*. The use case ends.
+* <a name="9.7"></a>`9.7` When the pilot goes offline, the lounge terminates *[(S-1)](https://github.com/alpha-social-club/alpha-social-development/wiki/UC9-Private-Group-Chat#s-1-the-pilot-goes-offline)*. The use case ends.
 
 ## Subflows
 
