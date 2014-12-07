@@ -6,40 +6,52 @@
 
 ## Main Flow
 
-* <a name="9.2"></a>`9.2` (TODO – this req. is flawed!) This use begins when the pilot is detected logged-in and online. When this happens, the chat UI (user interface) elements become available to other members.
+* <a name="9.2"></a>`9.2` This use begins when the pilot's presence online is detected *[(S-2)](https://github.com/alpha-social-club/alpha-social-development/wiki/UC9-Private-Group-Chat#s-2-attempt-to-enter-lounge-when-the-teacher-is-offline)*. When this happens, the lounge (the chat room) is created and the user interface elements become available to other members.
 
 * <a name="9.3"></a>`9.3` A member enters the pilot's lounge by clicking/tapping on a link or a button. (S-XXX, member is not in the circle, redirection)
 
-* <a name="9.4"></a>`9.4` With members who are currently in the lounge chat, the members and the pilot may participate in real-time exchange of text messages. This is a group chat. 
+* <a name="9.4"></a>`9.4` The members and the pilot may participate in real-time exchange of text messages with all members who are currently inside the lounge chat. Note the * lounge room* is the word used for the *chat room*.
 
-* <a name="9.5"></a>`9.5` The pilot acts in the role of the administrator of the lounge chat, but only within his/her own circle.
+* <a name="9.5"></a>`9.5` The pilot acts in the role of the administrator of the lounge, but only within his/her own circle. In other words, if the pilot enters some other pilot's lounge (*S-XXX*, member is not in the circle, redirection), he/she can do so only as a regular member.
 
-* <a name="9.6"></a>`9.6` Naturally, the site administrator has the same role (capabilities) as the pilot for any circle and any lounge chat.
+* <a name="9.6"></a>`9.6` Naturally, the site administrator has the highest role (capabilities) to administer and moderate all circles and all lounges.
 
-* <a name="9.7"></a>`9.7` When the pilot goes offline, the lounge chat terminates (S-XXX), and the Use Case ends.
+* <a name="9.7"></a>`9.7` When the pilot goes offline, the lounge terminates *[(S-1)](https://github.com/alpha-social-club/alpha-social-development/wiki/UC9-Private-Group-Chat#s-1-the-teacher-goes-offline)*. The use case ends.
 
 ## Subflows
-### *(S-1)* The teacher goes offline.
 
-1. When the teacher goes offline (logs out of the site) and there are any students present inside the chat room, a message (e.g. via AJAX popup) is immediately displayed to the students that the teacher has left the room and the chatroom is now closed.
+### *(S-1)* The pilot goes offline.
 
-2. The chat window becomes non-responsive to any new user inputs, and the student clicks the button (or closes the window). The use case ends.
+* <a name="9.8"></a>`9.8` When the pilot goes offline, and if there are any members present inside the lounge room, a message (e.g. via AJAX popup) is immediately displayed to the members that the pilot has left the room and that the lounge room is now closed.
 
-### *(S-2)* Attempt to enter classroom when the teacher is offline.
+* <a name="9.9"></a>`9.9` The lounge room window becomes non-responsive to any new user inputs, and the member can now click a button to close the window or leave this page. The use case ends.
 
-1. Through some user interface mechanism, the system must disallow any member to enter the classroom if the teacher-owner of this classroom is offline. (Essentially, the door to this classroom is locked, therefore it cannot be entered.)
+### *(S-2)* Attempt to enter lounge when the pilot is offline.
+
+* <a name="9.10"></a>`9.10` Using some UI indication (e.g. grayed-out, inactive button state), the system must prevent any member(s) from entering the lounge if the pilot-owner of this lounge is offline. (Essentially, the door to this lounge is locked, therefore it must not be entered.)
+
+### *(S-3)* Member, who is not in the pilot's circle, attempts to enter his/her lounge.
+
+* <a name="9.16"></a>`9.16` A member cannot enter the pilot's lounge room unless he has been previously accepted into the pilot's circle (TODO, reference to a place where the "pilot's circle acceptance" is explained).
+
+* <a name="9.17"></a>`9.17` In this case, the member is either redirected to a different page or presented with an AJAX popup (be user-friendly, minimize friction, don't disrupt the flow) informing him/her that first the pilot needs to accept him/her into the circle (TODO, reference to a place where the "pilot's circle acceptance" is explained).
 
 ## Alternative Flows
 None.
 
 ## Additional System Requirements and Constraints
 
-1. Within the AlphaSocial.Club (ASC) site, all the live chat rooms must be non-overlapping. In other words, any one member (teacher or student) can exist in one and only one room at any point of time.
 
-2. A teacher should be able to moderate his own chat room. But he should not be permitted to moderate any other chat rooms. The system must make any such actions impossible.
+* <a name="9.13"></a>`9.13` The ASC (Alpha Social Club) system shall use iFlyChat plugin. Even though the requirements below are quite generic, this section addresses the default behavior of iFlyChat in particular to ensure that it satisfies the ASC's specific needs.
 
-3. Any teacher "A" can enter any other teacher's "B" classroom. In this case, the teacher "A" assumes the role of the student in the classroom owned by the teacher "B". Note that the requirement 1 above (no overlaps) must always hold.
+* <a name="9.11"></a>`9.11` Within the entire ASC site, all the lounge rooms must be *non-overlapping*. It means that any one member, including any pilot, can exist in one and only one room at any point in time.
 
-4. Students and the teacher inside a classroom can talk within the classroom only as a group. Nobody -- not even the teacher -- is allowed to open separate 1-to-1 or any other additional chat windows embedded within the main group classroom chat.
+* <a name="9.12"></a>`9.12` A pilot must be able to moderate his own lounge room. But he/she must *not* be permitted to moderate any other lounge rooms. The system must ensure any such actions are impossible. Also, see [`9.5`](https://github.com/alpha-social-club/alpha-social-development/wiki/UC9-Private-Group-Chat#9.5).
 
-5. Site admin can enter any live chatroom. Note that the requirement 1 above (no overlaps) still holds.
+* <a name="9.14"></a>`9.14` All members and the pilot inside a lounge room can exchange text messages only within its circle and nowhere else. Nobody -- not even the administrator -- is permitted to open a separate 1-to-1 or any other additional lounge room window(s) embedded within the pilot's circle (group). <sup>1</sup>
+
+* <a name="9.15"></a>`9.15` Site admin can enter any live lounge room. Note that the requirement [`9.11`](https://github.com/alpha-social-club/alpha-social-development/wiki/UC9-Private-Group-Chat#9.11) above still holds.
+
+------
+
+1) The requirement [`9.14`](https://github.com/alpha-social-club/alpha-social-development/wiki/UC9-Private-Group-Chat#9.14) may be changed for some future ASC release. For now, I need to place the above restriction for the first release of the system. But as the site evolves, we might require more flexibility.
