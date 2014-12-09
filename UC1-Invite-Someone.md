@@ -23,9 +23,9 @@ None.
 
 ## Additional System Requirements
 
-* <a name="1.4"></a>`1.4` Invitation code strings should be as simple as possible. (A high-level of security is *not* a requirement in this case).
-* Length: 4-characters long.
-* Random combination of characters: 0-9, A-Z
+* <a name="1.4"></a>`1.4` (Note a high-level of security is *not* a requirement in this case.) Invitation code strings should be as simple as possible:
+ * Length: 4-characters long.
+ * Random combination of characters: 0-9, A-Z
 * The UI should display any letters in the codes as capitals. (Case-insensitive on validation, TODO – reference to Registration use case.)
 * <a name="1.5"></a>`1.5` A member can generate one code at a time for each click on a button. There are no restrictions on how many codes can a member generate in any single session. However, there will be no bulk generation functionality, whereas a set of multiple invitation codes are generated with each single click.
 * <a name="1.6"></a>`1.6` Each invitation code shall be unique. If it is generated and displayed to the member once, it must be invalidated and never used again for this, or for any other, member.
@@ -37,10 +37,11 @@ None.
 
 ##Notes
 
-The following is based on my quick research. *These are not requirements, just semi-random notes.*
+The following is based on my quick research. *These are not requirements, just notes.*
 The information might be useful for some additional background while brainstorming, designing and implementing this use case.
+
 1. [Easy Invitation Codes]( https://wordpress.org/plugins/baw-invitation-codes/) plugin. It is no longer maintained by the developer. Therefore, it should not be relied upon for the purpose of our project. However, the code might be useful to help expand or brainstorm on the ideas contained within.
-1. [CM Invitation codes]( https://www.cminds.com/cmdownloads/cm-invitation-codes/) I know nothing about this site or its author. It could be useful and fantastic, or it could be nothing, or it could be dangerous. Better exercise caution when downloading.
-1. [Viral Invites]( http://pluginferno.com/products/viral-invites/) Looks quite interesting. The plugin is not free, but we can purchase it if there it might be useful for us. If it is useless, then the [refund policy]( http://pluginferno.com/about/) is perfectly fine.
+1. [CM Invitation codes]( https://www.cminds.com/cmdownloads/cm-invitation-codes/). I know nothing about this site or its author. It could be useful and fantastic, or it could be nothing, or it could be dangerous. Better exercise caution when downloading.
+1. [Viral Invites]( http://pluginferno.com/products/viral-invites/). Looks quite interesting. The plugin is not free, but we can purchase it if there it might be useful for us. If it is useless, then the [refund policy]( http://pluginferno.com/about/) is perfectly fine.
 1. [Invitation codes combinations number](http://math.stackexchange.com/questions/605450/using-the-english-alphabet-a-z-and-digits-0-9-how-many-combinations-are-possibl). The the lazy ones (like me), here's the math how to calculate the number of unique invitation codes.
-1. [Example of tabular UI at 1:15]( https://www.youtube.com/watch?v=u6_zl1nj3cs) The plugin Pie Register is not much useful for us for the purpose of this use case. But they are using invitation codes, and the UI presentation looks good – for inspiration.
+1. [Example of tabular UI at 1:15]( https://www.youtube.com/watch?v=u6_zl1nj3cs). The plugin Pie Register is not much useful for us for the purpose of this use case. But they are using invitation codes, and the UI presentation looks good – for inspiration.
