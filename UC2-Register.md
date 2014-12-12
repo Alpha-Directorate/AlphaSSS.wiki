@@ -2,7 +2,7 @@
 
 ## Brief Description
 
-The use case is started by a non-member. It allows the non-member to become a new member by collecting minimum amount of information: invitation code, nickname and password.
+The use case is started by a non-member. It allows him/her to become a new member by providing only a minimum amount of information: invitation code, nickname and password.
 
 ## Preconditions
 
