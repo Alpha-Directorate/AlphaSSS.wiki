@@ -14,7 +14,7 @@ None.
 
 * <a name="2.2"></a>`2.2` The user enters and submits the invitation code into a text field (see mockup below).
 
-TODO – insert mockup here.
+![Mockup for UC2-Register: Invitation code submit](images/UC2-Register-Step-1.png)
 
 * <a name="2.3"></a>`2.3` If the code is valid *[(E-1)]()* (TODO-link), the non-member continues to the second and final step in the registration flow.
 
