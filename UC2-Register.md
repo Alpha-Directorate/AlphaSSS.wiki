@@ -1,0 +1,51 @@
+# Flow of Events for *Register* Use Case 2
+
+## Brief Description
+
+The use case is started by a non-member. It allows the non-member to become a new member by collecting minimum amount of information: invitation code, nickname and password.
+
+## Preconditions
+
+None.
+
+## Main Flow
+
+* <a name="2.1"></a>`2.1` The use case begins when a non-member navigates to the first page/screen of the registration flow where he/she can enter the invitation code. This first step is mandatory, and the system must not allow the non-member to bypass this page/screen.
+
+* <a name="2.2"></a>`2.2` The user enters and submits the invitation code into a text field (see mockup below).
+
+TODO – insert mockup here.
+
+* <a name="2.3"></a>`2.3` If the code is valid *[(E-1)]()* (TODO-link), the non-member continues to the second and final step in the registration flow.
+
+* <a name="2.4"></a>`2.4` The user enters and submits the nickname and the password, twice, into text fields (see mockup below).
+
+TODO – insert mockup here.
+
+* <a name="2.5"></a>`2.5` On the next page, the member registration is confirmed and the nickname and password is displayed as a confirmation (see mockup below).
+
+TODO – insert mockup here.
+
+* <a name="2.6"></a>`2.6` The member is now registered, this use case ends. Note the member is not logged in at this time. (TODO link to use case login/out and link).
+
+## Subflows
+
+None.
+
+## Alternative Flows
+
+### E-1. Invitation code validation fails.
+
+### E-2. Nickname validation fails.
+
+### E-3. Password validation fails.
+
+## Additional System Requirements
+
+* <a name="2.7"></a>`2.7`  Use the Gravity Forms with (TODO addon name) to design and implement this use case. (The plugin is simple to use, easy to extend with extensive API allowing for almost any kind of customization.)
+
+##Notes
+
+*This section does not constitute any more requirements, just a variety of notes and comments.* The information might be useful for additional background, reminders brainstorming, designing and implementing the use case.
+
+1. TODO Password recovery. Must be done without collecting email -- which is considered private personal information. One inspiration that comes to my mind is the concept of "the secret keeper" in Harry Potter books. This needs further elaboration.
