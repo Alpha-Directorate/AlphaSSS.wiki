@@ -16,11 +16,11 @@ None.
 
 ![Mockup for UC2-Register: Invitation code submit](images/UC2-Register-Step-1.png)
 
-* <a name="2.3"></a>`2.3` If the code is valid *[(E-1)]()* (TODO-link), the non-member continues to the second and final step in the registration flow.
+* <a name="2.3"></a>`2.3` If the code is valid *[(E-1)](https://github.com/alpha-social-club/alpha-social-development/wiki/UC2-Register#e-1-invitation-code-validation-fails)*, the non-member continues to the second and final step in the registration flow.
 
 * <a name="2.4"></a>`2.4` The user enters and submits the nickname and the password, twice, into text fields (see mockup below).
 
-TODO – insert mockup here.
+![Mockup for UC2-Register: Nickname and Password submit](images/UC2-Register-Step-2.png)
 
 * <a name="2.5"></a>`2.5` On the next page, the member registration is confirmed and the nickname and password is displayed as a confirmation (see mockup below).
 
