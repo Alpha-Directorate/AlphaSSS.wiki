@@ -6,19 +6,19 @@ The use case is started by a non-member. It allows him/her to become a new membe
 
 ## Preconditions
 
-TODO. This use case should probably be unavailable to Members who are currently logged-in. What about a member who are not logged in but the system recognizes a cookie?
+This use case can be started by any user who is *not* currently logged in. See the *[UC4 - Log In/Out]()* (TODO link).
 
 ## Main Flow
 
 * <a name="2.1"></a>`2.1` The use case begins when a non-member navigates to the first page/screen of the registration flow where he/she can enter the invitation code. This first step is mandatory, and the system must not allow the non-member to bypass this page/screen.
 
-* <a name="2.2"></a>`2.2` The user enters and submits the invitation code into a text field (see mockup below).
+* <a name="2.2"></a>`2.2` The user enters and submits the invitation code into a text field (see the mockup below).
 
 ![Mockup for UC2-Register: Invitation code submit](images/UC2-Register-Step-1.png)
 
 * <a name="2.3"></a>`2.3` If the code is valid *[(E-1)](#e-1-invitation-code-validation-fails)*, the non-member continues to the second and final step in the registration flow.
 
-* <a name="2.4"></a>`2.4` The user enters and submits the nickname and the password -- the password must be submitted into  -- into text fields (see mockup below). (TODO link to validation, *E-2, E-3*)
+* <a name="2.4"></a>`2.4` The user enters and submits the nickname and the password -- the password must be submitted twice. (see the mockup below) *[(E-2)](#e-2-nickname-validation-fails)*, *[(E-3)](#e-3-password-validation-fails)*.
 
 ![Mockup for UC2-Register: Nickname and Password submit](images/UC2-Register-Step-2.png)
 
@@ -26,7 +26,7 @@ TODO. This use case should probably be unavailable to Members who are currently 
 
 ![Mockup for UC2-Register: Confirmation](images/UC2-Register-Confirmation.png)
 
-* <a name="2.6"></a>`2.6` The member is now registered, this use case ends. Note the member is not logged in at this time. (TODO link to [UC-4 Log In/Out]()).
+* <a name="2.6"></a>`2.6` The member is now registered, and the use case ends. However, the member is *not* logged in at the end of this use case. (TODO link to [UC4 - Log In/Out]()).
 
 ## Subflows
 
