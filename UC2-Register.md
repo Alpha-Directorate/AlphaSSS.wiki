@@ -14,21 +14,21 @@ This use case can be started by any user who is *not* currently logged in. See t
 
 * <a name="2.2"></a>`2.2` The user enters and submits the invitation code into a text field (see the mockup below).
 
-![Mockup for UC2-Register: Invitation code submit](images/UC2-Register-Step-1.png)
+![Mockup for UC2-Register: Invitation code submit](images/UC2-Register-Step-1.png)<br>
 **An example mockup of the registration first step.**
 
 * <a name="2.3"></a>`2.3` If the code is valid *[(E-1)](#e-1-invitation-code-validation-fails)*, the non-member continues to the second and final step in the registration flow.
 
 * <a name="2.4"></a>`2.4` The user enters and submits the nickname and the password -- the password must be submitted twice (see the mockup below).
 
-![Mockup for UC2-Register: Nickname and Password submit](images/UC2-Register-Step-2.png)
+![Mockup for UC2-Register: Nickname and Password submit](images/UC2-Register-Step-2.png)<br>
 **An example mockup of the registration second step.**
 
 * <a name="2.11"></a>`2.11` If the nickname and the password are valid *[(E-2)](#e-2-nickname-validation-fails)*, *[(E-3)](#e-3-password-validation-fails)*, the non-member continues to the confirmation page/screen. 
 
 * <a name="2.5"></a>`2.5` On the next page/screen, the member registration is confirmed and both the nickname and password are displayed (see the mockup below).
 
-![Mockup for UC2-Register: Confirmation](images/UC2-Register-Confirmation.png)
+![Mockup for UC2-Register: Confirmation](images/UC2-Register-Confirmation.png)<br>
 **An example mockup of the registration confirmation.**
 
 * <a name="2.6"></a>`2.6` The member is now registered, and the use case ends. However, the member is *not* logged in at the end of this use case. (TODO link to [UC4 - Log In/Out]()).
@@ -41,7 +41,7 @@ None.
 
 ### E-1. Invitation code validation fails.
 
-* <a name="2.8"></a>`2.8` The invitation code is invalid if:
+* <a name="2.8"></a>`2.8` The invitation code is *invalid* if:
 
   1. The field is empty or includes only space character(s).
     * Error message: "Please enter a valid invitation code. If you don't have one, just ask for it."
