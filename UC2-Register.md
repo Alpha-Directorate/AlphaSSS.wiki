@@ -39,17 +39,26 @@ None.
 * <a name="2.8"></a>`2.8` The invitation code is invalid if:
 
   1. The field is empty or includes only space character(s).
-    * Error message: "Please input a valid invitation code. If you don't have one, just ask for it."
+    * Error message: "Please enter a valid invitation code. If you don't have one, just ask for it."
 
-  1. The code does not match any existing codes in our database:
+  1. The code does not match any existing codes in the database:
     * Error message: "This is not a valid inviation code. If you don't have one, just ask for it."
 
   1. The time elapsed since the code has been generated has exceeded a predefined time limit. (TODO link) *[UC1 Invite Someone]()*
-    * Error message: "This code has expired and is no longer valid. Please request a new invitation code."
+    * Error message: "This code has expired and is no longer valid. Please request a fresh invitation code."
 
 ### E-2. Nickname validation fails.
 
-TODO
+* <a name="2.9"></a>`2.9` The nickname is invalid if:
+
+  1. The field is empty or includes only space character(s).
+    * Error message: "Please choose your nickname."
+
+  1. The nickname contains any characters *other* than: case-insensitive letters (a-z), numbers (0-9), dashes (-), underscores (_), apostrophes ('), and periods (.)
+    * Error message: "You can use only the following characters: letters (a-z), numbers (0-9), dashes (-), underscores (_), apostrophes ('), and periods (.). Try again please."
+
+  1. The nickname already exists in the database.
+    * Error message: "This nickname is already taken. Please choose another one."
 
 ### E-3. Password validation fails.
 
