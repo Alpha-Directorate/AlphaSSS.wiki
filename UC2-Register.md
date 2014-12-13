@@ -6,7 +6,7 @@ The use case is started by a non-member. It allows him/her to become a new membe
 
 ## Preconditions
 
-None.
+TODO. This use case should probably be unavailable to Members who are currently logged-in. What about a member who are not logged in but the system recognizes a cookie?
 
 ## Main Flow
 
@@ -26,7 +26,7 @@ None.
 
 ![Mockup for UC2-Register: Confirmation](images/UC2-Register-Confirmation.png)
 
-* <a name="2.6"></a>`2.6` The member is now registered, this use case ends. Note the member is not logged in at this time. (TODO link to use case login/out).
+* <a name="2.6"></a>`2.6` The member is now registered, this use case ends. Note the member is not logged in at this time. (TODO link to [UC-4 Log In/Out]()).
 
 ## Subflows
 
@@ -36,9 +36,24 @@ None.
 
 ### E-1. Invitation code validation fails.
 
+* <a name="2.8"></a>`2.8` The invitation code is invalid if:
+
+ 1. The field is empty or includes only space character(s).
+  * Error message: "Please input a valid invitation code. If you don't have one, just ask for it."
+
+ 1. The code does not match any existing codes in our database:
+  * Error message: "This is not a valid inviation code. If you don't have one, just ask for it."
+
+ 1. The time elapsed since the code has been generated has exceeded a predefined time limit. (TODO link) *[UC1 Invite Someone]()*
+  * Error message: "This code has expired and is no longer valid. Please request a new invitation code."
+
 ### E-2. Nickname validation fails.
 
+TODO
+
 ### E-3. Password validation fails.
+
+TODO
 
 ## Additional System Requirements
 
