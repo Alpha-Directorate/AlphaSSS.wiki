@@ -26,7 +26,7 @@ None.
 
 ![Mockup for UC2-Register: Confirmation](images/UC2-Register-Confirmation.png)
 
-* <a name="2.6"></a>`2.6` The member is now registered, this use case ends. Note the member is not logged in at this time. (TODO link to use case login/out and link).
+* <a name="2.6"></a>`2.6` The member is now registered, this use case ends. Note the member is not logged in at this time. (TODO link to use case login/out).
 
 ## Subflows
 
@@ -42,10 +42,10 @@ None.
 
 ## Additional System Requirements
 
-* <a name="2.7"></a>`2.7`  Use the Gravity Forms with (TODO addon name) to design and implement this use case. (The plugin is simple to use, easy to extend with extensive API allowing for almost any kind of customization.)
+* <a name="2.7"></a>`2.7` Use the *Gravity Forms* plugin with the *User Registration* add-on to design and implement this use case. (The plugin and add-on are simple to use, easy to extend with extensive API allowing for almost any kind of customization.)
 
 ##Notes
 
 *This section does not constitute any more requirements, just a variety of notes and comments.* The information might be useful for additional background, reminders brainstorming, designing and implementing the use case.
 
-1. TODO Password recovery. Must be done without collecting email -- which is considered private personal information. One inspiration that comes to my mind is the concept of "the secret keeper" in Harry Potter books. This needs further elaboration.
+1. The common functionality to reset the forgotten password reset must be done without emailing (a private and personal piece of info). One inspiration that comes to  mind is the idea of a "secret keeper" from the Harry Potter books. However, the magic needs further elaboration to make it viable.
