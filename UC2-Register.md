@@ -18,7 +18,7 @@ TODO. This use case should probably be unavailable to Members who are currently 
 
 * <a name="2.3"></a>`2.3` If the code is valid *[(E-1)](#e-1-invitation-code-validation-fails)*, the non-member continues to the second and final step in the registration flow.
 
-* <a name="2.4"></a>`2.4` The user enters and submits the nickname and the password, twice, into text fields (see mockup below).
+* <a name="2.4"></a>`2.4` The user enters and submits the nickname and the password -- the password must be submitted into  -- into text fields (see mockup below). (TODO link to validation, *E-2, E-3*)
 
 ![Mockup for UC2-Register: Nickname and Password submit](images/UC2-Register-Step-2.png)
 
@@ -55,21 +55,30 @@ None.
     * Error message: "Please choose your nickname."
 
   1. The nickname contains any characters *other* than: case-insensitive letters (a-z), numbers (0-9), dashes (-), underscores (_), apostrophes ('), and periods (.)
-    * Error message: "You can use only the following characters: letters (a-z), numbers (0-9), dashes (-), underscores (_), apostrophes ('), and periods (.). Try again please."
+    * Error message: "You may use only the following characters: letters (a-z), numbers (0-9), dashes (-), underscores (_), apostrophes ('), and periods (.). Try again please."
 
   1. The nickname already exists in the database.
     * Error message: "This nickname is already taken. Please choose another one."
 
 ### E-3. Password validation fails.
 
-TODO
+* <a name="2.10"></a>`2.10` The password field contains two fields; see requirement 2.4 (TODO link). The password is invalid if:
+
+  1. Both fields are empty.
+    * Error message: "Please choose your password."
+
+  1. One password field does not match the other field.
+    * Error message: "The 2 passwords do not match. Please try again."
+
+  1. The password strength is less than *"strong"* (the indicator must show *"strong"* for the password to be accepted). The password strength option is available in Gravity Forms by default, but it *must* be enabled (TODO link to 2.7)
+    * Error message: "Your password must really be strong. It is for your own protection."
 
 ## Additional System Requirements
 
 * <a name="2.7"></a>`2.7` Use the *Gravity Forms* plugin with the *User Registration* add-on to design and implement this use case. (The plugin and add-on are simple to use, easy to extend with extensive API allowing for almost any kind of customization.)
 
-##Notes
+## Notes
 
-*This section does not constitute any more requirements, just a variety of notes and comments.* The information might be useful for additional background, reminders brainstorming, designing and implementing the use case.
+*This section does not introduce any more requirements, just a variety of notes and comments.* They might be useful as reminders, additional background, and for brainstorming, designing and implementing the use case.
 
-1. The common functionality to reset the forgotten password reset must be done without emailing (a private and personal piece of info). One inspiration that comes to  mind is the idea of a "secret keeper" from the Harry Potter books. However, the magic needs further elaboration to make it viable.
+1. The common (and expected) user functionality of resetting forgotten passwords must be implemented without emailing (considered as private and personal piece of info). One inspiration that comes to  my mind is the idea of the "secret keeper" from J.K. Rowling, Harry Potter books. However, this particular piece of magic needs further elaboration to make it a viable use case scenario. TODO.
