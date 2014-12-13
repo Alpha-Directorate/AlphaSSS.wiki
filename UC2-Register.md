@@ -38,14 +38,14 @@ None.
 
 * <a name="2.8"></a>`2.8` The invitation code is invalid if:
 
- 1. The field is empty or includes only space character(s).
-  * Error message: "Please input a valid invitation code. If you don't have one, just ask for it."
+  1. The field is empty or includes only space character(s).
+    * Error message: "Please input a valid invitation code. If you don't have one, just ask for it."
 
- 1. The code does not match any existing codes in our database:
-  * Error message: "This is not a valid inviation code. If you don't have one, just ask for it."
+  1. The code does not match any existing codes in our database:
+    * Error message: "This is not a valid inviation code. If you don't have one, just ask for it."
 
- 1. The time elapsed since the code has been generated has exceeded a predefined time limit. (TODO link) *[UC1 Invite Someone]()*
-  * Error message: "This code has expired and is no longer valid. Please request a new invitation code."
+  1. The time elapsed since the code has been generated has exceeded a predefined time limit. (TODO link) *[UC1 Invite Someone]()*
+    * Error message: "This code has expired and is no longer valid. Please request a new invitation code."
 
 ### E-2. Nickname validation fails.
 
