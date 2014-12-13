@@ -22,9 +22,9 @@ None.
 
 ![Mockup for UC2-Register: Nickname and Password submit](images/UC2-Register-Step-2.png)
 
-* <a name="2.5"></a>`2.5` On the next page, the member registration is confirmed and the nickname and password is displayed as a confirmation (see mockup below).
+* <a name="2.5"></a>`2.5` On the next page, the member registration is confirmed and the nickname and password is displayed (see mockup below).
 
-TODO – insert mockup here.
+![Mockup for UC2-Register: Confirmation](images/UC2-Register-Confirmation.png)
 
 * <a name="2.6"></a>`2.6` The member is now registered, this use case ends. Note the member is not logged in at this time. (TODO link to use case login/out and link).
 
