@@ -46,8 +46,11 @@ None.
   1. The code does not match any existing codes in the database:
     * Error message: "This is not a valid inviation code. If you don't have one, just ask for it."
 
-  1. The time elapsed since the code has been generated has exceeded a predefined time limit. (TODO link) *[UC1 Invite Someone]()*
+  1. The time elapsed since the code has been generated has exceeded a predefined time limit. (TODO link) *[UC1 Invite Someone]()*.
     * Error message: "This code has expired and is no longer valid. Please request a fresh invitation code."
+
+![Mockup for UC2-Register: Invitation Code Validation Error](images/UC2-Validation-Invitation-Code.png)<br>
+**An example mockup showing an example error.**
 
 ### E-2. Nickname validation fails.
 
@@ -74,6 +77,9 @@ None.
 
   1. The password strength is less than *"strong"* (the indicator must show *"strong"* for the password to be accepted). The password strength option is available in Gravity Forms by default, but it *must* be enabled (TODO link to 2.7)
     * Error message: "Your password must really be strong. It is for your own protection."
+
+![Mockup for UC2-Register: Nickname, Password Validation Errors](images/UC2-Validation-Nickname-Password.png)<br>
+**An example mockup showing example errors.**
 
 ## Additional System Requirements
 
