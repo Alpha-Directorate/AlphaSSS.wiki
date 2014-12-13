@@ -18,11 +18,13 @@ This use case can be started by any user who is *not* currently logged in. See t
 
 * <a name="2.3"></a>`2.3` If the code is valid *[(E-1)](#e-1-invitation-code-validation-fails)*, the non-member continues to the second and final step in the registration flow.
 
-* <a name="2.4"></a>`2.4` The user enters and submits the nickname and the password -- the password must be submitted twice. (see the mockup below) *[(E-2)](#e-2-nickname-validation-fails)*, *[(E-3)](#e-3-password-validation-fails)*.
+* <a name="2.4"></a>`2.4` The user enters and submits the nickname and the password -- the password must be submitted twice (see the mockup below).
 
 ![Mockup for UC2-Register: Nickname and Password submit](images/UC2-Register-Step-2.png)
 
-* <a name="2.5"></a>`2.5` On the next page, the member registration is confirmed and the nickname and password is displayed (see mockup below).
+* <a name="2.11"></a>`2.11` If the nickname and the password are valid *[(E-2)](#e-2-nickname-validation-fails)*, *[(E-3)](#e-3-password-validation-fails)*, the non-member continues to the confirmation page/screen. 
+
+* <a name="2.5"></a>`2.5` On the next page/screen, the member registration is confirmed and both the nickname and password are displayed (see the mockup below).
 
 ![Mockup for UC2-Register: Confirmation](images/UC2-Register-Confirmation.png)
 
