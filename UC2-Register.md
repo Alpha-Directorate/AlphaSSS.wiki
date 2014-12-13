@@ -15,18 +15,21 @@ This use case can be started by any user who is *not* currently logged in. See t
 * <a name="2.2"></a>`2.2` The user enters and submits the invitation code into a text field (see the mockup below).
 
 ![Mockup for UC2-Register: Invitation code submit](images/UC2-Register-Step-1.png)
+**An example mockup of the registration first step.**
 
 * <a name="2.3"></a>`2.3` If the code is valid *[(E-1)](#e-1-invitation-code-validation-fails)*, the non-member continues to the second and final step in the registration flow.
 
 * <a name="2.4"></a>`2.4` The user enters and submits the nickname and the password -- the password must be submitted twice (see the mockup below).
 
 ![Mockup for UC2-Register: Nickname and Password submit](images/UC2-Register-Step-2.png)
+**An example mockup of the registration second step.**
 
 * <a name="2.11"></a>`2.11` If the nickname and the password are valid *[(E-2)](#e-2-nickname-validation-fails)*, *[(E-3)](#e-3-password-validation-fails)*, the non-member continues to the confirmation page/screen. 
 
 * <a name="2.5"></a>`2.5` On the next page/screen, the member registration is confirmed and both the nickname and password are displayed (see the mockup below).
 
 ![Mockup for UC2-Register: Confirmation](images/UC2-Register-Confirmation.png)
+**An example mockup of the registration confirmation.**
 
 * <a name="2.6"></a>`2.6` The member is now registered, and the use case ends. However, the member is *not* logged in at the end of this use case. (TODO link to [UC4 - Log In/Out]()).
 
@@ -67,7 +70,7 @@ None.
 
 ### E-3. Password validation fails.
 
-* <a name="2.10"></a>`2.10` The password field contains two fields; see requirement 2.4 (TODO link). The password is invalid if:
+* <a name="2.10"></a>`2.10` The password field contains two fields; see requirement [`2.4`](https://github.com/alpha-social-club/alpha-social-development/wiki/UC2-Register#2.4). The password is invalid if:
 
   1. Both fields are empty.
     * Error message: "Please choose your password."
@@ -75,7 +78,7 @@ None.
   1. One password field does not match the other field.
     * Error message: "The 2 passwords do not match. Please try again."
 
-  1. The password strength is less than *"strong"* (the indicator must show *"strong"* for the password to be accepted). The password strength option is available in Gravity Forms by default, but it *must* be enabled (TODO link to 2.7)
+  1. The password strength is less than *"strong"* (the indicator must show *"strong"* for the password to be accepted). The password strength option is available in Gravity Forms by default, but it *must* be enabled [`2.11`](https://github.com/alpha-social-club/alpha-social-development/wiki/UC2-Register#2.11).
     * Error message: "Your password must really be strong. It is for your own protection."
 
 ![Mockup for UC2-Register: Nickname, Password Validation Errors](images/UC2-Validation-Nickname-Password.png)<br>
