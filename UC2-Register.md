@@ -29,7 +29,10 @@ This use case can be started by any user who is *not* currently logged in. See t
 ![Mockup for UC2-Register: Invitation Code Submit](images/UC2-Register-Step-2.png)<br>
 **An example mockup of the registration second step.**
 
-* <a name="2.3"></a>`2.3` If the code is valid *[(E-1)](#e-1-invitation-code-validation-fails)*, the non-member continues to the final confirmation page.
+* <a name="2.3"></a>`2.3` If the code is valid *[(E-1)](#e-1-invitation-code-validation-fails)*, the non-member continues to the final confirmation page (see the mockup below).
+
+![Mockup for UC2-Register: Final Confirmation Page](images/UC2-Register-Final-Confirmation.png)<br>
+**An example mockup of the registration second step.**
 
 * <a name="2.6"></a>`2.6` The member is now registered, and the use case ends. However, the member is *not* logged in at the end of this use case. (TODO link to [UC4 - Log In/Out]()).
 
