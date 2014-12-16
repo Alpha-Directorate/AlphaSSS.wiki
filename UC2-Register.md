@@ -24,26 +24,28 @@ This use case can be started by any user who is *not* currently logged in. See t
 ![Mockup for UC2-Register: Intermediate Confirmation](images/UC2-Register-Confirmation.png)<br>
 **An example mockup of the intermediate registration confirmation.**
 
-* <a name="2.1"></a>`2.1` On the second registration page, the non-member enters and submits the invitation code into the text field (see the mockup below).
+* <a name="2.1"></a>`2.1` On the next registration page, the non-member enters and submits the invitation code into the text field *[(S-2)](#s-2-limit-number-of-invitation-code-guessing-attempts)*, (see the mockup below).
 
 ![Mockup for UC2-Register: Invitation Code Submit](images/UC2-Register-Step-2.png)<br>
-**An example mockup: member registration completed successfully.**
+**An example mockup of the final registration step.**
 
-* <a name="2.3"></a>`2.3` If the code is valid *[(E-1)](#e-1-invitation-code-validation-fails)*, the non-member continues to the final confirmation page (see the mockup below).
+* <a name="2.14"></a>`2.14` The non-member is allowed to submit invalid invitation codes a limited number of times during one session *[(E-1)](#e-1-invitation-code-validation-fails)*.
+
+* <a name="2.3"></a>`2.3` If a valid invitation code is entered before reaching the maximum guess limit *[E-6]()* TODO link, then the non-member continues to the final confirmation page (see the mockup below).
 
 ![Mockup for UC2-Register: Final Confirmation Page](images/UC2-Register-Final-Confirmation.png)<br>
-**An example mockup of the registration second step.**
+**An example mockup of the successful registration confirmation.**
 
 * <a name="2.6"></a>`2.6` The member is now registered, and the use case ends. However, the member is *not* logged in at the end of this use case. (TODO link to [UC4 - Log In/Out]()).
 
 ## Subflows
 
 ### S-1. Pre-populate invitation code.
-TODO
+TODO This subflow takes effect when an online member generates an "instant" invitation code while this non-member is still waiting online. (Needs to be linked to one of the "Invite" use cases. Still elaborating...)
 
 ### S-2. Limit number of invitation code guessing attempts
-TODO.
 
+* If a valid invitation code is not entered before reaching the maximum guess limit, then the main flow continues with the requirement [`2.3`](https://github.com/alpha-social-club/alpha-social-development/wiki/UC2-Register#2.3).
 ## Alternative Flows
 
 ### E-1. Invitation code validation fails.
@@ -104,12 +106,17 @@ TODO.
 ![Mockup for UC2-Register: Nickname, Password Confirm Please](images/UC2-Validation-Password-Nonrecoverable.png)<br>
 **Confirmation request -- an example mockup showing example validation error.**
 
+### E-6. 
+
 ## Additional System Requirements
 
 * <a name="2.7"></a>`2.7` Use the *Gravity Forms* plugin with the *User Registration* add-on to design and implement this use case. (The plugin and add-on are simple to use, easy to extend with extensive API allowing for almost any kind of customization.)
+
+* TODO - use calibration constant. Do not hardcode number of guesses so that these values can be easily modified. Default set to 10.
 
 ## Notes
 
 *This section does not introduce any more requirements, just a variety of notes and comments.* They might be useful as reminders, additional background, and for brainstorming, designing and implementing the use case.
 
-1. The common (and expected) user functionality of resetting forgotten passwords must be implemented without emailing (considered as private and personal piece of info). One inspiration that comes to  my mind is the idea of the "secret keeper" from J.K. Rowling, Harry Potter books. However, this particular piece of magic needs further elaboration to make it a viable use case scenario. TODO.
+1. **Note for the future feature. TODO**<br>
+The common, and *expected*, user functionality of resetting forgotten passwords must be implemented without emailing (we consider email address as a private and personal piece of info). One inspiration that is percolating to my mind is the idea of the "secret keeper" from J.K. Rowling, Harry Potter series. However, this particular piece of magic needs further elaboration to make it a viable use case scenario.
