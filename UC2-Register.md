@@ -94,10 +94,15 @@ TODO.
 
 ### E-4. Age confirmation checkbox is not checked.
 
+  See the mockup below.
+
 ![Mockup for UC2-Register: Nickname, Password Validation Errors](images/UC2-Validation-Nickname-Password.png)<br>
-**An example mockup showing example errors.**
+**Registration first step -- an example mockup showing example validation errors.**
 
 ### E-5. Nickname/password confirmation checkbox is not checked.
+
+![Mockup for UC2-Register: Nickname, Password Confirm Please](images/UC2-Validation-Password-Nonrecoverable.png)<br>
+**Confirmation request -- an example mockup showing example validation error.**
 
 ## Additional System Requirements
 
