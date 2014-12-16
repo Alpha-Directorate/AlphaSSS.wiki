@@ -106,7 +106,9 @@ TODO This subflow takes effect when an online member generates an "instant" invi
 ![Mockup for UC2-Register: Nickname, Password Confirm Please](images/UC2-Validation-Password-Nonrecoverable.png)<br>
 **Confirmation request -- an example mockup showing example validation error.**
 
-### E-6. 
+### E-6. Maximum number of erroneous code submissions is reached.
+
+
 
 ## Additional System Requirements
 
