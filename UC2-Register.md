@@ -2,7 +2,7 @@
 
 ## Brief Description
 
-The use case is started by a non-member. It allows him/her to become a member by providing only a minimum amount of information: invitation code, nickname and password. No personal info is collected.
+The use case is started by a non-member. It allows him/her to become a member by supplying only a minimum amount of information: invitation code, nickname and password. No personal info is collected.
 
 ## Preconditions
 
@@ -12,17 +12,17 @@ This use case can be started by any user who is *not* currently logged in. See t
 
 * <a name="2.4"></a>`2.4` The use case begins when a non-member navigates to the first page of the registration flow, where he/she enters and submits the nickname and the password. The password must be submitted twice (see the mockup below).
 
-* <a name="2.12"></a>`2.12` On the first registration page, the non-member must also click inside the checkbox to confirm that he/she is of adult age (see the mockup below).
+* <a name="2.12"></a>`2.12` On the first registration page, the non-member must click inside the checkbox to confirm that he/she is of adult age (see the mockup below).
 
-![Mockup for UC2-Register: Invitation code submit](images/UC2-Register-Step-1.png)<br>
+![Mockup for UC2-Register: First Step](images/UC2-Register-Step-1.png)<br>
 **An example mockup of the registration first step.**
 
-* <a name="2.11"></a>`2.11` If the nickname and the password are valid, and the age confirmation checkbox is checked *[(E-2)](#e-2-nickname-validation-fails)*, *[(E-3)](#e-3-password-validation-fails)*, *[(E-4)](#TODO)*, then the non-member continues to the intermediate confirmation page (see the mockup below).
+* <a name="2.11"></a>`2.11` If the nickname and the password are valid, and the age confirmation checkbox is checked *[(E-2)](#e-2-nickname-validation-fails)*, *[(E-3)](#e-3-password-validation-fails)*, *[(E-4)](#e-4-age-confirmation-checkbox-is-not-checked)*, then the non-member continues to the intermediate confirmation page (see the mockup below).
 
-* <a name="2.13"></a>`2.13` On the intermediate confirmation page, the non-member must click inside the checkbox to confirm that he/she read and understood the text above *[(E-5)](#TODO)* (see the mockup below).
+* <a name="2.13"></a>`2.13` On the intermediate confirmation page, the non-member must click inside the checkbox to confirm that he/she has read and understood the text above *[(E-5)](#e-5-nicknamepassword-confirmation-checkbox-is-not-checked)* (see the mockup below).
 
-![Mockup for UC2-Register: Confirmation](images/UC2-Register-Confirmation.png)<br>
-**An example mockup of the registration confirmation.**
+![Mockup for UC2-Register: Intermediate Confirmation](images/UC2-Register-Confirmation.png)<br>
+**An example mockup of the intermediate registration confirmation.**
 
 * <a name="2.1"></a>`2.1` On the second registration page, the non-member enters and submits the invitation code into the text field (see the mockup below).
 
