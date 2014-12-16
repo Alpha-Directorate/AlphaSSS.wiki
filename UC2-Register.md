@@ -57,7 +57,7 @@ TODO.
     * Error message: "This is not a valid inviation code. If you don't have one, just ask for it."
 
   1. The time elapsed since the code has been generated has exceeded a predefined time limit. (TODO link) *[UC1 Invite Someone]()*.
-    * Error message: "This code has expired and is no longer valid. Please request a fresh invitation code."
+    * Error message: "This code is older than 24 hours and is no longer valid. Simply request a new invitation code."
 
 ![Mockup for UC2-Register: Invitation Code Validation Error](images/UC2-Validation-Invitation-Code.png)<br>
 **An example mockup showing an example error.**
@@ -75,6 +75,8 @@ TODO.
   1. The nickname already exists in the database.
     * Error message: "This nickname is already taken. Please choose another one."
 
+  See the mockup below.
+
 ### E-3. Password validation fails.
 
 * <a name="2.10"></a>`2.10` The password field contains two fields; see requirement [`2.4`](https://github.com/alpha-social-club/alpha-social-development/wiki/UC2-Register#2.4). The password is invalid if:
@@ -86,7 +88,9 @@ TODO.
     * Error message: "The 2 passwords do not match. Please try again."
 
   1. The password strength is less than *"strong"* (the indicator must show *"strong"* for the password to be accepted). The password strength option is available in Gravity Forms by default, but it *must* be enabled [`2.11`](https://github.com/alpha-social-club/alpha-social-development/wiki/UC2-Register#2.11).
-    * Error message: "Your password must really be strong. It is for your own protection."
+    * Error message: "Your password must be strong. It's for your own protection."
+
+  See the mockup below.
 
 ### E-4. Age confirmation checkbox is not checked.
 
