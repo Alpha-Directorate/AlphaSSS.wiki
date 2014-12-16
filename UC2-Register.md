@@ -27,7 +27,7 @@ This use case can be started by any user who is *not* currently logged in. See t
 * <a name="2.1"></a>`2.1` On the second registration page, the non-member enters and submits the invitation code into the text field (see the mockup below).
 
 ![Mockup for UC2-Register: Invitation Code Submit](images/UC2-Register-Step-2.png)<br>
-**An example mockup of the registration second step.**
+**An example mockup: member registration completed successfully.**
 
 * <a name="2.3"></a>`2.3` If the code is valid *[(E-1)](#e-1-invitation-code-validation-fails)*, the non-member continues to the final confirmation page (see the mockup below).
 
