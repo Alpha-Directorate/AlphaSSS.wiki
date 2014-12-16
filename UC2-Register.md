@@ -10,7 +10,7 @@ This use case can be started by any user who is *not* currently logged in. See t
 
 ## Main Flow
 
-* <a name="2.4"></a>`2.4` The use case begins when a non-member navigates to the first page of the registration flow where he/she enters and submits the nickname and the password -- the password must be submitted twice (see the mockup below).
+* <a name="2.4"></a>`2.4` The use case begins when a non-member navigates to the first page of the registration flow, where he/she enters and submits the nickname and the password. The password must be submitted twice (see the mockup below).
 
 * <a name="2.12"></a>`2.12` On the first registration page, the non-member must also click inside the checkbox to confirm that he/she is of adult age (see the mockup below).
 
