@@ -131,7 +131,7 @@ See the mockup below.
 
 ## Notes
 
-*This section does not introduce any more requirements, just a variety of notes and comments.* They might be useful as reminders, additional background, and for brainstorming, designing and implementing the use case.
+*This section does not introduce any more requirements, just a variety of notes and comments.* They might be useful as reminders, additional background, and for brainstorming, evolving and designing the use case.
 
 1. **Note for the future feature (TODO).**<br>
 The common, and *expected*, user functionality of resetting forgotten passwords must be implemented without emailing (since we consider email address as *private and personal* information). One inspiration that tickles my mind is the idea of the *"secret keeper"* from J.K. Rowling's, Harry Potter series. However, such particular piece of magic needs further elaboration (careful thinking) to make it a viable use case scenario.
