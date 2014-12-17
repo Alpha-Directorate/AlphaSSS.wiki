@@ -31,7 +31,7 @@ This use case can be started by any user who is *not* currently logged in. See t
 
 * <a name="2.14"></a>`2.14` The non-member is allowed to submit invalid invitation codes a limited number of times during one session *[(E-1)](#e-1-invitation-code-validation-fails)*.
 
-* <a name="2.3"></a>`2.3` If a valid invitation code is entered before reaching the maximum guesses number limit *[(E-6)]()* (TODO link), then the non-member continues to the final confirmation page (see the mockup below).
+* <a name="2.3"></a>`2.3` If a valid invitation code is entered before reaching the maximum guesses number limit *[(E-6)](#e-6-maximum-limit-number-of-code-guessing-attempts-is-exceeded)*, then the non-member continues to the final confirmation page (see the mockup below).
 
 ![Mockup for UC2-Register: Final Confirmation Page](images/UC2-Register-Final-Confirmation.png)<br>
 **An example mockup of the successful registration confirmation.**
@@ -42,7 +42,7 @@ This use case can be started by any user who is *not* currently logged in. See t
 
 ### S-1. Pre-populate invitation code.
 
-TODO This subflow takes effect when an online member generates an "instant" invitation code while the non-member is still online during the session. (Needs to be linked to one of the "Invite" use cases. Continue elaborating...)
+TODO This subflow takes effect when an online member generates an "instant" invitation code while the non-member is still online during the session. (Needs to be linked to one of the "Invite" use cases. Needs further elaboration...)
 
 ## Alternative Flows
 
@@ -54,10 +54,10 @@ TODO This subflow takes effect when an online member generates an "instant" invi
     * Error message: "Please enter a valid invitation code. If you don't have one, just ask for it."
 
   1. The code does not match any existing codes in the database:
-    * Error message: "This is not a valid inviation code. If you don't have one, just ask for it."
+    * Error message: "This is not a valid invitation code. If you don't have one, just ask for it."
 
   1. The time elapsed since the code has been generated has exceeded a predefined time limit. (TODO link to a specific requirement in...) *[UC1 Invite Someone]()*.
-    * Error message: "This code is older than 24 hours and is no longer valid. Simply request a new invitation code."
+    * Error message: "This code is older than 24 hours, and is no longer valid. Simply request a new invitation code."
 
 ![Mockup for UC2-Register: Invitation Code Validation Error](images/UC2-Validation-Invitation-Code.png)<br>
 **An example mockup showing an example error.**
@@ -94,7 +94,8 @@ TODO This subflow takes effect when an online member generates an "instant" invi
 
 ### E-4. Age confirmation checkbox is not checked.
 
-TODO
+* <a name="2.15"></a>`2.15` The age confirmation checkbox must be checked before continuing to the next step.
+    * Error message: "Please confirm if you are at least 21-years of age?"
 
   See the mockup below.
 
@@ -103,15 +104,22 @@ TODO
 
 ### E-5. Nickname/password confirmation checkbox is not checked.
 
-TODO requirement(s).
+* <a name="2.16"></a>`2.16` The nickname/password confirmation checkbox must be checked before continuing to the next step.
+    * Error message: "Please confirm you have written down or memorized your nickname/password? You are anonymous, and we cannot recover your lost login info."
+
+  See the mockup below.
 
 ![Mockup for UC2-Register: Nickname, Password Confirm Please](images/UC2-Validation-Password-Nonrecoverable.png)<br>
 **Confirmation request -- an example mockup showing example validation error.**
 
 ### E-6. Maximum limit number of code guessing attempts is exceeded.
 
-TODO requirement(s).<br>
-TODO mockup.
+* <a name="2.17"></a>`2.17` A non-member has a limited number guessing attempts, or errors, that he/she can generate during a single session. (The purpose of this requirement is to discourage users from excessive guessing, or brute-force hacking.)
+
+* <a name="2.18"></a>`2.18` If the number of invitation code erroneous submissions *[(E-1)](#e-1-invitation-code-validation-fails)* exceeds a predefined maximum limit, then an error message is displayed, and the non-member is not allowed to continue guessing. The non-member is now instructed to request a new invitation code from a current member.
+
+![Mockup for UC2-Register: Too Many Guess Attempts](images/UC2-Validation-Excessive-Code-Guessing.png)<br>
+**Too much invitation code guessing -- an example mockup showing helpful advice with link.**
 
 ## Additional System Requirements
 
