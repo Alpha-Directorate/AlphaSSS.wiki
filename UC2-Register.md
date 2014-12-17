@@ -56,7 +56,7 @@ TODO This subflow takes effect when an online member generates an "instant" invi
   1. The code does not match any existing codes in the database:
     * Error message: "This is not a valid invitation code. If you don't have one, just ask for it."
 
-  1. The time elapsed since the code has been generated has exceeded a predefined time limit. (TODO link to a specific requirement in...) *[UC1 Invite Someone]()*.
+  1. The time elapsed since the code has been generated has exceeded a predefined time limit. (TODO link to a specific requirement in... *[UC1 Invite Someone]()*).
     * Error message: "This code is older than 24 hours, and is no longer valid. Simply request a new invitation code."
 
 ![Mockup for UC2-Register: Invitation Code Validation Error](images/UC2-Validation-Invitation-Code.png)<br>
@@ -114,22 +114,24 @@ TODO This subflow takes effect when an online member generates an "instant" invi
 
 ### E-6. Maximum limit number of code guessing attempts is exceeded.
 
-* <a name="2.17"></a>`2.17` A non-member has a limited number guessing attempts, or errors, that he/she can generate during a single session. (The purpose of this requirement is to discourage users from excessive guessing, or brute-force hacking.)
+* <a name="2.17"></a>`2.17` A non-member has a limited number of invitation code guessing attempts, or errors, that he/she can generate during a single session. (The purpose of this requirement is to discourage users from excessive guessing, or brute-force hacking.)
 
-* <a name="2.18"></a>`2.18` If the number of invitation code erroneous submissions *[(E-1)](#e-1-invitation-code-validation-fails)* exceeds a predefined maximum limit, then an error message is displayed, and the non-member is not allowed to continue guessing. The non-member is now instructed to request a new invitation code from a current member.
+* <a name="2.18"></a>`2.18` If the number of invitation code erroneous submissions *[(E-1)](#e-1-invitation-code-validation-fails)* exceeds a predefined maximum limit, then a new text-only page is displayed with instructions and a link to obtain a new code (TODO - link to Invite New Member use case).
+
+See the mockup below.
 
 ![Mockup for UC2-Register: Too Many Guess Attempts](images/UC2-Validation-Excessive-Code-Guessing.png)<br>
-**Too much invitation code guessing -- an example mockup showing helpful advice with link.**
+**Too much guessing -- an example mockup showing helpful advice with link.**
 
 ## Additional System Requirements
 
 * <a name="2.7"></a>`2.7` Use the *Gravity Forms* plugin with the *User Registration* add-on to design and implement this use case. (The plugin and add-on are simple to use, easy to extend with extensive API allowing for almost any kind of customization.)
 
-* TODO - use calibration constant. Do not hardcode number of guesses so that these values can be easily modified. Default set to 10.
+* <a name="2.19"></a>`2.19` For the alternative flow *[(E-6)](#e-6-maximum-limit-number-of-code-guessing-attempts-is-exceeded)* use a calibration constant to limit the guessing attempts number. This improves code readability, and makes system tuning easier. Set the value to 10 guesses for now.
 
 ## Notes
 
 *This section does not introduce any more requirements, just a variety of notes and comments.* They might be useful as reminders, additional background, and for brainstorming, designing and implementing the use case.
 
 1. **Note for the future feature (TODO).**<br>
-The common, and *expected*, user functionality of resetting forgotten passwords must be implemented without emailing (we consider email address as a private and personal piece of info). One inspiration that is percolating to my mind is the idea of the "secret keeper" from J.K. Rowling, Harry Potter series. However, this particular piece of magic needs further elaboration to make it a viable use case scenario.
+The common, and *expected*, user functionality of resetting forgotten passwords must be implemented without emailing (since we consider email address as *private and personal* information). One inspiration that tickles my mind is the idea of the *"secret keeper"* from J.K. Rowling's, Harry Potter series. However, such particular piece of magic needs further elaboration (careful thinking) to make it a viable use case scenario.
