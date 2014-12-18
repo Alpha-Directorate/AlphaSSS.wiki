@@ -33,7 +33,7 @@ This use case can be started by any user who is *not* currently logged in. In fa
 
 * <a name="12.5"></a>`12.5` Our system shall deliver the invitation code requests to all members whose "Request Invitation" buttons have been clicked. See also [UC1 - Send Invitation]() (TODO link).
 
-* <a name="12.6"></a>`12.6` The invitation code that is displayed for the non-member to use will originate from the member who was the first one, the fastest, to click on the button "Deliver the Code". See requirement [`12.3`](https://github.com/alpha-social-club/alpha-social-development/wiki/UC12-Request-Invitation#12.3). The use case ends.
+* <a name="12.6"></a>`12.6` The invitation code that is displayed for the non-member to use will originate from the member who was the first one, i.e. the fastest, to click on the button "Deliver the Code". See also the requirement [`12.3`](https://github.com/alpha-social-club/alpha-social-development/wiki/UC12-Request-Invitation#12.3). The use case ends.
 
 ### S-2. Request invitation code by posting in the general forum.
 
@@ -43,9 +43,12 @@ TODO - Pending the elaboration of the UC8 - Participate in Forum.
 
 ### E-1. Member, to whom request has been sent, is now offline.
 
-* <a name="12.7"></a>`12.7` Our system may not be always capable to respond rapidly, in real-time, with perfect synchronicity, to the member change of presence (online vs. offline). If the non-member sends a request for invitation code to a member who has been online just a moment ago, but the actual presence is in fact now offline, then the invitation code shall not be delivered to the member. See also requirement 12.8 (TODO link.)
+* <a name="12.7"></a>`12.7` Our system may not be always capable to respond rapidly, in real-time, with perfect synchronicity, to the member change of presence (online vs. offline). If the non-member sends a request for invitation code to a member who has been online just a moment ago, but the actual presence is in fact now offline, then the invitation code shall not be delivered to the member. See also the requirement 12.8 (TODO link.)
 
-* <a name="12.9"></a>`12.9` In the scenario described in `12.7` above, the system will display an error message on the same page (e.g. using AJAX) so that the non-member can take further action. The use case continues.
+* <a name="12.9"></a>`12.9` In the scenario described in `12.7` above, the system will display an error message on the same page (e.g. using AJAX) so that the non-member can take further action (see the mockup below). The use case continues.
+
+![Mockup for UC12-Request Invitation: The Member is Now Offline](images/UC12-Request-Invitation-Error-Offline-Member.png)<br>
+**An example mockup of the error message when the member went offline.**
 
 ## Additional System Requirements
 
