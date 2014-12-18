@@ -6,7 +6,7 @@ The use case is started by a non-member. It allows him/her to become a member by
 
 ## Preconditions
 
-This use case can be started by any user who is *not* currently logged in. See the *[UC4 - Log In/Out]()* (TODO link).
+This use case can be started by any user who is *not* currently logged in. In fact, since we do not have a rule *"one account per one person"*, any existing member can log out and go through this registration use case to create a new, separate account. See also: *[UC4 - Log In/Out]()* (TODO link).
 
 ## Main Flow
 
@@ -59,6 +59,10 @@ TODO This subflow takes effect when an online member generates an "instant" invi
   1. The time elapsed since the code has been generated has exceeded a predefined time limit. (TODO link to a specific requirement in... *[UC1 Invite Someone]()*).
     * Error message: "This code is older than 24 hours, and is no longer valid. Simply request a new invitation code."
 
+  See the mockup below.
+
+* <a name="2.24"></a>`2.24` The non-member can re-enter the invitation code. The use case continues.
+
 ![Mockup for UC2-Register: Invitation Code Validation Error](images/UC2-Validation-Invitation-Code.png)<br>
 **An example mockup showing an example error.**
 
@@ -72,10 +76,12 @@ TODO This subflow takes effect when an online member generates an "instant" invi
   1. The nickname contains any characters *other* than: case-insensitive letters (a-z), numbers (0-9), dashes (-), underscores (_), apostrophes ('), and periods (.)
     * Error message: "You may use only the following characters: letters (a-z), numbers (0-9), dashes (-), underscores (_), apostrophes ('), and periods (.). Try again please."
 
-  1. The nickname already exists in the database.
+  1. The nickname, *case-insensitive*, already exists in the database.
     * Error message: "This nickname is already taken. Please choose another one."
 
   See the mockup below.
+
+* <a name="2.20"></a>`2.20` The non-member can re-enter the nickname. The use case continues.
 
 ### E-3. Password validation fails.
 
@@ -92,6 +98,8 @@ TODO This subflow takes effect when an online member generates an "instant" invi
 
   See the mockup below.
 
+* <a name="2.21"></a>`2.21` The non-member can re-enter the password. The use case continues.
+
 ### E-4. Age confirmation checkbox is not checked.
 
 * <a name="2.15"></a>`2.15` The age confirmation checkbox must be checked before continuing to the next step.
@@ -101,6 +109,8 @@ TODO This subflow takes effect when an online member generates an "instant" invi
 
 ![Mockup for UC2-Register: Nickname, Password Validation Errors](images/UC2-Validation-Nickname-Password.png)<br>
 **Registration first step -- an example mockup showing example validation errors.**
+
+* <a name="2.22"></a>`2.22` The non-member can re-enter the checkbox. The use case continues.
 
 ### E-5. Nickname/password confirmation checkbox is not checked.
 
@@ -112,11 +122,13 @@ TODO This subflow takes effect when an online member generates an "instant" invi
 ![Mockup for UC2-Register: Nickname, Password Confirm Please](images/UC2-Validation-Password-Nonrecoverable.png)<br>
 **Confirmation request -- an example mockup showing example validation error.**
 
+* <a name="2.23"></a>`2.23` The non-member can re-enter the checkbox. The use case continues.
+
 ### E-6. Maximum limit number of code guessing attempts is exceeded.
 
-* <a name="2.17"></a>`2.17` A non-member has a limited number of invitation code guessing attempts, or errors, that he/she can generate during a single session. (The purpose of this requirement is to discourage users from excessive guessing, or brute-force hacking.)
+* <a name="2.17"></a>`2.17` A non-member has a limited number of invitation code guessing attempts, or errors, that he/she can generate during a single session. (The purpose of this requirement is to discourage users from excessive guessing, or brute-force attack hacking.)
 
-* <a name="2.18"></a>`2.18` If the number of invitation code erroneous submissions *[(E-1)](#e-1-invitation-code-validation-fails)* exceeds a predefined maximum limit, then a new text-only page is displayed with instructions and a link to obtain a new code (TODO - link to Invite New Member use case).
+* <a name="2.18"></a>`2.18` If the number of invitation code erroneous submissions *[(E-1)](#e-1-invitation-code-validation-fails)* exceeds a predefined maximum limit, then a new text-only page is displayed with instructions to obtain a new code and a link/button (TODO - link to Invite New Member use case). The use case ends.
 
 See the mockup below.
 
