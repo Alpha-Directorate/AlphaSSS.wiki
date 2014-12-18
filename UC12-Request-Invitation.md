@@ -10,7 +10,7 @@ This use case can be started by any user who is *not* currently logged in. In fa
 
 ## Main Flow
 
-* <a name="12.1"></a>`12.1` The use case begins when a non-member navigates to the "Browse" page(s) and clicks on the button "Request invitation" [S-1](S-1) (TODO link). The "Request Invitation" button appears only next to the members who are currently online (see the mockup below). Also, see [UC3 - Browse Listing]() (TODO link).
+* <a name="12.1"></a>`12.1` The use case begins when a non-member navigates to the "Browse" page(s) and clicks on the button "Request invitation" *[(S-1)](#s-1-several-request-invitation-buttons-clicked-multiple-times)* (TODO link). The "Request Invitation" button appears only next to the members who are currently online (see the mockup below). Also, see [UC3 - Browse Listing]() (TODO link).
 
 ![Mockup for UC12-Request Invitation: Browse Member Listing to Request Invitation](images/UC12-Request-Invitation-Step-1.png)<br>
 **An example mockup of non-member requesting invitation, first step.**
@@ -33,7 +33,7 @@ This use case can be started by any user who is *not* currently logged in. In fa
 
 * <a name="12.5"></a>`12.5` Our system shall deliver the invitation code requests to all members whose "Request Invitation" buttons have been clicked. See also [UC1 - Send Invitation]() (TODO link).
 
-* <a name="12.6"></a>`12.6` The invitation code that is displayed for the non-member to use will originate from the member who was the first one to click on the button "Deliver the Code". See requirement [`12.3`](https://github.com/alpha-social-club/alpha-social-development/wiki/UC12-Request-Invitation#12.3)
+* <a name="12.6"></a>`12.6` The invitation code that is displayed for the non-member to use will originate from the member who was the first one, the fastest, to click on the button "Deliver the Code". See requirement [`12.3`](https://github.com/alpha-social-club/alpha-social-development/wiki/UC12-Request-Invitation#12.3). The use case ends.
 
 ### S-2. Request invitation code by posting in the general forum.
 
@@ -43,14 +43,16 @@ TODO - Pending the elaboration of the UC8 - Participate in Forum.
 
 ### E-1. Member, to whom request has been sent, is now offline.
 
-TODO
+* <a name="12.7"></a>`12.7` Our system may not be always capable to respond rapidly, in real-time, with perfect synchronicity, to the member change of presence (online vs. offline). If the non-member sends a request for invitation code to a member who has been online just a moment ago, but the actual presence is in fact now offline, then the invitation code shall not be delivered to the member. See also requirement 12.8 (TODO link.)
+
+* <a name="12.9"></a>`12.9` In the scenario described in `12.7` above, the system will display an error message on the same page (e.g. using AJAX) so that the non-member can take further action. The use case continues.
 
 ## Additional System Requirements
 
-TODO - Display messages in-place, on current pages, as AJAX popups or overlays.
+* <a name="12.10"></a>`12.10` Display messages in-place, on current pages, as AJAX popups or overlays. Links above in all the places where AJAX is mentioned. (TODO)
+* <a name="12.8"></a>`12.8` Presence detection (TODO).
 
 ## Notes
 
 *This section does not introduce any more requirements, just a variety of notes and comments.* They might be useful as reminders, additional background, and for brainstorming, evolving and designing the use case.
 
-1. **Presence detection (TODO).**<br>
