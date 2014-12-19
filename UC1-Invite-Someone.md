@@ -2,20 +2,46 @@
 
 ## Brief Description
 
-This use case provides a mechanism for a member (or pilot, or admin) to invite any non-member to join and become a member. TODO – expand a bit more, and explain its temporary nature.
+The only way for anybody to join the Alpha Social Club is by invitation. This use case provides a mechanism for a member to invite any non-member to join and become a member.
+
 ## Preconditions
 
-* <a name="1.1"></a>`1.1` Only an existing and current (TODO, explain "current") member can invite a non-member to join the club. Therefore, for this use case to begin, the *Register Use Case 2* must have completed successfully.
+* <a name="1.1"></a>`1.1` Only a member can invite a non-member to join the club. Therefore, for this use case to begin, the main flow of the *[Use Case 2 - Register]()* (TODO link) must have completed successfully.
 
 ## Main Flow
 
-* <a name="1.2"></a>`1.2` The use case begins when a member navigates to the "Invitations" tab on his/her profile and generates a new invitation code (TODO, reference to UI example 1).
+* <a name="1.12"></a>`1.12` There are 2 ways for a member to invite a non-member to join the club:
 
-* <a name="1.3"></a>`1.3` The member delivers the code, by email or by any other means, to the non-member. The use case ends.
+  1. Deliver the invitation code automatically, in "real-time", in response to a request from the non-member who is using the system at the same time the member is. This case is described here in the Main Flow section.
+
+  1. Generate an invitation code manually and deliver it through any external message (e.g. SMS, email, telephone call, Facebook, Twitter etc.) to a non-member. This case is described in [Subflow S-1](TODO link).
+
+* <a name="1.13"></a>`1.13` While a member is active online, the system shall detect the member's presence and indicate it visually to other members and non-members who use the site. (TODO - system requirement - online presence detection.)
+
+* <a name="1.14"></a>`1.14` When a non-member is browsing the member listings or profiles, the button "Request Invitation" should appear somewhere next to the online member's nickname/ avatar.
+
+* <a name="1.15"></a>`1.15` When some logged-in member (see also 2.25, TODO link) is browsing through member listings or profiles, the button "Request Invitation" must never appear anywhere.
+
+* <a name="1.16"></a>`1.16` Any non-member, who is currently browsing the member listings or profiles, can press the "Request Invitation" button (TODO list to req. in UC12). When this event happens, the system shall attempt, in real-time, to deliver the message to the browser window of the requested member regardless of the page the member is currently displaying, see the mockup below (e.g. via AJAX technology.) 
+
+* <a name="1.17"></a>`1.17` The system shall generate the invitation code automatically (see system requirements for code generation rules), without any additional action(s) required of the member receiving the invitation request, see the mockup below.
+
+![Mockup for UC1-Invite Someone: Real-Time Invitation Code Request](images/UC1-Invite-Real-Time.png)<br>
+**An example mockup of the real-time non-member request with automatic code generation.**
+
+
+
+
+* ZZZ No way to cancel or close the pop-up window, other than navigate away from the site, or close the window -- therefore going offline (TODO link).
+
 
 ## Subflows
 
-None.
+### S-1. Send invitation code via an external message.
+
+* <a name="1.2"></a>`1.2` The use case begins when a member navigates to the "Invitations" tab on his/her profile and generates a new invitation code (TODO, reference to UI example 1).
+
+* <a name="1.3"></a>`1.3` The member delivers the code to the non-member by email, by bike messenger, by teleportation, or by any other means, to the non-member. The use case ends.
 
 ## Alternative Flows
 
@@ -23,7 +49,12 @@ None.
 
 ## Additional System Requirements
 
-* <a name="1.4"></a>`1.4` (Note a high-level of security is *not* a requirement in this case.) Invitation code strings should be as simple as possible:
+TODO Associate any code generated with individual member and track them in database.
+TODO once the code is used to register a member successfully, it is invalidated.
+TODO once the code is generated, it may never be used again.
+TODO invitation code generation.
+
+* <a name="1.4"></a>`1.4` Note that a high-level of security is *not* necessary in this case. Invitation code strings should be as simple as possible:
  * Length: 4-characters long.
  * Random combination of characters: 0-9, A-Z
 * The UI should display any letters in the codes as capitals. (Case-insensitive on validation, TODO – reference to Registration use case.)
@@ -35,7 +66,7 @@ None.
 * <a name="1.10"></a>`1.10` In the persistent storage (database), the system should store the relationships of which member invited which member. This information will be very important for the future *Use Case 11 - Points Accumulation* (TODO link to the use case). (TODO, no encryption, what other information to store?)
 * <a name="1.11"></a>`1.11` From the UI point of view, the invitation functionality should be implemented as a new page accessible from the left-menu navigation element on the Member page titled "Invitations". (TODO – create a mockup).
 
-##Notes
+## Notes
 
 The following is based on my quick research. *These are not requirements, just notes.*
 The information might be useful for some additional background while brainstorming, designing and implementing this use case.
