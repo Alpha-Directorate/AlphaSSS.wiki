@@ -6,7 +6,7 @@ The use case is started by a non-member. It allows him/her to become a member by
 
 ## Preconditions
 
-This use case can be started by any user who is *not* currently logged in. In fact, since we do not have a rule *"one account per one person"*, any existing member can log out and go through this registration use case to create a new, separate account. See also: *[UC4 - Log In/Out]()* (TODO link).
+* <a name="2.25"></a>`2.25` This use case can be started by any user who is *not* currently logged in. In fact, since we do not have a rule *"one account per one person"*, any existing member can log out and go through this registration use case to create a new, separate account. See also: *[UC4 - Log In/Out]()* (TODO link).
 
 ## Main Flow
 
