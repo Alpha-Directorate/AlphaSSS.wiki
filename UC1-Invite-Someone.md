@@ -20,7 +20,7 @@ The only way for anybody to join the Alpha Social Club is by invitation. This us
 
 * <a name="1.14"></a>`1.14` When a non-member is browsing the member listings or profiles, the button "Request Invitation" should appear somewhere next to the online member's nickname/ avatar.
 
-* <a name="1.15"></a>`1.15` When some logged-in member (see also 2.25, TODO link) is browsing through member listings or profiles, the button "Request Invitation" must never appear anywhere.
+* <a name="1.15"></a>`1.15` The button "Request Invitation" is only available to non-members and logged-out members (see also 2.25, TODO link). When a logged-in member is browsing through listings or profiles, the button "Request Invitation" must never appear anywhere on the site.
 
 * <a name="1.16"></a>`1.16` Any non-member, who is currently browsing the member listings or profiles, can press the "Request Invitation" button (TODO list to req. in UC12). When this event happens, the system shall attempt, in real-time, to deliver the message to the browser window of the requested member regardless of the page the member is currently displaying, see the mockup below (e.g. via AJAX technology.) 
 
@@ -31,7 +31,9 @@ The only way for anybody to join the Alpha Social Club is by invitation. This us
 
 * <a name="1.18"></a>`1.18` The invitation message shall appear persistently and cannot be dismissed in any other way except by clicking on the "Deliver the Code" button. If the member does not click the button, and navigates to another page within our domain, then the invitation message must remain displayed or immediately re-displayed for as long as the member is on our site. Note: The intent of this requirement is to emphasize the importance of these requests, and to make sure that all such requests from  non-members to join the club are handled promptly. (Of course, we can do nothing about the user navigating away to another website or closing the browser window.)
 
-* <a name="1.20"></a>`1.20` After the "Deliver the Code" button has been pressed, the system shall not generate any more confirmation message or pop-ups of any sort regarding this invitation and/or registration of the new member. (We really do not want to piss off our existing members by interrupting their flow with annoying popups -- just as little as possible in order to register the new member without delay.)
+* <a name="1.21"></a>`1.21` The invitation popup message shall disappear automatically if the new member has already registered, and therefore the invitation code is no longer needed. (This situation might occur if the non-member receives multiple invitation codes, see the requirement... TODO link)
+
+* <a name="1.20"></a>`1.20` After the "Deliver the Code" button has been pressed, the message shall disappear, and the system shall not generate any more confirmation message or pop-ups of any sort regarding this specific invitation and/or registration of this new member. (We really do not want to piss off our existing members by interrupting their flow with annoying popups -- but in order to register the new member without delay we need to be just a bit "rude".)
 
 * <a name="1.19"></a>`1.19` The system must store in the persistent storage (database) all the relationships between the inviting members and the newly registered members who used the existing members' invitation codes. (TODO link to UC11 - Grow Reputation). The use case ends.
 
@@ -41,7 +43,7 @@ The only way for anybody to join the Alpha Social Club is by invitation. This us
 
 * <a name="1.2"></a>`1.2` The use case begins when a member navigates to the "Invitations" tab on his/her profile and generates a new invitation code (TODO, reference to UI example 1).
 
-* <a name="1.3"></a>`1.3` The member delivers the code to the non-member by email, by phone, by text message, by raven, by bike messenger, by teleportation, or by any other means. The use case ends.
+* <a name="1.3"></a>`1.3` The member delivers the code to the non-member by email, by phone, by text message, by raven, by bike messenger, by teleportation, or by any other means. We do not care how it happens, as it happens outside of our system. The use case ends.
 
 ## Alternative Flows
 

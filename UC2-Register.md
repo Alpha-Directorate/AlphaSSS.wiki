@@ -40,9 +40,9 @@ The use case is started by a non-member. It allows him/her to become a member by
 
 ## Subflows
 
-### S-1. Pre-populate invitation code.
+### S-1. Non-member submits invitation code at a later time.
 
-TODO This subflow takes effect when an online member generates an "instant" invitation code while the non-member is still online during the session. (Needs to be linked to one of the "Invite" use cases. Needs further elaboration...)
+* <a name="2.26"></a>`2.26` After the non-member successfully completes the main flow sequence of the following steps: 2.4 (TODO), 2.12 (TODO-link), 2.11 (TODO-link) and 2.13  (TODO-link); the non-member changes the status to an intermediate level. He/she can now login to the website at any later time, however, all he/she can see is the page to submit the invitation code, see requirement 2.1 (TODO-link).
 
 ## Alternative Flows
 
@@ -146,4 +146,4 @@ See the mockup below.
 *This section does not introduce any more requirements, just a variety of notes and comments.* They might be useful as reminders, additional background, and for brainstorming, evolving and designing the use case.
 
 1. **Note for the future feature (TODO).**<br>
-The common, and *expected*, user functionality of resetting forgotten passwords must be implemented without emailing (since we consider email address as *private and personal* information). One inspiration that tickles my mind is the idea of the *"secret keeper"* from J.K. Rowling's, Harry Potter series. However, such particular piece of magic needs further elaboration (careful thinking) to make it a viable use case scenario.
+The common, and *expected*, user functionality of resetting forgotten passwords must be implemented without emailing (since we consider email address as *private and personal* information which is non-of-our-business to ask for). One inspiration that tickles my mind is the idea of the *"secret keeper"* from J.K. Rowling's, Harry Potter series. However, this particular piece of magic needs further elaboration to make it a viable use case scenario.
