@@ -24,16 +24,16 @@ The only way for anybody to join the Alpha Social Club is by invitation. This us
 
 * <a name="1.16"></a>`1.16` Any non-member, who is currently browsing the member listings or profiles, can press the "Request Invitation" button (TODO list to req. in UC12). When this event happens, the system shall attempt, in real-time, to deliver the message to the browser window of the requested member regardless of the page the member is currently displaying, see the mockup below (e.g. via AJAX technology.) 
 
-* <a name="1.17"></a>`1.17` The system shall generate the invitation code automatically (see system requirements for code generation rules), without any additional action(s) required of the member receiving the invitation request, see the mockup below.
+* <a name="1.17"></a>`1.17` The system shall generate the invitation code automatically (see system requirements for code generation rules, link TODO), without any additional action(s) required of the member, see the example mockup below.
 
 ![Mockup for UC1-Invite Someone: Real-Time Invitation Code Request](images/UC1-Invite-Real-Time.png)<br>
 **An example mockup of the real-time non-member request with automatic code generation.**
 
+* <a name="1.18"></a>`1.18` The invitation message shall appear persistently and cannot be dismissed in any other way except by clicking on the "Deliver the Code" button. If the member does not click the button, and navigates to another page within our domain, then the invitation message must remain displayed or immediately re-displayed for as long as the member is on our site. Note: The intent of this requirement is to emphasize the importance of these requests, and to make sure that all such requests from  non-members to join the club are handled promptly. (Of course, we can do nothing about the user navigating away to another website or closing the browser window.)
 
+* <a name="1.20"></a>`1.20` After the "Deliver the Code" button has been pressed, the system shall not generate any more confirmation message or pop-ups of any sort regarding this invitation and/or registration of the new member. (We really do not want to piss off our existing members by interrupting their flow with annoying popups -- just as little as possible in order to register the new member without delay.)
 
-
-* ZZZ No way to cancel or close the pop-up window, other than navigate away from the site, or close the window -- therefore going offline (TODO link).
-
+* <a name="1.19"></a>`1.19` The system must store in the persistent storage (database) all the relationships between the inviting members and the newly registered members who used the existing members' invitation codes. (TODO link to UC11 - Grow Reputation). The use case ends.
 
 ## Subflows
 
@@ -41,7 +41,7 @@ The only way for anybody to join the Alpha Social Club is by invitation. This us
 
 * <a name="1.2"></a>`1.2` The use case begins when a member navigates to the "Invitations" tab on his/her profile and generates a new invitation code (TODO, reference to UI example 1).
 
-* <a name="1.3"></a>`1.3` The member delivers the code to the non-member by email, by bike messenger, by teleportation, or by any other means, to the non-member. The use case ends.
+* <a name="1.3"></a>`1.3` The member delivers the code to the non-member by email, by phone, by text message, by raven, by bike messenger, by teleportation, or by any other means. The use case ends.
 
 ## Alternative Flows
 
