@@ -44,10 +44,10 @@ The use case is started by a non-member. It allows him/her to become a member by
 
 * <a name="2.26"></a>`2.26` If the non-member successfully completes the main flow sequence of the following steps: 2.4 (TODO), 2.12 (TODO-link), 2.11 (TODO-link) and 2.13  (TODO-link); the non-member's status will have changed to an intermediate state. What it means is that he/she can now login to our website at any future time. However, until he/she submits the valid registration code, all he/she can see as an "intermediate non-member" is the form for the invitation code submission (see the example mockup below).
 
+* <a name="2.27"></a>`2.27` This subflow continues now with the main flow requirement 2.1 (TODO-link)
+
 ![Mockup for UC2-Register: Non-member logs-in to submit invitation code later](images/UC2-Register-Subflow-S1-Invitation-Code.png)<br>
 **An example mockup of a non-member login action to check invitation codes.**
-
-* <a name="2.27"></a>`2.27` This subflow continues now with the main flow requirement 2.1 (TODO-link)
 
 ## Alternative Flows
 

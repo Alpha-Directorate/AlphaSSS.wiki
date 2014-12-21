@@ -6,7 +6,7 @@ The only way for anybody to join the Alpha Social Club is by invitation. This us
 
 ## Preconditions
 
-* <a name="1.1"></a>`1.1` Only a member can invite a non-member to join the club. Therefore, for this use case to begin, the main flow of the *[Use Case 2 - Register]()* (TODO link) must have completed successfully.
+* <a name="1.1"></a>`1.1` Only a member can invite a non-member to join the club. Therefore, for this use case to begin, the main flow of the *[Use Case 2 - Register](UC2-Register#main-flow)* must have completed successfully.
 
 ## Main Flow
 
