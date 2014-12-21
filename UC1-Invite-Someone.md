@@ -2,7 +2,7 @@
 
 ## Brief Description
 
-The only way for anybody to join the Alpha Social Club is by invitation. This use case provides a mechanism for a member to invite any non-member to join and become a member.
+The only way for a non-member to join the Alpha Social Club is by invitation. This use case provides a mechanism for a member to invite any non-member to join the club and become a member.
 
 ## Preconditions
 
@@ -12,9 +12,9 @@ The only way for anybody to join the Alpha Social Club is by invitation. This us
 
 * <a name="1.12"></a>`1.12` There are 2 ways for a member to invite a non-member to join the club:
 
-  1. Deliver the invitation code automatically, in "real-time", in response to a request from the non-member who is using the system at the same time the member is. This case is described here in the Main Flow section.
+  1. Deliver the invitation code automatically, in "real-time", in response to a request from the non-member who is using the system at the same time the member is. This case is described here in the Main Flow section of this use case.
 
-  1. Generate an invitation code manually and deliver it through any external message (e.g. SMS, email, telephone call, Facebook, Twitter etc.) to a non-member. This case is described in [Subflow S-1](TODO link).
+  1. Generate an invitation code manually and deliver it through any external message (e.g. SMS, email, telephone call, Facebook, Twitter etc.) to a non-member. This case is described in the [Subflow S-1](#s-1-send-invitation-code-via-an-external-message) section of this use case.
 
 * <a name="1.13"></a>`1.13` While a member is active online, the system shall detect the member's presence and indicate it visually to other members and non-members who use the site. (TODO - system requirement - online presence detection.)
 
