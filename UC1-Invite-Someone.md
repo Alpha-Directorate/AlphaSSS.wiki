@@ -6,25 +6,17 @@ The only way for a non-member to join the Alpha Social Club is by invitation. Th
 
 ## Preconditions
 
-* <a name="1.1"></a>`1.1` Only a member can invite a non-member to join the club. Therefore, for this use case to begin, the main flow of the *[Use Case 2 - Register](UC2-Register#main-flow)* must have completed successfully.
+* <a name="1.1"></a>`1.1` Only a logged-in member can invite a non-member to join the club. Therefore, for this use case to begin, the main flow of the *[Use Case 2 - Register](UC2-Register#main-flow)* must have completed successfully.
 
 ## Main Flow
 
-* <a name="1.12"></a>`1.12` There are 2 ways for a member to invite a non-member to join the club:
+* <a name="1.12"></a>`1.12` This use case begins when a currently logged-in member uses the site and decides to issue an invitation to a non-member. There are 2 ways for the member to invite the non-member to join the club:
 
-  1. Deliver the invitation code automatically, in "real-time", in response to a request from the non-member who is using the system at the same time the member is. This case is described here in the Main Flow section of this use case.
+  1. Send the invitation code automatically, in "real-time", in response to a request from the non-member who is using the system at the same time as this member is. The scenario is described here in this Main Flow section of this use case.
 
-  1. Generate an invitation code manually and deliver it through any external message (e.g. SMS, email, telephone call, Facebook, Twitter etc.) to a non-member. This case is described in the [Subflow S-1](#s-1-send-invitation-code-via-an-external-message) section of this use case.
+  1. Generate an invitation code manually and deliver it through some external method of communication (e.g. SMS, email, telephone call, Facebook, Twitter etc.) to a non-member. The scenario is described in the *[Subflow S-1](#s-1-send-invitation-code-via-an-external-message)* below.
 
-* <a name="1.13"></a>`1.13` While a member is active online, the system shall detect the member's presence and indicate it visually to other members and non-members who use the site. (TODO - system requirement - online presence detection.)
-
-* <a name="1.14"></a>`1.14` When a non-member is browsing the member listings or profiles, the button "Request Invitation" should appear somewhere next to the online member's nickname/ avatar.
-
-* <a name="1.15"></a>`1.15` The button "Request Invitation" is only available to non-members and logged-out members (see also 2.25, TODO link). When a logged-in member is browsing through listings or profiles, the button "Request Invitation" must never appear anywhere on the site.
-
-* <a name="1.16"></a>`1.16` Any non-member, who is currently browsing the member listings or profiles, can press the "Request Invitation" button (TODO list to req. in UC12). When this event happens, the system shall attempt, in real-time, to deliver the message to the browser window of the requested member regardless of the page the member is currently displaying, see the mockup below (e.g. via AJAX technology.) 
-
-* <a name="1.17"></a>`1.17` The system shall generate the invitation code automatically (see system requirements for code generation rules, link TODO), without any additional action(s) required of the member, see the example mockup below.
+* <a name="1.17"></a>`1.17` If the invitation request is triggered in "real-time" by a non-member who presses the "Request Invitation" button (see also [UC12-Request Invitation](UC12-Request-Invitation#main-flow)), then the system shall generate the invitation code automatically (see system requirements for automatic code generation rules, link TODO), without any additional action(s) required of the member. See the example mockup below.
 
 ![Mockup for UC1-Invite Someone: Real-Time Invitation Code Request](images/UC1-Invite-Real-Time.png)<br>
 **An example mockup of the real-time non-member request with automatic code generation.**
@@ -56,10 +48,12 @@ TODO once the code is used to register a member successfully, it is invalidated.
 TODO once the code is generated, it may never be used again.
 TODO invitation code generation.
 
-* <a name="1.4"></a>`1.4` Note that a high-level of security is *not* necessary in this case. Invitation code strings should be as simple as possible:
+### Invitation Code Generation Rules
+
+* <a name="1.4"></a>`1.4` A high-level of security is *not* required for automatic codes generation. Invitation code strings should be simple. The basic string generation rules are as follows:
  * Length: 4-characters long.
  * Random combination of characters: 0-9, A-Z
-* The UI should display any letters in the codes as capitals. (Case-insensitive on validation, TODO – reference to Registration use case.)
+ * The UI should display any letters in the codes as capitals. (Case-insensitive on validation, TODO – reference to Registration use case.)
 * <a name="1.5"></a>`1.5` A member can generate one code at a time for each click on a button. There are no restrictions on how many codes can a member generate in any single session. However, there will be no bulk generation functionality, whereas a set of multiple invitation codes are generated with each single click.
 * <a name="1.6"></a>`1.6` Each invitation code shall be unique. If it is generated and displayed to the member once, it must be invalidated and never used again for this, or for any other, member.
 * <a name="1.7"></a>`1.7` In the future, after the large number of available unique codes have been exhausted, the length of the invitation code strings can increase to 5. (Approximately 1.7 million 4-character-long invitation codes. TODO link)
@@ -78,3 +72,4 @@ The information might be useful for some additional background while brainstormi
 1. [Viral Invites]( http://pluginferno.com/products/viral-invites/). Looks quite interesting. The plugin is not free, but we can purchase it if there it might be useful for us. If it is useless, then the [refund policy]( http://pluginferno.com/about/) is perfectly fine.
 1. [Invitation codes combinations number](http://math.stackexchange.com/questions/605450/using-the-english-alphabet-a-z-and-digits-0-9-how-many-combinations-are-possibl). The the lazy ones (like me), here's the math how to calculate the number of unique invitation codes.
 1. [Example of tabular UI at 1:15]( https://www.youtube.com/watch?v=u6_zl1nj3cs). The plugin Pie Register is not much useful for us for the purpose of this use case. But they are using invitation codes, and the UI presentation looks good – for inspiration.
+1. TODO: Explain why the "real-time" phrase is enclosed in quotes. (And also verify that it is done so everywhere.)
