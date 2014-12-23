@@ -10,22 +10,22 @@ The only way for a non-member to join the Alpha Social Club is by invitation. Th
 
 ## Main Flow
 
-* <a name="1.12"></a>`1.12` This use case begins when a currently logged-in member uses the site and decides to issue an invitation to a non-member. There are 2 ways for the member to invite the non-member to join the club:
+* <a name="1.12"></a>`1.12` This use case begins when a currently logged-in member uses the site and proceeds to issue an invitation to a non-member. There are 2 ways for the member to invite the non-member to join the club:
 
   1. Send the invitation code automatically, in "real-time", in response to a request from the non-member who is using the system at the same time as this member is. The scenario is described here in this Main Flow section of this use case.
 
   1. Generate an invitation code manually and deliver it through some external method of communication (e.g. SMS, email, telephone call, Facebook, Twitter etc.) to a non-member. The scenario is described in the *[Subflow S-1](#s-1-send-invitation-code-via-an-external-message)* below.
 
-* <a name="1.17"></a>`1.17` If the invitation request is triggered in "real-time" by a non-member who presses the "Request Invitation" button (see also [UC12-Request Invitation](UC12-Request-Invitation#main-flow)), then the system shall generate the invitation code automatically (see system requirements for automatic code generation rules, link TODO), without any additional action(s) required of the member. See the example mockup below.
+* <a name="1.17"></a>`1.17` If the invitation request is triggered in "real-time" by a non-member who presses the "Request Invitation" button (see also [UC12-Request Invitation](UC12-Request-Invitation#main-flow)), then the system shall generate the invitation code automatically, without any additional action(s) required of the member. See the example mockup below. See also System Requirements below, [Invitation Code Generation Rules](#invitation-code-generation-rules).
 
 ![Mockup for UC1-Invite Someone: Real-Time Invitation Code Request](images/UC1-Invite-Real-Time.png)<br>
 **An example mockup of the real-time non-member request with automatic code generation.**
 
-* <a name="1.18"></a>`1.18` The invitation message shall appear persistently and cannot be dismissed in any other way except by clicking on the "Deliver the Code" button. If the member does not click the button, and navigates to another page within our domain, then the invitation message must remain displayed or immediately re-displayed for as long as the member is on our site. Note: The intent of this requirement is to emphasize the importance of these requests, and to make sure that all such requests from  non-members to join the club are handled promptly. (Of course, we can do nothing about the user navigating away to another website or closing the browser window.)
+* <a name="1.18"></a>`1.18` The invitation message shall appear persistently and cannot be dismissed in any other way except by clicking on the "Deliver the Code" button. If the member does not click the button, and navigates to another page within our domain, then the invitation message must immediately pop up on any other page for as long as the member is on our site. Note: The intent of this requirement is to emphasize the importance of these requests, and to make sure that all such requests from  non-members to join the club are handled promptly. (Of course, we can do nothing about the user navigating away to another website or closing the browser window.)
 
-* <a name="1.21"></a>`1.21` The invitation popup message shall disappear automatically if the new member has already registered, and therefore the invitation code is no longer needed. (This situation might occur if the non-member receives multiple invitation codes, see the requirement... TODO link)
+* <a name="1.21"></a>`1.21` The invitation popup message shall disappear automatically if the new member has already registered, and therefore the invitation code is no longer needed. Note such situation might occur if the non-member receives multiple invitation codes, see [Several "Request Invitation" buttons clicked multiple times](UC12-Request-Invitation#s-1-several-request-invitation-buttons-clicked-multiple-times).
 
-* <a name="1.20"></a>`1.20` After the "Deliver the Code" button has been pressed, the message shall disappear, and the system shall not generate any more confirmation message or pop-ups of any sort regarding this specific invitation and/or registration of this new member. (We really do not want to piss off our existing members by interrupting their flow with annoying popups -- but in order to register the new member without delay we need to be just a bit "rude".)
+* <a name="1.20"></a>`1.20` After the "Deliver the Code" button has been pressed, the message shall disappear, and the system shall not generate any more confirmation message or pop-ups of any sort regarding this specific invitation and/or registration of this new member. (We really do not wish to piss off our existing members by interrupting their flow with annoying popups any more than necessary. But! in order to register the new member without delay we need to be just a little bit "pushy".)
 
 * <a name="1.19"></a>`1.19` The system must store in the persistent storage (database) all the relationships between the inviting members and the newly registered members who used the existing members' invitation codes. (TODO link to UC11 - Grow Reputation). The use case ends.
 
@@ -33,7 +33,10 @@ The only way for a non-member to join the Alpha Social Club is by invitation. Th
 
 ### S-1. Send invitation code via an external message.
 
-* <a name="1.2"></a>`1.2` The use case begins when a member navigates to the "Invitations" tab on his/her profile and generates a new invitation code (TODO, reference to UI example 1).
+* <a name="1.2"></a>`1.2` This subflow begins when a member navigates to his "Invitations" section on the left-side navigation menu.
+
+![Mockup for UC1-Invite Someone: Manual Code Generation Step 1](images/UC12-Request-Invitation-Generate-Step-1.png)<br>
+**An example mockup of manual invitation code generation, step 1**
 
 * <a name="1.3"></a>`1.3` The member delivers the code to the non-member by email, by phone, by text message, by raven, by bike messenger, by teleportation, or by any other means. We do not care how it happens, as it happens outside of our system. The use case ends.
 
