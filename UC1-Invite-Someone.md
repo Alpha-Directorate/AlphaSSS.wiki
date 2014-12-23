@@ -33,10 +33,17 @@ The only way for a non-member to join the Alpha Social Club is by invitation. Th
 
 ### S-1. Send invitation code via an external message.
 
-* <a name="1.2"></a>`1.2` This subflow begins when a member navigates to his "Invitations" section on the left-side navigation menu.
+* <a name="1.2"></a>`1.2` This subflow begins when a member navigates to his "Invitations" section on the left-side navigation menu. See the example mockup below.
 
-![Mockup for UC1-Invite Someone: Manual Code Generation Step 1](images/UC12-Request-Invitation-Generate-Step-1.png)<br>
+* <a name="1.22"></a>`1.22` The member clicks on the button to generate a new invitation code. See the mockup below.
+
+![Mockup for UC1-Invite Someone: Manual Code Generation Step 1](images/UC1-Request-Invitation-Generate-Step-1.png)<br>
 **An example mockup of manual invitation code generation, step 1**
+
+* <a name="1.23"></a>`1.23` The system generates a new unique invitation code, and the user interface displays the code in-place (e.g. using AJAX technology) without redirecting the user to a different page. See the mockup below.
+
+![Mockup for UC1-Invite Someone: Manual Code Generation Step 2](images/UC1-Request-Invitation-Generate-Step-2.png)<br>
+**An example mockup of manual invitation code generation, step 2**
 
 * <a name="1.3"></a>`1.3` The member delivers the code to the non-member by email, by phone, by text message, by raven, by bike messenger, by teleportation, or by any other means. We do not care how it happens, as it happens outside of our system. The use case ends.
 
