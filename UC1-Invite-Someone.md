@@ -25,9 +25,7 @@ The only way for a non-member to join the Alpha Social Club is by invitation. Th
 
 * <a name="1.21"></a>`1.21` The invitation popup message shall disappear automatically if the new member has already registered, and therefore the invitation code is no longer needed. Note such situation might occur if the non-member receives multiple invitation codes, see [Several "Request Invitation" buttons clicked multiple times](UC12-Request-Invitation#s-1-several-request-invitation-buttons-clicked-multiple-times).
 
-* <a name="1.20"></a>`1.20` After the "Deliver the Code" button has been pressed, the message shall disappear, and the system shall not generate any more confirmation message or pop-ups of any sort regarding this specific invitation and/or registration of this new member. (We really do not wish to piss off our existing members by interrupting their flow with annoying popups any more than necessary. But! in order to register the new member without delay we need to be just a little bit "pushy".)
-
-* <a name="1.19"></a>`1.19` The system must store in the persistent storage (database) all the relationships between the inviting members and the newly registered members who used the existing members' invitation codes. (TODO link to UC11 - Grow Reputation). The use case ends.
+* <a name="1.20"></a>`1.20` After the "Deliver the Code" button has been pressed, the message shall disappear, and the system shall not generate any more confirmation message or pop-ups of any sort regarding this specific invitation and/or registration of this new member. (We really do not wish to piss off our existing members by interrupting their flow with annoying popups any more than necessary. But! in order to register the new member without delay we need to be just a little bit "pushy".) The use case ends.
 
 ## Subflows
 
@@ -53,24 +51,20 @@ None.
 
 ## Additional System Requirements
 
-TODO Associate any code generated with individual member and track them in database.
-TODO once the code is used to register a member successfully, it is invalidated.
-TODO once the code is generated, it may never be used again.
-TODO invitation code generation.
-
 ### Invitation Code Generation Rules
 
 * <a name="1.4"></a>`1.4` A high-level of security is *not* required for automatic codes generation. Invitation code strings should be simple. The basic string generation rules are as follows:
  * Length: 4-characters long.
  * Random combination of characters: 0-9, A-Z
- * The UI should display any letters in the codes as capitals. (Case-insensitive on validation, TODO – reference to Registration use case.)
+ * The UI should display any letters in the codes as capitals.
+ * The code is always case insensitive, for example, 'abc1' is identical to 'ABC1'. See also [UC2, Code User Input Validation Requirements](UC2-Register#e-1-invitation-code-validation-fails).
 * <a name="1.5"></a>`1.5` A member can generate one code at a time for each click on a button. There are no restrictions on how many codes can a member generate in any single session. However, there will be no bulk generation functionality, whereas a set of multiple invitation codes are generated with each single click.
 * <a name="1.6"></a>`1.6` Each invitation code shall be unique. If it is generated and displayed to the member once, it must be invalidated and never used again for this, or for any other, member.
-* <a name="1.7"></a>`1.7` In the future, after the large number of available unique codes have been exhausted, the length of the invitation code strings can increase to 5. (Approximately 1.7 million 4-character-long invitation codes. TODO link)
+* <a name="1.7"></a>`1.7` In the future, after the large number of available unique codes have been exhausted, the length of the invitation code strings can increase to 5. (Approximately [1.7 million](http://math.stackexchange.com/questions/605450/using-the-english-alphabet-a-z-and-digits-0-9-how-many-combinations-are-possibl) 4-character-long invitation codes.)
 * <a name="1.8"></a>`1.8` Any existing invitation code must be invalidated (see 1.6, above) after it has been used to successfully register a new member.
-* <a name="1.9"></a>`1.9` Any existing invitation code must be invalidated (see 1.6, above) if it has not been used to register a new member within 24 hours from the time of its generation. Note the time should be calibratable (we might adjust it in the future). Therefore, please do not hard-code the numeric value in the code. Use a constant.
-* <a name="1.10"></a>`1.10` In the persistent storage (database), the system should store the relationships of which member invited which member. This information will be very important for the future *Use Case 11 - Points Accumulation* (TODO link to the use case). (TODO, no encryption, what other information to store?)
-* <a name="1.11"></a>`1.11` From the UI point of view, the invitation functionality should be implemented as a new page accessible from the left-menu navigation element on the Member page titled "Invitations". (TODO – create a mockup).
+* <a name="1.9"></a>`1.9` Any existing invitation code must be invalidated (see 1.6, above) if it has not been used to register a new member within 24 hours from the time of its generation.
+* <a name="1.25"></a>`1.25` The code expiration time should be calibratable since it is very possible we might wish to easily adjust it in the future. Therefore, please do not hard-code the numeric value in the code. Use a constant. Any  front-end user messages should also refer to the calibration constant and not a hard coded text.
+* <a name="1.10"></a>`1.10` Any code generated by any  member must be tracked and stored in the persistent storage (database). Here's some (but probably not all) information that I imagine should be stored: the member who the code was generated for, date-time generated, date-time expired, who used the code to register. This information will be very important for the future *UC11 - Grow Reputation* (TODO link to the use case).
 
 ## Notes
 
@@ -82,4 +76,3 @@ The information might be useful for some additional background while brainstormi
 1. [Viral Invites]( http://pluginferno.com/products/viral-invites/). Looks quite interesting. The plugin is not free, but we can purchase it if there it might be useful for us. If it is useless, then the [refund policy]( http://pluginferno.com/about/) is perfectly fine.
 1. [Invitation codes combinations number](http://math.stackexchange.com/questions/605450/using-the-english-alphabet-a-z-and-digits-0-9-how-many-combinations-are-possibl). The the lazy ones (like me), here's the math how to calculate the number of unique invitation codes.
 1. [Example of tabular UI at 1:15]( https://www.youtube.com/watch?v=u6_zl1nj3cs). The plugin Pie Register is not much useful for us for the purpose of this use case. But they are using invitation codes, and the UI presentation looks good – for inspiration.
-1. TODO: Explain why the "real-time" phrase is enclosed in quotes. (And also verify that it is done so everywhere.)
