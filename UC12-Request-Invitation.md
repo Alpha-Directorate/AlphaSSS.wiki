@@ -62,7 +62,3 @@ TODO (Need UC8 - Participate in Forum).
 
 * <a name="12.8"></a>`12.8` Our system should be designed and capable of detecting the member's presence online. One possibility is to interface via custom API to [iFlyChat](www.iflychat.com). This issue needs to be further discussed.
 
-## Notes
-
-*This section does not introduce any more requirements, just a variety of notes and comments.* They might be useful as reminders, additional background, and for brainstorming, evolving and designing the use case.
-
