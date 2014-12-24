@@ -2,14 +2,17 @@
 
 ## Brief Description
 
-The use case is typically started by a non-member. It allows him/her to request an invitation code in order to complete the registration. See also: [UC2-Register]() (Link TODO).
+The use case is typically started by a non-member (it may also be started by logged-out member.) It allows him/her to request an invitation code to register as a new member. See also: *[Use Case 2 - Register](UC2-Register)*.
 
 ## Preconditions
 
-* <a name="12.11"></a>`12.11` This use case can be started by any user who is *not* currently logged in. In fact, since we do not have a rule *"one account per one person"*, any existing member can log out and go through this [registration use case 2]() (TODO link) to create a new, separate account. See also: [UC4 - Log In/Out]() (TODO link).
+* <a name="12.11"></a>`12.11` This use case can be started by any user who is *not* currently logged-in. In fact, since we do not have a rule *"one account per one person"*, any existing member can log out and go start *[UC2 - Register]()* use case to create a new, separate membership account. See also: *[UC4 - Log In/Out]()* (TODO link).
 
 ## Main Flow
 
+* <a name="12.13"></a>`12.13` While any non-member, or a logged-out member, is browsing the members' listings or profiles, the button "Request Invitation" should appear somewhere next to the online member's nickname/ avatar. The button must never appear while a logged-in member is browsing the site. See also, *[System Requirement 12.8](#12.8)*.
+
+* <a name="TODO.16"></a>`TODO.16` (TODO - wrong number.) Any non-member, who is currently browsing the member listings or profiles, can press the "Request Invitation" button (TODO list to req. in UC12). When this event happens, the system shall attempt, in real-time, to deliver the message to the browser window of the requested member regardless of the page the member is currently displaying, see the mockup below (e.g. via AJAX technology.) 
 * <a name="12.1"></a>`12.1` The use case begins when a non-member navigates to the "Browse" page(s) and clicks on the button "Request invitation" *[(S-1)](#s-1-several-request-invitation-buttons-clicked-multiple-times)* (TODO link). The "Request Invitation" button appears only next to the members who are currently online (see the mockup below). Also, see [UC3 - Browse Listing]() (TODO link).
 
 ![Mockup for UC12-Request Invitation: Browse Member Listing to Request Invitation](images/UC12-Request-Invitation-Step-1.png)<br>
@@ -50,10 +53,10 @@ TODO - Pending the elaboration of the UC8 - Participate in Forum.
 ![Mockup for UC12-Request Invitation: The Member is Now Offline](images/UC12-Request-Invitation-Error-Offline-Member.png)<br>
 **An example mockup of the error message when the member went offline.**
 
-## Additional System Requirements
+## System Requirements
 
 * <a name="12.10"></a>`12.10` Display messages in-place, on current pages, as AJAX popups or overlays. Links above in all the places where AJAX is mentioned. (TODO)
-* <a name="12.8"></a>`12.8` Presence detection (TODO).
+* <a name="12.8"></a>`12.8` Our system should be designed and capable of detecting the member's presence online. One possibility is to interface via custom API to [iFlyChat](www.iflychat.com). This issue needs to be further discussed.
 
 ## Notes
 
