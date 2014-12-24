@@ -47,7 +47,8 @@ The only way for a non-member to join the Alpha Social Club is by invitation. Th
 
 ## Alternative Flows
 
-None.
+### E-1. A member cannot generate a valid code to invite himself/herself.
+TODO.
 
 ## System Requirements
 
