@@ -16,14 +16,14 @@ The only way for a non-member to join the Alpha Social Club is by invitation. Th
 
   1. Generate an invitation code manually and deliver it through some external method of communication (e.g. SMS, email, telephone call, Facebook, Twitter etc.) to a non-member. The scenario is described in the *[Subflow S-1](#s-1-send-invitation-code-via-an-external-message)* below.
 
-* <a name="1.17"></a>`1.17` If the invitation request is triggered in "real-time" by a non-member who presses the "Request Invitation" button (see also [UC12-Request Invitation](UC12-Request-Invitation#main-flow)), then the system shall generate the invitation code automatically, without any additional action(s) required of the member. See the example mockup below. See also System Requirements below, [Invitation Code Generation Rules](#invitation-code-generation-rules).
+* <a name="1.17"></a>`1.17` If the invitation request is triggered in "real-time" by a non-member who presses the "Request Invitation" button (see also *[UC12 - Request Invitation](UC12-Request-Invitation#main-flow)*), then the system shall generate the invitation code automatically, without any additional action(s) required of the member. See the example mockup below. See also *[System Requirements - Invitation Code Generation Rules](#invitation-code-generation-rules)* below.
 
 ![Mockup for UC1-Invite Someone: Real-Time Invitation Code Request](images/UC1-Invite-Real-Time.png)<br>
 **An example mockup of the real-time non-member request with automatic code generation.**
 
 * <a name="1.18"></a>`1.18` The invitation message shall appear persistently and cannot be dismissed in any other way except by clicking on the "Deliver the Code" button. If the member does not click the button, and navigates to another page within our domain, then the invitation message must immediately pop up on any other page for as long as the member is on our site. Note: The intent of this requirement is to emphasize the importance of these requests, and to make sure that all such requests from  non-members to join the club are handled promptly. (Of course, we can do nothing about the user navigating away to another website or closing the browser window.)
 
-* <a name="1.21"></a>`1.21` The invitation popup message shall disappear automatically if the new member has already registered, and therefore the invitation code is no longer needed. Note such situation might occur if the non-member receives multiple invitation codes, see [UC12, S-1:Several "Request Invitation" buttons clicked multiple times](UC12-Request-Invitation#s-1-several-request-invitation-buttons-clicked-multiple-times).
+* <a name="1.21"></a>`1.21` The invitation popup message shall disappear automatically if the new member has already registered, and therefore the invitation code is no longer needed. Note such situation might occur if the non-member receives multiple invitation codes, see *[UC12, S-1. Several "Request Invitation" buttons clicked multiple times](UC12-Request-Invitation#s-1-several-request-invitation-buttons-clicked-multiple-times)*.
 
 * <a name="1.20"></a>`1.20` After the "Deliver the Code" button has been pressed, the message shall disappear, and the system shall not generate any more confirmation message or pop-ups of any sort regarding this specific invitation and/or registration of this new member. (We really do not wish to piss off our existing members by interrupting their flow with annoying popups any more than necessary. But! in order to register the new member without delay we need to be just a little bit "pushy".) The use case ends.
 
@@ -49,7 +49,7 @@ The only way for a non-member to join the Alpha Social Club is by invitation. Th
 
 None.
 
-## Additional System Requirements
+## System Requirements
 
 ### Invitation Code Generation Rules
 
@@ -57,7 +57,7 @@ None.
  * Length: 4-characters long.
  * Random combination of characters: 0-9, A-Z
  * The UI should display any letters in the codes as capitals.
- * The code is always case insensitive, for example, 'abc1' is identical to 'ABC1'. See also [UC2, E-1, Code User Input Validation Requirements](UC2-Register#e-1-invitation-code-validation-fails).
+ * The code is always case insensitive, for example, 'abc1' is identical to 'ABC1'. See also *[UC2, E-1. Code User Input Validation Requirements](UC2-Register#e-1-invitation-code-validation-fails)*.
 * <a name="1.5"></a>`1.5` A member can generate one code at a time for each click on a button. There are no restrictions on how many codes can a member generate in any single session. However, there will be no bulk generation functionality, whereas a set of multiple invitation codes are generated with each single click.
 * <a name="1.6"></a>`1.6` Each invitation code shall be unique. If it is generated and displayed to the member once, it must be invalidated and never used again for this, or for any other, member.
 * <a name="1.7"></a>`1.7` In the future, after the large number of available unique codes have been exhausted, the length of the invitation code strings can increase to 5. (Approximately [1.7 million](http://math.stackexchange.com/questions/605450/using-the-english-alphabet-a-z-and-digits-0-9-how-many-combinations-are-possibl) 4-character-long invitation codes.)
