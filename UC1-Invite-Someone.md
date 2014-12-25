@@ -60,7 +60,7 @@ TODO.
  * The UI should display any letters in the codes as capitals.
  * The code is always case insensitive, for example, 'abc1' is identical to 'ABC1'. See also *[UC2, E-1. Code User Input Validation Requirements](UC2-Register#e-1-invitation-code-validation-fails)*.
 * <a name="1.5"></a>`1.5` A member can generate one code at a time for each click on a button. There are no restrictions on how many codes can a member generate in any single session. However, there will be no bulk generation functionality, whereas a set of multiple invitation codes are generated with each single click.
-* <a name="1.6"></a>`1.6` Each invitation code shall be unique. If it is generated and displayed to the member once, it must be invalidated and never used again for this, or for any other, member.
+* <a name="1.6"></a>`1.6` Each invitation code shall be unique.
 * <a name="1.7"></a>`1.7` In the future, after the large number of available unique codes have been exhausted, the length of the invitation code strings can increase to 5. (Approximately [1.7 million](http://math.stackexchange.com/questions/605450/using-the-english-alphabet-a-z-and-digits-0-9-how-many-combinations-are-possibl) 4-character-long invitation codes.)
 * <a name="1.8"></a>`1.8` Any existing invitation code must be invalidated (see 1.6, above) after it has been used to successfully register a new member.
 * <a name="1.9"></a>`1.9` Any existing invitation code must be invalidated (see 1.6, above) if it has not been used to register a new member within 24 hours from the time of its generation.
