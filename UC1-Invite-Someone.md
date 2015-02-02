@@ -18,10 +18,8 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 * <a name="1.17"></a>`1.17` In the first scenario, if the invitation request is triggered in "real-time" by a non-member who presses the "Request Invitation" button (see also *[UC12 - Request Invitation](UC12-Request-Invitation#main-flow) <sup>TODO: create</sup>*), then the system shall generate the invitation code automatically with no additional actions required of the member. See the example mockup below. See also *[System Requirements - Invitation Code Generation Rules](#invitation-code-generation-rules) <sup>TODO: fix</sup>* below.
 
-<a href="images/UC1-Invite-Real-Time.png" target="_blank"><img src="images/UC1-Invite-Real-Time.png" alt="TODO" /></a>
-
-![Mockup for UC1-Invite Someone: Real-Time Invitation Code Request](images/UC1-Invite-Real-Time.png)  
-**An example mockup of the "real-time" non-member request with automatic code generation.**
+<a href="images/UC1-Invite-Real-Time.png" target="_blank"><img src="images/UC1-Invite-Real-Time.png" alt="Use Case 1, Screen 1, real-time non-member invitation code request" /></a>  
+**An example mockup of the "real-time" non-member request with automatic code generation.** <a href="images/UC1-Invite-Real-Time.png" target="_blank">(Enlarge)</a>
 
 * <a name="1.18"></a>`1.18` The invitation message shall appear persistently and cannot be dismissed in any other way except by clicking on the "Deliver the Code" button. If the member does not click the button, and navigates to another page within our domain (for example, by typing a URL in the browser), then the invitation message must immediately pop up on any other page for as long as the member is on our site. *Note: The intent of this requirement is to emphasize the importance of such requests from non-members, and to make sure that all such requests are handled promptly. (Of course, we can do nothing about the user navigating away to another website or closing the browser window.)*
 
