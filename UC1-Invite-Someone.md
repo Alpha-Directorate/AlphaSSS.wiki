@@ -18,6 +18,8 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 * <a name="1.17"></a>`1.17` In the first scenario, if the invitation request is triggered in "real-time" by a non-member who presses the "Request Invitation" button (see also *[UC12 - Request Invitation](UC12-Request-Invitation#main-flow) <sup>TODO: create</sup>*), then the system shall generate the invitation code automatically with no additional actions required of the member. See the example mockup below. See also *[System Requirements - Invitation Code Generation Rules](#invitation-code-generation-rules) <sup>TODO: fix</sup>* below.
 
+<a href="images/UC1-Invite-Real-Time.png" target="_blank"><img src="images/UC1-Invite-Real-Time.png" alt="TODO" /></a>
+
 ![Mockup for UC1-Invite Someone: Real-Time Invitation Code Request](images/UC1-Invite-Real-Time.png)  
 **An example mockup of the "real-time" non-member request with automatic code generation.**
 
