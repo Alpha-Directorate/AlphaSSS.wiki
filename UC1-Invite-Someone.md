@@ -21,8 +21,16 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 <a href="images/UC1-Invite-Real-Time.png" target="_blank"><img src="images/UC1-Invite-Real-Time.png" alt="Use Case 1, Screen 1, real-time non-member invitation code request" /></a>  
 **An example mockup of the "real-time" non-member request with automatic code generation.** <a href="images/UC1-Invite-Real-Time.png" target="_blank">(Enlarge)</a>
 
-* <a name="1.18"></a>`1.18` The invitation message shall appear persistently and cannot be dismissed in any other way except by clicking on the "Deliver the Code" button. If the member does not click the button, and navigates to another page within our domain (for example, by typing a URL in the browser), then the invitation message must immediately pop up on any other page for as long as the member is on our site. *Note: The intent of this requirement is to emphasize the importance of such requests from non-members, and to make sure that all such requests are handled promptly. (Of course, we can do nothing about the user navigating away to another website or closing the browser window.)*
+* <a name="1.18"></a>`1.18` The invitation message shall appear persistently and cannot be dismissed in any other way except by clicking on the "Deliver the Code" button. If the member does not click the button, and navigates to another page within our domain (for example, by typing a URL in the browser), then the invitation message must immediately pop up on any other page for as long as the member is on our site. *Note: The intent of this requirement is to emphasize the importance of such requests from non-members, and to ensure that they are handled promptly. (Of course, we can do nothing about the user navigating away to another website or closing the browser window.)*
 
-* <a name="1.21"></a>`1.21` The invitation popup message shall disappear automatically if the new member has already registered, and therefore the invitation code is no longer needed. For example, such situation might occur if the non-member receives multiple invitation codes, see *[UC12, S-1. Several "Request Invitation" buttons clicked multiple times](UC12-Request-Invitation#s-1-several-request-invitation-buttons-clicked-multiple-times) <sup>TODO: create</sup>*.
+* <a name="1.21"></a>`1.21` The invitation popup message shall automatically disappear if the new member has already registered, and therefore the invitation code is no longer needed. For example, such situation might occur if the non-member receives multiple invitation codes, see *[UC12, S-1. Several "Request Invitation" buttons clicked multiple times](UC12-Request-Invitation#s-1-several-request-invitation-buttons-clicked-multiple-times) <sup>TODO: create</sup>*.
 
+* <a name="1.20"></a>`1.20` After the "Deliver the Code" button has been pressed, the message shall disappear. (These kind of modal popup messages are rather annoying. However, the frictionless registration of new members is overriding the added friction for existing members.) The use case ends.
 
+## Subflows
+
+### S-1. Send invitation code via an external message.
+
+* <a name="1.2"></a>`1.2` This subflow begins when a member navigates to his "Invitations" tab area via the left-side navigation menu. See the example mockup below.
+
+* <a name="1.22"></a>`1.22` The member clicks on the button "Generate Invitation Code" to produce the invite code. See the mockup below.
