@@ -43,5 +43,4 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 <a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank"><img src="images/UC1-Request-Invitation-Generate-Step-2.png" alt=" Use Case 1, Screen 3, manual invitation generation by the member – step 2" /></a>
 **An example mockup of manual invitation code generation, step 2** <a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank">(Enlarge.)</a>
 
-
-
+* <a name="1.3"></a>`1.3` The member delivers the code to the non-member outside of AlphaSSS system: for example, by email, by phone, by text message, by bike messenger, by owl, by teleportation, etc. We do not care how this happens. The use case ends.
