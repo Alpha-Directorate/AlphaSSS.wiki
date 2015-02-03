@@ -40,5 +40,6 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 * <a name="1.23"></a>`1.23` The system generates a new unique invitation code, and the user interface displays the code dynamically in-place (e.g. using AJAX technology). There should be no redirection to another page. See the mockup below.
 
-<a href="images/UC1-Request-Invitation-Generate-Step-2.png"><img src="images/UC1-Request-Invitation-Generate-Step-2.png" alt=" Use Case 1, Screen 3, manual invitation generation by the member – step 2 /></a>"
+<a href="images/UC1-Request-Invitation-Generate-Step-2.png"><img src="images/UC1-Request-Invitation-Generate-Step-2.png" alt=" Use Case 1, Screen 3, manual invitation generation by the member – step 2" /></a>
 **An example mockup of manual invitation code generation, step 2** <a href=" images/UC1-Request-Invitation-Generate-Step-2.png " target="_blank">(Enlarge.)</a>  
+
