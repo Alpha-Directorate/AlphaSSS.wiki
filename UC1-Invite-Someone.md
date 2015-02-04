@@ -40,7 +40,36 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 * <a name="1.23"></a>`1.23` The system generates a new unique invitation code, and the user interface displays the code dynamically in-place (e.g. using AJAX technology). There should be no redirection to another page. See the mockup below.
 
-<a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank"><img src="images/UC1-Request-Invitation-Generate-Step-2.png" alt=" Use Case 1, Screen 3, manual invitation generation by the member – step 2" /></a>
+<a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank"><img src="images/UC1-Request-Invitation-Generate-Step-2.png" alt=" Use Case 1, Screen 3, manual invitation generation by the member – step 2" /></a>  
 **An example mockup of manual invitation code generation, step 2** <a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank">(Enlarge.)</a>
 
-* <a name="1.3"></a>`1.3` The member delivers the code to the non-member outside of AlphaSSS system: for example, by email, by phone, by text message, by bike messenger, by owl, by teleportation, etc. We do not care how this happens. The use case ends.
+* <a name="1.3"></a>`1.3` The member can now deliver the code to the non-member via any means he/she chooses: by email, by phone, by text message, by bike messenger, by owl, by teleportation, etc. *Note the item `1.3` is not truly our requirement since all the actions occur outside of AlphaSSS system*. The use case ends.
+
+## Alternative Flows
+
+### E-1. A member cannot generate a valid code to invite himself/herself.
+
+*TODO: stub*  
+
+## System Requirements
+
+### Invitation Code Generation Rules
+
+* <a name="1.4"></a>`1.4` A high-level of security is *not* required for automatic codes generation. Invitation code strings should be short and simple. The basic string generation rules are as follows:
+
+ * Length: 4-characters long.
+ * Random combination of only these characters: 0-9, A-Z
+ * The UI should display all letters in the codes as capitals.
+ * The code is always case insensitive, for example, 'abc1' is identical to 'aBC1'. See also *[UC2, E-1. Code User Input Validation Requirements]()<sup>TODO: create</sup>*.
+
+* <a name="1.5"></a>`1.5` A member can generate one code at a time for each click on a button. There are no restrictions on how many codes can a member generate in any single session. However, there will be no bulk generation functionality, whereas a set of multiple invitation codes are generated with each single click.
+
+* <a name="1.6"></a>`1.6` Each invitation code shall be unique.
+
+* <a name="1.7"></a>`1.7` In the future, after the large number of available unique codes have been exhausted, the length of the invitation code strings can increase to 5 (then 6, then 7, etc.). Note there are approximately [1.7 million](http://math.stackexchange.com/questions/605450/using-the-english-alphabet-a-z-and-digits-0-9-how-many-combinations-are-possibl) 4-character-long invitation code combinations.
+
+* <a name="1.8"></a>`1.8` Any existing invitation code must be invalidated (see `1.6`, above) after it has been used to complete a new member registration.
+
+* <a name="1.9"></a>`1.9` Any existing invitation code must be invalidated (see 1.6, above) if it has not been used to register a new member within 24 hours from the time of its generation.
+
+* <a name="1.25"></a>`1.25` The code expiration time should be a calibratable so that it is easy to adjust it in the future. Do not hard-code the value. Code "defensively" to avoid potential future bugs.
