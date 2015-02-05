@@ -2,7 +2,7 @@
 
 ## Brief Description
 
-The only way for a non-member to join AlphaSSS is by invitation. This use case provides a mechanism for a member to invite any non-member to join and become a member.
+The only way for a non-member to join AlphaSSS is by invitation. This use case provides a mechanism for a member to invite any non-member to join AlphaSSS. See also *[Use Case 12 - Request Invitation]( UC12-Request-Invitation)*.
 
 ## Preconditions
 
