@@ -20,7 +20,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 * <a name="12.2"></a>`12.2` After the non-member clicks the "Request Invitation" button, the system shall attempt in "real-time" to deliver the message to the the requested member. A confirmation is displayed on the same page to show that the invitation request has been sent. See also the *[System Requirement - 12.10](#12.10)* and *[E-1](#e-1-member-to-whom-request-has-been-sent-is-now-offline)* below.
 
 <a href="images/UC12-Request-Invitation-Confirmation.png" target="_blank"><img src="images/UC12-Request-Invitation-Confirmation.png" alt="Use Case 12, Screen 2, confirmation that request has been sent." /></a><br>
-**An example mockup of the confirmation that request has been sent. <sup>TODO: fix mockup</sup>** <a href="UC12-Request-Invitation-Confirmation.png" target="_blank">(Enlarge.)</a>
+**An example mockup of the confirmation that request has been sent.** <sup>TODO: fix mockup</sup> <a href="images/UC12-Request-Invitation-Confirmation.png" target="_blank">(Enlarge.)</a>
 
 * <a name="12.3"></a>`12.3` After the member clicks on the button to "Deliver the Code", see *[UC1 - Invite Someone, Requirement 1.18](UC1-Invite-Someone#1.18) <sup>TODO: link</sup>*, the system displays to the non-member the newly generated invitation code with a link/button to complete the registration, see an example mockup below. The use case ends.
 
