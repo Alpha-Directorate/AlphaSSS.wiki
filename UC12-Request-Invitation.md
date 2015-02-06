@@ -12,8 +12,8 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 * <a name="12.13"></a>`12.13` While a non-member is browsing the member listings or profiles, the buttons "Request Invitation" should appear next to the nickname/ avatar of all the online members, see the mockup below. See also *[System Requirement 12.8](#12.8) <sup>TODO: link</sup>* below.
 
-<a href="images/UC12-Request-Invitation-Step-1.png " target="_blank"><img src="images/UC12-Request-Invitation-Step-1.png " alt="Use Case 12, Screen 1, request invitation, step 1" /></a><br>
-**An example mockup of non-member requesting invitation.** <a href="images/UC12-Request-Invitation-Step-1.png " target="_blank">(Enlarge.)</a>
+<a href="images/UC12-Request-Invitation-Step-1.png" target="_blank"><img src="images/UC12-Request-Invitation-Step-1.png" alt="Use Case 12, Screen 1, request invitation, step 1" /></a><br>
+**An example mockup of non-member requesting invitation.** <a href="images/UC12-Request-Invitation-Step-1.png" target="_blank">(Enlarge.)</a>
 
 * <a name="12.14"></a>`12.14` The button "Request Invitation" must never appear anywhere on the site for any *logged-in* member who is browsing the site.
 
