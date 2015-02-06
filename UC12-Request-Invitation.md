@@ -8,12 +8,12 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 ## Main Flow
 
-* <a name="12.1"></a>`12.1` The use case begins when a non-member browses the members listing and clicks on the button "Request invitation" *[(S-1)](#s-1-several-request-invitation-buttons-clicked-multiple-times) <sup>TODO: link</sup>*, see the mockup below. See also *(UC3 - Browse Listing) <sup>TODO: create</sup>*.
+* <a name="12.1"></a>`12.1` The use case begins when a non-member browses the members listing and clicks on the button "Request invitation" *[(S-1)](#s-1-several-request-invitation-buttons-clicked-multiple-times)*, see the mockup below. See also *[UC3 - Browse Listing]() <sup>TODO: create</sup>*.
 
-* <a name="12.13"></a>`12.13` While a non-member is browsing the member listings or profiles, the button "Request Invitation" should appear next to the nickname/ avatar of all the online members, see the mockup below. See also *[System Requirement 12.8](#12.8)* below.
+* <a name="12.13"></a>`12.13` While a non-member is browsing the member listings or profiles, the buttons "Request Invitation" should appear next to the nickname/ avatar of all the online members, see the mockup below. See also *[System Requirement 12.8](#12.8) <sup>TODO: link</sup>* below.
 
-![Mockup for UC12-Request Invitation: Browse Member Listing to Request Invitation](images/UC12-Request-Invitation-Step-1.png)  
-**An example mockup of non-member requesting invitation.**
+<a href="images/UC12-Request-Invitation-Step-1.png " target="_blank"><img src="images/UC12-Request-Invitation-Step-1.png " alt="Use Case 12, Screen 1, request invitation, step 1" /></a><br>
+**An example mockup of non-member requesting invitation.** <a href="images/UC12-Request-Invitation-Step-1.png " target="_blank">(Enlarge.)</a>
 
 * <a name="12.14"></a>`12.14` The button "Request Invitation" must never appear anywhere on the site for any *logged-in* member who is browsing the site.
 
