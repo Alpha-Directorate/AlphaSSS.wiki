@@ -46,7 +46,7 @@ Stub. <sup>TODO: Create UC8 - Participate in Forum</sup>
 
 ### E-1. Member, to whom request has been sent, is now offline.
 
-* <a name="12.7"></a>`12.7` The system may not be always able to respond rapidly – in real-time and with perfect synchronicity – to a member's change of presence (online vs. offline). If the non-member sends a request for invitation code to the member who has been online just a moment ago, but the actual presence has changed in the meantime to offline, then the invitation code shall not be delivered to the member. See also the [requirement 12.8](#12.8) below.
+* <a name="12.7"></a>`12.7` The system may not always be able to respond rapidly – in real-time and with perfect synchronicity – to a member's change of presence (online vs. offline). If the non-member sends a request for invitation code to the member who has been online just a moment ago, but the actual presence has changed in the meantime to offline, then the invitation code shall not be delivered to the member. See also the [requirement 12.8](#12.8) below.
 
 * <a name="12.9"></a>`12.9` In the scenario described in `12.7` above, the system will display an error message on the same page so that the non-member can take further action, see also the requirement `12.10` and an example mockup below. The use case continues.
 
