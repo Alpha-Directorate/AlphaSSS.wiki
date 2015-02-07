@@ -1,3 +1,6 @@
+## Brief Description
+
+The only way for a non-member to join AlphaSSS is by invitation. This use case provides a mechanism for a non-member to request an invitation code to join AlphaSSS. See also *[Use Case 1 - Invite Someone](UC1-Invite-Someone)*.
 
 ## Preconditions
 
@@ -30,3 +33,30 @@
 ### S-1. Several "Request Invitation" buttons clicked
 
 * <a name="12.4"></a>`12.4` The non-member can click the "Request Invitation" button for one or more members who are currently online. See also requirement [`12.1`]( #12.1) above.
+
+* <a name="12.5"></a>`12.5` The system shall deliver, in real-time, the invitation code requests to all members whose "Request Invitation" buttons have been clicked. See also *[UC1 - Invite Someone, requirement 1.17](UC1-Invite-Someone#1.17)*.
+
+* <a name="12.6"></a>`12.6` When one or more of the members accepts the non-member's request, only *one* invitation code must be displayed to the non-member. This must be the code that comes from the member who is the first, i.e. *the fastest* to respond and to click on the button "Deliver the Code". See also the [requirement 12.3](#12.3) above. The use case ends.
+
+### S-2. Request invitation code by posting in the general forum.
+
+Stub. <sup>TODO: Create UC8 - Participate in Forum)</sup>
+
+## Alternative Flows
+
+### E-1. Member, to whom request has been sent, is now offline.
+
+* <a name="12.7"></a>`12.7` The system may not be always able to respond rapidly – in real-time and with perfect synchronicity – to a member's change of presence (online vs. offline). If the non-member sends a request for invitation code to the member who has been online just a moment ago, but the actual presence has changed in the meantime to offline, then the invitation code shall not be delivered to the member. See also the [requirement 12.8](#12.8) below.
+
+* <a name="12.9"></a>`12.9` In the scenario described in `12.7` above, the system will display an error message on the same page so that the non-member can take further action, see also the requirement `12.10` and an example mockup below. The use case continues.
+
+![Mockup for UC12-Request Invitation: The Member is Now Offline](images/UC12-Request-Invitation-Error-Offline-Member.png)<br>
+**An example mockup of the error message when the member has just gone offline.**
+
+## System Requirements
+
+* <a name="12.10"></a>`12.10` All the user feedback display messages, such as alerts or confirmations, should be displayed in-place without redirecting the user to a new page. Use AJAX or jQuery popups or overlays (or any such similar technology).
+
+* <a name="12.15"></a>`12.15` The alerts or confirmation messages, specified in requirements 12.10 above, can be closed by the user by clicking on the [X] button in the top-right corner, as shown in the example mockup sketches above.
+
+* <a name="12.8"></a>`12.8` The system should be designed and capable of detecting the member's presence online vs. offline. One possibility is to interface via custom API to [iFlyChat](www.iflychat.com). Note this requirement is non-trivial. We need to further investigate and discuss the requirement to determine the implementation strategies: short-term vs. long-term.
