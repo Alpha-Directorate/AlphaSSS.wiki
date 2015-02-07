@@ -24,7 +24,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 * <a name="12.3"></a>`12.3` After the member clicks on the button to "Deliver the Code", see *[UC1 - Invite Someone, Requirement 1.18](UC1-Invite-Someone#1.18) <sup>TODO: link</sup>*, the system displays to the non-member the newly generated invitation code with a link/button to complete the registration, see an example mockup below. The use case ends.
 
-<a href="images/UC12-Request-Invitation-Code-Delivered.png" target="_blank"><img src="images/UC12-Request-Invitation-Code-Delivered.png" alt="Use Case 12, Screen 2, confirmation that request has been sent." /></a><br> 
+<a href="images/UC12-Request-Invitation-Code-Delivered.png" target="_blank"><img src="images/UC12-Request-Invitation-Code-Delivered.png" alt="Use Case 12, Screen 3, confirmation that request has been sent." /></a><br> 
 **An example mockup of the newly generated invitation code.** 
 <a href="images/UC12-Request-Invitation-Code-Delivered.png" target="_blank">(Zoom)</a>
 
@@ -40,7 +40,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 ### S-2. Request invitation code by posting in the general forum.
 
-Stub. <sup>TODO: Create UC8 - Participate in Forum)</sup>
+Stub. <sup>TODO: Create UC8 - Participate in Forum</sup>
 
 ## Alternative Flows
 
@@ -50,8 +50,9 @@ Stub. <sup>TODO: Create UC8 - Participate in Forum)</sup>
 
 * <a name="12.9"></a>`12.9` In the scenario described in `12.7` above, the system will display an error message on the same page so that the non-member can take further action, see also the requirement `12.10` and an example mockup below. The use case continues.
 
-![Mockup for UC12-Request Invitation: The Member is Now Offline](images/UC12-Request-Invitation-Error-Offline-Member.png)<br>
-**An example mockup of the error message when the member has just gone offline.**
+<a href="images/UC12-Request-Invitation-Error-Offline-Member.png" target="_blank"><img src="images/UC12-Request-Invitation-Error-Offline-Member.png" alt="Use Case 12, Screen 4, alert that the member went offline." /></a><br> 
+**An example mockup of the newly generated invitation code.** 
+<a href="images/UC12-Request-Invitation-Error-Offline-Member.png" target="_blank">(Zoom)</a>
 
 ## System Requirements
 
