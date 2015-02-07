@@ -9,3 +9,4 @@ Navigation
 ### Software Specifications
 
 ### Development Process
+* [**Story Points Estimation**](Story-points-definition)
