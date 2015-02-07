@@ -5,7 +5,7 @@ Navigation
 
 * [**UC1 - Invite Someone**](UC1-Invite-Someone)
 * [**UC2 - Register**](UC2-Register)
-* [**UC9 - Private Group Chat**](UC9-Private-Group-Chat)
+* [**UC9 - Private Group Chat**](UC9-Private-Group-Chat) <sup>TODO: needs work</sup>
 * [**UC12 - Request Invitation**](UC12-Request-Invitation)
 
 ### Software Specifications
