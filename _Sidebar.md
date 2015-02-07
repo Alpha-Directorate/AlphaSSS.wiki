@@ -14,6 +14,8 @@ Navigation
 ### Software Specifications
 
 ### Development Process
+* [**Installation – Local Environment**](Installation)
+* [**CONTRIBUTING**](CONTRIBUTING)
 * [**Project Management**](Project-Management)
 * [**Story Points Estimation**](Story-points-definition)
-* [**Installation – Local Environment**](Installation)
+
