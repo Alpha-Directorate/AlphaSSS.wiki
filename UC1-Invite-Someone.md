@@ -6,7 +6,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 ## Preconditions
 
-* <a name="1.1"></a>`1.1` Only a logged-in member can invite a non-member to join AlphaSSS. Therefore, for this use case to begin, the main flow of the *[Use Case 4 - Register]() <sup>TODO: create</sup>* must have completed successfully.
+* <a name="1.1"></a>`1.1` Only a logged-in member can invite a non-member to join AlphaSSS. Therefore, for this use case to begin, the main flow of the *[Use Case 4 – Log In/Out]() <sup>TODO: create</sup>* must have completed successfully.
 
 ## Main Flow
 
