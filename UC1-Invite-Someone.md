@@ -25,7 +25,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 * <a name="1.21"></a>`1.21` The invitation popup message shall automatically disappear if the new member has already registered, and therefore the invitation code is no longer needed. For example, such situation might occur if the non-member receives multiple invitation codes, see *[Use Case 12, Subflow S-1. Several "Request Invitation" buttons clicked](UC12-Request-Invitation#s-1-several-request-invitation-buttons-clicked)*.
 
-* <a name="1.20"></a>`1.20` After the "Deliver the Code" button has been pressed, the message shall disappear. (These kind of modal popup messages are rather annoying. However, the frictionless registration of new members is overriding the added friction for existing members.) The use case ends.
+* <a name="1.20"></a>`1.20` After the "Deliver the Code" button has been pressed, the message shall disappear. *Note these kind of modal popup messages are rather annoying. However, for this user functionality, fast and frictionless registration of new members is overriding the unfortunate added friction for the existing members.* The use case ends.
 
 ## Subflows
 
