@@ -10,7 +10,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 * <a name="12.1"></a>`12.1` The use case begins when a non-member browses the members listing and clicks on the button "Request invitation" *[(S-1)](#s-1-several-request-invitation-buttons-clicked)*, see the mockup below. See also *[Use Case 3 - Browse Listing]() <sup>TODO: create</sup>*.
 
-* <a name="12.13"></a>`12.13` While a non-member is browsing the member listings or profiles, the buttons "Request Invitation" should appear next to the nickname/ avatar of all the online members, see the mockup below. See also *[System Requirement - 12.8](#12.8)* below.
+* <a name="12.3"></a>`12.3` After the member clicks on the button to "Deliver the Code", see *[Use Case 1 - Invite Someone, Main Flow - 1.18](UC1-Invite-Someone#1.18)*, the system displays to the non-member the newly generated invitation code with a link/button to complete the registration *[(S-3)]() <sup>TODO: link</sup>*, see an example mockup below. The use case ends.
 
 <a href="images/UC12-Request-Invitation-Step-1.png" target="_blank"><img src="images/UC12-Request-Invitation-Step-1.png" alt="Use Case 12, Screen 1, request invitation, step 1" /></a><br>
 **An example mockup of non-member requesting invitation.** <a href="images/UC12-Request-Invitation-Step-1.png" target="_blank">(Zoom)</a>
@@ -41,6 +41,10 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 ### S-2. Request invitation code by posting in the general forum
 
 *TODO: Stub. Need Use Case 8 - Participate in Forum.*
+
+### S-3. Non-member continues to register after code is displayed
+
+* <a name="12.16"></a>`12.16` During the existing browser session, the non-member my click on one of the two links leading to the registration pages: (1) persistent navigation "Register" button or (2) "register now" link in the confirmation message, see *[(12.3)](#12.3)* and the example mockup above.
 
 ## Alternative Flows
 
