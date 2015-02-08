@@ -55,7 +55,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 ### Invitation Code Generation Rules
 
-* <a name="1.4"></a>`1.4` A high-level of security is *not* required for automatic codes generation. Invitation code strings should be short and simple. The basic string generation rules are as follows:
+* <a name="1.4"></a>`1.4` A high-level of security is *not* a high priority for automatic codes generation. Invitation code strings should be short and simple. The basic string generation rules are as follows:
 
  * Length: 4-characters long.
  * Random combination of only these characters: 0-9, A-Z
