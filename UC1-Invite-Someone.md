@@ -64,7 +64,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 * <a name="1.5"></a>`1.5` A member can generate one code at a time for each click on a button. There are no restrictions on how many codes can a member generate in any single session. However, there will be no bulk generation functionality, whereas a set of multiple invitation codes are generated with each single click.
 
-* <a name="1.6"></a>`1.6` Each invitation code shall be unique.
+* <a name="1.6"></a>`1.6` Each invitation code shall be unique. After a code value has been generated and displayed once, the same value may never be generated again – regardless if this code has been used or not.
 
 * <a name="1.7"></a>`1.7` In the future, after the large number of available unique codes have been exhausted, the length of the invitation code strings can increase to 5 (then 6, then 7, etc.). Note there are approximately [1.7 million](http://math.stackexchange.com/questions/605450/using-the-english-alphabet-a-z-and-digits-0-9-how-many-combinations-are-possibl) 4-character-long invitation code combinations.
 
