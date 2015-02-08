@@ -60,4 +60,4 @@ Stub. <sup>TODO: create</sup>. *Note: need Use Case 8 - Participate in Forum.*
 
 * <a name="12.15"></a>`12.15` The alerts or confirmation messages, as specified in requirements `12.10` directly above, can be closed by the user by clicking on the [X] button in the top-right corner, as shown in the example mockup sketches above.
 
-* <a name="12.8"></a>`12.8` The system should be capable of detecting the member's presence online vs. offline. Note this requirement is non-trivial. One possibility is to interface via custom API to [iFlyChat](iflychat.com). We need to further investigate and discuss the requirement to determine the implementation strategies: short-term vs. long-term.
+* <a name="12.8"></a>`12.8` The system should be capable of detecting the member's presence online vs. offline. Note this requirement is non-trivial. One possibility is to interface via custom API to [iFlyChat]( https://iflychat.com/). We need to further investigate and discuss the requirement to determine the implementation strategies: short-term vs. long-term.
