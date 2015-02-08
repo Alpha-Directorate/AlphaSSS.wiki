@@ -78,11 +78,10 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 ## Notes
 
-The following is based on my prior research. *These are not requirements – just a few related notes.*
-The information might be useful for some additional background while brainstorming, designing and implementing the use case.
+The following information is based on my prior research. *These are not requirements – just a few related notes.* They might be useful as some additional background while brainstorming, designing and implementing this use case.
 
-1. [Easy Invitation Codes]( https://wordpress.org/plugins/baw-invitation-codes/) plugin. It is no longer maintained by the developer. Therefore, it should not be relied upon for the purpose of our project. However, the code inspection might be useful to help expand or brainstorm on the ideas contained within.
-1. [CM Invitation codes]( https://www.cminds.com/cmdownloads/cm-invitation-codes/). I know nothing about this site or its author.
-1. [Viral Invites]( http://pluginferno.com/products/viral-invites/). Looks quite interesting. This plugin is not free, but we can purchase it if there it might be useful for us. They have a [refund policy]( http://pluginferno.com/about/).
-1. [Invitation codes combinations number](http://math.stackexchange.com/questions/605450/using-the-english-alphabet-a-z-and-digits-0-9-how-many-combinations-are-possibl). For the lazy ones (like me), here's the math showing the total number of unique invitation code combinations.
-1. [Example of tabular UI at 1:15]( https://www.youtube.com/watch?v=u6_zl1nj3cs). The plugin Pie Register is not much useful for us for the purpose of this use case. But they are using invitation codes, and the UI presentation looks good. It's just a general idea.
+1. [Easy Invitation Codes]( https://wordpress.org/plugins/baw-invitation-codes/) plugin. It is no longer maintained by the developer. Therefore, it should not be relied upon for the purpose of our project. However, a code inspection might be useful to help us expand or brainstorm the ideas.
+1. [CM Invitation codes]( https://www.cminds.com/cmdownloads/cm-invitation-codes/). I know nothing about this site or its author. Little information is provided.
+1. [Viral Invites]( http://pluginferno.com/products/viral-invites/). Looks quite interesting. The plugin is not free, but we can purchase it if we believe it might be useful. There is a [refund policy]( http://pluginferno.com/about/).
+1. [Invitation codes combinations number](http://math.stackexchange.com/questions/605450/using-the-english-alphabet-a-z-and-digits-0-9-how-many-combinations-are-possibl). For the lazy ones (like me), that's the math showing the total number of unique invitation code combinations.
+1. [Example of tabular UI at 1:15]( https://www.youtube.com/watch?v=u6_zl1nj3cs). The plugin Pie Register is not much useful for us for the purpose of this use case. But they are using invitation codes. I put it here because the UI looks good. That's the basic idea.
