@@ -17,7 +17,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 * <a name="12.14"></a>`12.14` The button "Request Invitation" must never appear anywhere on the site for any *logged-in* member who is browsing the site.
 
-* <a name="12.2"></a>`12.2` After the non-member clicks the "Request Invitation" button, the system shall attempt in "real-time" to deliver the message to the the requested member. A confirmation is displayed on the same page to show that the invitation request has been sent. See also *[System Requirement - 12.10](#12.10)* and *[(E-1)](#e-1-member-to-whom-request-has-been-sent-is-now-offline)* below.
+* <a name="12.2"></a>`12.2` After the non-member clicks the "Request Invitation" button, the system shall attempt in "real-time" to deliver the message to the the requested member. A confirmation is displayed on the same page to show that the invitation request has been sent. See also *[(12.10)](#12.10)* and *[(E-1)](#e-1-member-to-whom-request-has-been-sent-is-now-offline)* below.
 
 <a href="images/UC12-Request-Invitation-Confirmation.png" target="_blank"><img src="images/UC12-Request-Invitation-Confirmation.png" alt="Use Case 12, Screen 2, confirmation that request has been sent." /></a><br>
 **An example mockup of the confirmation that request has been sent.** <sup>TODO: fix mockup</sup> <a href="images/UC12-Request-Invitation-Confirmation.png" target="_blank">(Zoom)</a>
@@ -60,4 +60,4 @@ Stub. <sup>TODO: create</sup>. *Note: need Use Case 8 - Participate in Forum.*
 
 * <a name="12.15"></a>`12.15` The alerts or confirmation messages, as specified in requirements `12.10` directly above, can be closed by the user by clicking on the [X] button in the top-right corner, as shown in the example mockup sketches above.
 
-* <a name="12.8"></a>`12.8` The system should be capable of detecting the member's presence online vs. offline. Note this requirement is non-trivial. One possibility is to interface via custom API to [iFlyChat](www.iflychat.com). We need to further investigate and discuss the requirement to determine the implementation strategies: short-term vs. long-term.
+* <a name="12.8"></a>`12.8` The system should be capable of detecting the member's presence online vs. offline. Note this requirement is non-trivial. One possibility is to interface via custom API to [iFlyChat](iflychat.com). We need to further investigate and discuss the requirement to determine the implementation strategies: short-term vs. long-term.
