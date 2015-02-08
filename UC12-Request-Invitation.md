@@ -40,7 +40,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 ### S-2. Request invitation code by posting in the general forum
 
-Stub. <sup>TODO: create</sup>. *Note: need Use Case 8 - Participate in Forum.*
+*TODO: Stub. Need Use Case 8 - Participate in Forum.*
 
 ## Alternative Flows
 
