@@ -1,58 +1,41 @@
-# Values And Guiding Principles
 
-### Our Fundamental Values
+# The Vision, or Big Picture
+*(in tiny tweet-size paragraphs)*
 
-`1` AlphaSSS is a vision of an **online nation** with its own government, micro-economy and *strategic action fields*<sup>TODO: explain</sup>. It is only a vision for now since we are developing it as we speak.  
+### Fundamental Values
 
-`2` AlphaSSS is **pseudonymous**. Absolutely no personal information is collected. Anonymity does not imply criminality or nefarious intent, but the right protected by the Constitution (of my country, United States). Anonymity means liberty. Freedom.  
+1. We are **self-governing**. F, T, G, Y, etc. sites set and enforce rules, terms of service, privacy policy. But we want our members to do it.
 
-`3` We believe that **cryptocurrency** is the future of financial economy. That's why we believe in Bitcoin. AlphaSSS will always be free to use. Any token donations will be appreciated.  
+1. The world needs **anonymity**. Freedom of speech is the foundation of Democracy. The right to be anonymous is protected by the US constitution.
 
-## Two Fundamental Principles
+1. **Cryptocurrency** is changing the transactional economies of the world. If you don't believe it yet, you will. Soon. We use Bitcoin.
 
-There are two self-evident and inviolable rights that are given to all the members of the Alpha Social Club community:
+### Self-governance
 
-1. **The Right to Privacy**  
-Privacy is inviolable. Thus, we require all the members to be anonymous. This social space shall not keep any privately identifiable data about members. We explicitly refuse and forbid to store any such information.  
+1. AlphaSSS is a **virtual nation** without borders. We shall never exclude anybody who abides by our community laws. We shall never discriminate.
 
+1. We have **separated** the founding company Alpha Directorate from AlphaSSS. The company cannot participate, set rules or govern AlphaSSS.
 
-2. **The Right to Self-Governance**  
-Self-governance is inviolable. The members shall establish, judge and enforce rules, and direct the development and growth of the community. This social space shall not be an autocracy run by a corporate entity.
+1. **Constitution** sets in motion the foundation of the national laws. While the founding company drafted it, the citizens may change it.
 
-## Corollaries
+1. As befits a democracy, there shall be 3 **government branches**: legislative, executive and judicial. And they shall serve the people.
 
-### Initial formation
+1. Government shall consist only of citizen members, and not the founding company. **Popular elections** will be held frequently (e.g. monthly).
 
-In accordance with the second principle, the role of the company is not to govern but to establish the initial settlement. After the establishment, the company representatives shall step down.   
+1. The citizens shall enforce **law and order** within AlphaSSS. They shall elect sheriffs, who will monitor appropriate behavior of the community.
 
-It is important to recognize that a sufficient number of members must exist in order for the community to be able self-govern itself.
+1. The founding company: **laws of the land**.
 
-### Transparency
+### Anonymity, or Rather Pseudonymity, to Be Exact
 
-A dichotomy exists between individual *[Right to Privacy](#two-fundamental-principles)* principle and the information freedom: the transparency. Thus, the dichotomy must be resolved through the community discussion, voting  and establishment of rules on a case-by-case basis.
+1. An **anonymous** pamphlet inspired colonies to declare and fight for independence from the Brits in 1776. The United States have begun to stir.
 
-During the initial formation of the community, it is inevitable that the company shall make judgment calls where such dichotomies exist. In the future, the company-established rules may be modified through the community self-governance process.
+1. Anonymity does not imply nefarious intent. Anonymity is noble, freedom-giving and **liberating**. Yet, anonymous or not, all must obey the laws.
 
-### Open Source
+1. **pseudonymity**
 
-The company supports open source community and makes all software and system development documentation available [freely to the public](/LICENSE.txt). Go ahead and fork us. Please.
+1. **email**
 
-Indeed, we are deeply grateful to and inspired by all the pioneers of open source software that preceded us. It is thus the company's grand dream to enable a movement of a true *Open-Source Self-Government*. Wouldn't that be grand!
+1. **IP address**
 
-### Status Ranking
-
-During the initial formation of the community, the company shall establish a ranking system that awards each member for his/her contribution to the community. The self-government leaders shall be selected from the top contributors.
-
-For example, any activity such as a vote, a forum post, an invitation code issuance, or a new member registration will be awarded points increasing the member ranking.
-
-The initial ranking rules shall be openly published. At a future time, once the self-government has been established, the rules can be modified following the community debate and vote.
-
-### Voluntary Help
-
-### Voluntary Donations
-
-### Payment Anonymity
-
-### Existence Within The Founding Company
-
-### Existence Within The US
+### The Game-Changing Nature of Cryptocurrency
