@@ -1,5 +1,5 @@
 
-# The Vision, or Big Picture
+# The Vision
 *(in tiny tweet-size paragraphs)*
 
 ### Fundamental Values
