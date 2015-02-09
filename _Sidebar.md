@@ -1,7 +1,7 @@
 Navigation
 -------
 
-### [Overview – Big Picture](Overview-or-Big-Picture)
+### [The Vision (Big Picture)](Overview-or-Big-Picture)
 
 ### User Requirements
 
@@ -18,4 +18,3 @@ Navigation
 * [**Installation – Local Environment**](Installation)
 * [**Project Management**](Project-Management)
 * [**Story Points Estimation**](Story-points-definition)
-
