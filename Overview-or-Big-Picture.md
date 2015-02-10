@@ -1,4 +1,4 @@
-# The Vision
+# The Vision of AlphaSSS.com
 *(in tiny tweet-size lists)*
 
 ### Fundamental Values
