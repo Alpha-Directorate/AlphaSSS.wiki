@@ -3,13 +3,13 @@
 
 ### Fundamental Values
 
-1. We are **self-governing**. F, T, G+, Y, etc. companies set and enforce rules, terms of service, privacy policy. We want our members to do so.
+1. We are **self-governing**. Companies like F, T, G+, Y set and enforce rules, terms of service or privacy policy. We want our members to do so.
 
 1. The world needs **anonymity**. Freedom of speech is the foundation of Democracy. The right to be anonymous is protected by the US Constitution.
 
 1. **Cryptocurrency** is changing the transactional economies of the world. If you don't believe it yet, you will. Soon. We use Bitcoin.
 
-#### Self-governance
+### Self-governance
 
 1. AlphaSSS is a virtual **nation** without borders. We do not discriminate. We shall never exclude anybody who abides by the laws of the nation.
 
@@ -25,7 +25,7 @@
 
 1. However, the company may **intervene** or advise the government when the community actions potentially threaten or endanger the company itself.
 
-#### Anonymity (or Pseudonymity) – Elaboration
+### Anonymity (or Pseudonymity) – Elaboration
 
 1. An **anonymous** pamphlet inspired colonies to declare and fight for independence from the Brits in 1776. The United States began to form.
 
@@ -45,7 +45,7 @@
 
 1. All your external network communications to/from AlphaSSS pass through **SSL/HTTPS**. Nothing that you transmit or receive is humanly readable.
 
-#### The Game-Changing Nature of Cryptocurrency
+### The Game-Changing Nature of Cryptocurrency
 
 1. We integrate **Bitcoin wallet** for reasons above: your privacy and right to be anonymous. Yet any democratic nation must transact lawfully.
 
