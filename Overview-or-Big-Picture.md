@@ -45,7 +45,7 @@
 
 1. All your external network communications to/from AlphaSSS pass through **SSL/HTTPS**. Nothing that you transmit or receive is humanly readable.
 
-### The Game-Changing Nature of Cryptocurrency
+### Cryptocurrency (Bitcoin) – Changing Everything
 
 1. We integrate **Bitcoin wallet** for reasons above: your privacy and right to be anonymous. Yet any democratic nation must transact lawfully.
 
