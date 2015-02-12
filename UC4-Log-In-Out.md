@@ -22,7 +22,7 @@ See the mockup below
 
 * <a name="4.2"></a>`4.2` When the visitor clicks on either one of the two "Log-In" links, he/she is redirected to the WordPress log-in screen. See the mockup below.
 
-* <a name="4.7"></a>`4.7` The default WordPress logo shall be replaced with AlphaSSS custom logo. (TODO: needs to be created.)
+* <a name="4.7"></a>`4.7` The default WordPress logo shall be replaced with AlphaSSS custom logo. See the mockup below. (TODO: needs to be created.)
 
 <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-2.png" alt="Use Case 4, Default WordPress Login Screen Mockup" /></a><br>
 **An example mockup of default log-in screen.** <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank">(Zoom)</a>
