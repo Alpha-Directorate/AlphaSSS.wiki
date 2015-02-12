@@ -6,7 +6,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 ## Preconditions
 
-* <a name="12.11"></a>`12.11` This use case can be started by any user who is *not* currently logged-in, see *[Use Case 4 - Log In/Out]() <sup>TODO: create</sup>*. The primary purpose of the use case is for the non-member to request invitation code. Note that there is no rule "one account per one person". Therefore, any member can log out and start *[Use Case 2 - Register](UC2-Register)* to create a new and distinct membership account (provided of course that he/she has a valid invitation code).
+* <a name="12.11"></a>`12.11` This use case can be started by any user who is *not* currently logged-in, see *[UC4 - Log In/Out](UC4-Log-In-Out)*. The primary purpose of the use case is for the non-member to request invitation code. Note that there is no rule "one account per one person". Therefore, any member can log out and start *[Use Case 2 - Register](UC2-Register)* to create a new and distinct membership account (provided of course that he/she has a valid invitation code).
 
 ## Main Flow
 
