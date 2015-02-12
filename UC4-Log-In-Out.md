@@ -22,6 +22,11 @@ See the mockup below
 
 * <a name="4.2"></a>`4.2` When the visitor clicks on either one of the two "Log-In" links, he/she is redirected to the WordPress log-in screen. See the mockup below.
 
+<a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-2.png" alt="Use Case 4, Default WordPress Login Screen Mockup" /></a><br>
+**An example mockup of default log-in screen.** <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank">(Zoom)</a>
+
+* <a name="4.3"></a>`4.3` If the login is successful, then the WordPress default behavior continues and the member is redirected to the site theme user interface.
+
 * <a name="4.5"></a>`4.5` The following dynamic navigation elements shall **not** be displayed in the log-in state:
   * "Register".
   * "Login".
@@ -29,11 +34,6 @@ See the mockup below
 * <a name="4.6"></a>`4.6` The dynamic navigation elements "Logout" shall **not** be displayed as a visible AlphaSSS navigation menu choice. The only way to perform the logout action is this: the member shall hover in the top-right corner of the default BuddyBoss black navigation strip with the nickname and avatar. On hover, a menu will appears with the "Log Out" menu selection. After the member chooses the "Log Out" action, the use case ends.
 
 See the mockup below
-
-<a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-2.png" alt="Use Case 4, Default WordPress Login Screen Mockup" /></a><br>
-**An example mockup of default log-in screen.** <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank">(Zoom)</a>
-
-* <a name="4.3"></a>`4.3` If the login is successful, then the WordPress default behavior continues and the member is redirected to the site theme user interface.
 
 ## Subflows
 
