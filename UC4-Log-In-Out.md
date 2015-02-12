@@ -25,15 +25,16 @@ See the mockup below
 <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-2.png" alt="Use Case 4, Default WordPress Login Screen Mockup" /></a><br>
 **An example mockup of default log-in screen.** <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank">(Zoom)</a>
 
-* <a name="4.3"></a>`4.3` If the login is successful, then the WordPress default behavior continues and the member is redirected to the site theme user interface.
+* <a name="4.3"></a>`4.3` If the login is successful, then the WordPress default behavior continues and the member is redirected to the site theme user interface. See the mockup below.
 
-* <a name="4.5"></a>`4.5` The following dynamic navigation elements shall **not** be displayed in the log-in state:
-  * "Register".
-  * "Login".
+* <a name="4.5"></a>`4.5` The following dynamic navigation elements shall **not** be displayed in the log-in state. See the mockup below.
+  * "Register"
+  * "Login"
 
-* <a name="4.6"></a>`4.6` The dynamic navigation elements "Logout" shall **not** be displayed as a visible AlphaSSS navigation menu choice. The only way to perform the logout action is this: the member shall hover in the top-right corner of the default BuddyBoss black navigation strip with the nickname and avatar. On hover, a menu will appears with the "Log Out" menu selection. After the member chooses the "Log Out" action, the use case ends.
+<a href="images/UC4-Log-In-Out-Screen-3.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-3.png" alt="Use Case 4, Successful Login State Screen" /></a><br>
+**An example mockup of successful login state screen.** <a href="images/UC4-Log-In-Out-Screen-3.png" target="_blank">(Zoom)</a>
 
-See the mockup below
+* <a name="4.6"></a>`4.6` Regardless of the state, the dynamic navigation elements "Logout" shall **never** be immediately visible as a navigation choice. The only way to perform the logout action is  as follows: the member shall hover in the top-right corner of the default BuddyBoss black navigation strip on the nickname or avatar. On the hover event, a menu will appears with the "Log Out" menu selection. After the member chooses the "Log Out" selection, the use case ends.
 
 ## Subflows
 
