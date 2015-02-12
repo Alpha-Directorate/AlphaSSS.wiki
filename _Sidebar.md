@@ -12,3 +12,11 @@ Navigation
 * [**UC4 - Log In/Out**](UC4-Log-In-Out)
 * [**UC9 - Private Group Chat**](UC9-Private-Group-Chat) <sup>TODO: needs work</sup>
 * [**UC12 - Request Invitation**](UC12-Request-Invitation)
+
+### Software Specifications
+
+### Development Process
+* [**CONTRIBUTING**](CONTRIBUTING)
+* [**Installation – Local Environment**](Installation)
+* [**Project Management**](Project-Management)
+* [**Story Points Estimation**](Story-points-definition)
