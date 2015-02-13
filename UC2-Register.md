@@ -10,6 +10,8 @@ The use case is started by a non-member. It allows him/her to become a member by
 
 ## Main Flow
 
+*Definition: A pre-member is a user who has partially completed registration  by submitting his nickname and password. However he has not provided a valid invitation code yet; therefore, his registration is incomplete.*
+
 * <a name="2.4"></a>`2.4` The use case begins when a non-member navigates to the first page of the registration flow, where he/she enters and submits the nickname and the password. The password must be submitted twice (see the mockup below).
 
 * <a name="2.12"></a>`2.12` On the first registration page, the non-member must click inside the checkbox to confirm that he/she is of adult age (see the mockup below).
@@ -23,6 +25,8 @@ The use case is started by a non-member. It allows him/her to become a member by
 
 ![Mockup for UC2-Register: Intermediate Confirmation](images/UC2-Register-Confirmation.png)<br>
 **An example mockup of the intermediate registration confirmation.**
+
+* <a name="2.29"></a>`2.29` After the non-member clicks on the "Next" button and proceeds to the final registration page (see the mockup below), the status of the member changes to *pre-member*. (See the definition above.)
 
 * <a name="2.1"></a>`2.1` On the final registration page, the non-member enters and submits the invitation code into the text field (see the mockup below).
 
@@ -40,9 +44,9 @@ The use case is started by a non-member. It allows him/her to become a member by
 
 ## Subflows
 
-### S-1. Non-member submits invitation code at a later time.
+### S-1. Pre-member submits invitation code at a later time.
 
-* <a name="2.26"></a>`2.26` If the non-member successfully completes the main flow sequence of the following steps listed above: *[(2.4)](#2.4)*, *[(2.12)](#2.12)*, *[(2.11)](#2.11)* and *[(2.13)](#2.13)*; then the non-member should be able to log in to the site at a future time. However, until he/she submits the valid invitation code, this non-member can only log in to check if he/she has received an invitation code, and then use it to complete the final registration step. See also an example mockup below.
+* <a name="2.26"></a>`2.26` (TODO – edit this requirement.) If the non-member successfully completes the main flow sequence of the following steps listed above: *[(2.4)](#2.4)*, *[(2.12)](#2.12)*, *[(2.11)](#2.11)* and *[(2.13)](#2.13)*; then the non-member should be able to log in to the site at a future time (TODO – need to link to Log In/ Out Subflow). However, until he/she submits the valid invitation code, this non-member can only log in to check if he/she has received an invitation code, and then use it to complete the final registration step. See also an example mockup below.
 
 * <a name="2.27"></a>`2.27` This subflow continues with the main flow requirement *[(2.1)](#2.1)*
 
@@ -52,6 +56,8 @@ The use case is started by a non-member. It allows him/her to become a member by
 ## Alternative Flows
 
 ### E-1. Invitation code validation fails.
+
+* <a name="2.28"></a>`2.28` *Before* testing any invitation code validation rules, see *[(2.8)](#2.8)* below, the system shall *first* remove any blank space characters from the user input. (So for example: a user input string: "   X YZ  7 " is converted to "XYZ7" before validation can begin).
 
 * <a name="2.8"></a>`2.8` The invitation code is *invalid* if:
 
