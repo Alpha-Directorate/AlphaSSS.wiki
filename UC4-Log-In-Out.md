@@ -27,7 +27,7 @@ See the mockup below
 <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-2.png" alt="Use Case 4, Default WordPress Login Screen Mockup" /></a><br>
 **An example mockup of default log-in screen.** <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank">(Zoom)</a>
 
-* <a name="4.3"></a>`4.3` If the login is successful *[(S-1)](#s-1-user-has-forgotten-password)*, *[(E-1)](#e-1-login-attempt-failure)*, then the WordPress default behavior continues, and the member is redirected to the site theme user interface. See the mockup below.
+* <a name="4.3"></a>`4.3` If the login is successful *[(S-1)](#s-1-user-has-forgotten-password)*, *[(E-1)](#e-1-login-attempt-failure)*, then the WordPress default behavior continues, and the member is redirected to the site theme user interface *[(S-2)](#s-2-pre-member-logs-in)*. See the mockup below.
 
 * <a name="4.5"></a>`4.5` The following dynamic navigation elements shall **not** be displayed in the log-in state. See the mockup below.
   * "Register"
