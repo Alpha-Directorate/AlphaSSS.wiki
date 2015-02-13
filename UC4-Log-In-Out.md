@@ -44,6 +44,12 @@ See the mockup below
 
 TODO. Because email is not collected (considered as private and personal piece of data), a new strategy for password recovery/ reset must be devised.
 
+### S-2. Pre-member logs in
+
+*Definition: A pre-member is a user who has partially completed registration  by submitting his nickname and password. However he has not provided a valid invitation code yet; therefore, his registration is incomplete.*
+
+TODO – continue.
+
 ### E-1. Login attempt failure
 
 This is a carryover default WordPress behavior. No changes.
