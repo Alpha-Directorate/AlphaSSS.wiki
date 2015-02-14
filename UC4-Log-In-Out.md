@@ -22,12 +22,12 @@ See the mockup below
 
 * <a name="4.2"></a>`4.2` When the visitor clicks on either one of the two "Log-In" links, he/she is redirected to the WordPress log-in screen. See the mockup below.
 
-* <a name="4.7"></a>`4.7` The default WordPress logo shall be replaced with AlphaSSS custom logo. See the mockup below. (TODO: needs to be created.)
+* <a name="4.7"></a>`4.7` The default WordPress logo shall be replaced with AlphaSSS custom logo. See the mockup below. (TODO: need to hire an artist to create a logo.)
 
 <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-2.png" alt="Use Case 4, Default WordPress Login Screen Mockup" /></a><br>
 **An example mockup of default log-in screen.** <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank">(Zoom)</a>
 
-* <a name="4.3"></a>`4.3` If the login is successful *[(S-1)](#s-1-user-has-forgotten-password)*, *[(E-1)](#e-1-login-attempt-failure)*, then the WordPress default behavior continues, and the member is redirected to the site theme user interface *[(S-2)](#s-2-pre-member-logs-in)*. See the mockup below.
+* <a name="4.3"></a>`4.3` If the login is successful *[(S-1)](#s-1-user-has-forgotten-password)*, *[(E-1)](#e-1-login-attempt-failure)*, then the WordPress default behavior continues, and the member is redirected to the site theme user interface (TODO: need more detail, and a mockup of  the page here or a link to a mockup) *[(S-2)](#s-2-pre-member-logs-in)*. See the mockup below.
 
 * <a name="4.5"></a>`4.5` The following dynamic navigation elements shall **not** be displayed in the log-in state. See the mockup below.
   * "Register"
@@ -42,14 +42,28 @@ See the mockup below
 
 ### S-1. User has forgotten password
 
-TODO. Because email is not collected (considered as private and personal piece of data), a new strategy for password recovery/ reset must be devised.
+TODO. Because email is not collected (considered a private piece of personal data), a new strategy for password recovery/ reset must be devised.
 
 ### S-2. Pre-member logs in
 
 *Definition: A pre-member is a user who has partially completed registration  by submitting his nickname and password. However he has not provided a valid invitation code yet; therefore, his registration is incomplete.*
 
-TODO – continue.
+* <a name="4.8"></a>`4.8` A pre-member can login to the system, but he/she can perform only 2 activities:
+
+ 1. Complete the registration by submitting a valid invitation code.
+ 1. Request additional invitation codes by browsing the online member listing, see *[Use Case 12 – Request Invitation, Main Flow – 12.1](UC12-Request-Invitation#12.1)*.
+
+Note that pre-member *does not* have access to the left-side BuddyPress/ BuddyBoss navigation menu. Also, pre-member *does not* have access to and cannot edit his profile using BuddyPress. See the example mockup below.
+
+* <a name="4.9"></a>`4.9` After the pre-member logs in to the system, she is immediately redirected to the screen which displays the final step in the registration flow, see *[Use Case 2 – Register, Main Flow – 2.1](UC2-Register#2.1)*, also shown in the example mockup below. Note the same exact rules apply to the invitation code validation as listed in *[Use Case 2 – Register, Alternate Flow E-1. Invitation code validation fails]( UC2-Register# e-1-invitation-code-validation-fails)*. The use case continues.
+
+<a href="images/UC12-Request-Invitation-Step-1.png" target="_blank"><img src="images/UC12-Request-Invitation-Step-1.png" alt="After a pre-member logs in, the page allows only submission of the invitation code" /></a><br>
+**An example mockup following pre-member login.** <a href="images/UC12-Request-Invitation-Step-1.png" target="_blank">(Zoom)</a>
 
 ### E-1. Login attempt failure
 
-This is a carryover default WordPress behavior. No changes.
+This is a carryover default WordPress behavior… with one exception. The link "Lost your password?" is not useful to us, see the Alternative Flow E-2 below. (TODO: please set up a meeting to discuss ideas).
+
+### E-2. Forgotten password reset
+
+TODO: This is a significant functional side effect and complication resulting from our decision of not to collect personal and private information, such as email. A different idea must be researched and devised, as yet unknown. (Please set up a meeting and discuss ideas.)
