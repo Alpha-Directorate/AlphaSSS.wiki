@@ -6,7 +6,7 @@ The use case is started by a non-member. It allows him/her to become a member by
 
 ## Preconditions
 
-* <a name="2.25"></a>`2.25` This use case can be started by any user who is *not* currently logged in. In fact, since we do not have a rule *"one account per one person"*, any existing member can log out and go through this registration use case to create a new, separate account. See also *[UC4 - Log In/Out]()* (TODO: link when ready).
+* <a name="2.25"></a>`2.25` This use case can be started by any user who is *not* currently logged in. In fact, since we do not have a rule *"one account per one person"*, any existing member can log out and go through this registration use case to create a new, separate account. See also *[UC4 - Log In/Out, Subflow S-2. Pre-member logs in]( UC4-Log-In-Out#s-2-pre-member-logs-in)*.
 
 ## Main Flow
 
@@ -38,20 +38,22 @@ The use case is started by a non-member. It allows him/her to become a member by
 * <a name="2.3"></a>`2.3` If a valid invitation code is entered before reaching the maximum guesses number limit *[(E-6)](#e-6-maximum-limit-number-of-code-guessing-attempts-is-exceeded)*, then the non-member continues to the final confirmation page (see the mockup below).
 
 ![Mockup for UC2-Register: Final Confirmation Page](images/UC2-Register-Final-Confirmation.png)<br>
-**An example mockup of the successful registration confirmation.**
+**An example mockup of the successful registration confirmation (TODO: fix the navigation. The user is already logged in here?... needs more analysis).**
 
-* <a name="2.6"></a>`2.6` The member is now registered, and the use case ends. However, the member is *not* logged in at the end of this use case. See also, (TODO: link to *[UC4 - Log In/Out]()* when ready).
+* <a name="2.6"></a>`2.6` The member is now registered, and the use case ends. However, the member is *not* logged yet logged-in at the end of this use case. See also, *[Use Case 4 - Log In/Out]( UC4-Log-In-Out)*.
 
 ## Subflows
 
 ### S-1. Pre-member submits invitation code at a later time.
 
-* <a name="2.26"></a>`2.26` (TODO – edit this requirement.) If the non-member successfully completes the main flow sequence of the following steps listed above: *[(2.4)](#2.4)*, *[(2.12)](#2.12)*, *[(2.11)](#2.11)* and *[(2.13)](#2.13)*; then the non-member should be able to log in to the site at a future time (TODO – need to link to Log In/ Out Subflow). However, until he/she submits the valid invitation code, this non-member can only log in to check if he/she has received an invitation code, and then use it to complete the final registration step. See also an example mockup below.
+* <a name="2.26"></a>`2.26` If the non-member successfully completes the main flow sequence of the following steps listed above: *[(2.4)](#2.4)*, *[(2.12)](#2.12)*, *[(2.11)](#2.11)* and *[(2.13)](#2.13)*; then the non-member should be able to log in to the site at any future time, see also *[(Use Case 4 - Log In/Out, Subflow S-2. Pre-member logs in)](UC4-Log-In-Out#s-2-pre-member-logs-in)* However, until he/she submits the valid invitation code, this non-member can only log in to check if he/she has received an invitation code, and then use it to complete the final registration step. See the example mockup below.
 
-* <a name="2.27"></a>`2.27` This subflow continues with the main flow requirement *[(2.1)](#2.1)*
+* <a name="2.30"></a>`2.30` The system shall display all the invitation codes and the nicknames of the members and invitation codes that were sent to the pre-member. The inserted message with the expired invitation code(s) should be displayed in different styles than the valid invitation codes. See the example mockup below.
 
 ![Mockup for UC2-Register: Non-member logs-in to submit invitation code later](images/UC2-Register-Subflow-S1-Invitation-Code.png)<br>
 **An example mockup of a non-member login action to check invitation codes.**
+
+* <a name="2.27"></a>`2.27` This subflow continues with the main flow requirements *[(2.1)](#2.1)*, *[(2.14)](#2.14)*, *[(2.3)](#2.3)* and *[(2.6)](#2.6)*.
 
 ## Alternative Flows
 
