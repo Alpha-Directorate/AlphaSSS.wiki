@@ -12,7 +12,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 * <a name="12.1"></a>`12.1` The use case begins when a non-member browses the members listing and clicks on the button "Request invitation" *[(S-1)](#s-1-several-request-invitation-buttons-clicked)*, see the mockup below. See also *[Use Case 3 - Browse Listing]() <sup>TODO: create</sup>*.
 
-* <a name="12.3"></a>`12.3` After the member clicks on the button to "Deliver the Code", see *[Use Case 1 - Invite Someone, Main Flow - 1.18](UC1-Invite-Someone#1.18)*, the system displays to the non-member the newly generated invitation code with a link/button to complete the registration *[(S-3)]() <sup>TODO: link</sup>*, see an example mockup below. The use case ends.
+* <a name="12.13"></a>`12.13` While a non-member is browsing the member listings or profiles, the buttons "Request Invitation" should appear next to the nickname/ avatar of all the online members, see the mockup below. See also *[System Requirement - 12.8](#12.8)* below.
 
 <a href="images/UC12-Request-Invitation-Step-1.png" target="_blank"><img src="images/UC12-Request-Invitation-Step-1.png" alt="Use Case 12, Screen 1, request invitation, step 1" /></a><br>
 **An example mockup of non-member requesting invitation.** <a href="images/UC12-Request-Invitation-Step-1.png" target="_blank">(Zoom)</a>
@@ -22,7 +22,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 * <a name="12.2"></a>`12.2` After the non-member clicks the "Request Invitation" button, the system shall attempt in "real-time" to deliver the message to the the requested member. A confirmation is displayed on the same page to show that the invitation request has been sent. See also *[(12.10)](#12.10)* and *[(E-1)](#e-1-member-to-whom-request-has-been-sent-is-now-offline)* below.
 
 <a href="images/UC12-Request-Invitation-Confirmation.png" target="_blank"><img src="images/UC12-Request-Invitation-Confirmation.png" alt="Use Case 12, Screen 2, confirmation that request has been sent." /></a><br>
-**An example mockup of the confirmation that request has been sent.** <sup>TODO: fix mockup</sup> <a href="images/UC12-Request-Invitation-Confirmation.png" target="_blank">(Zoom)</a>
+**An example mockup of the confirmation that request has been sent.** <sup>TODO: fix mockup (request sent)</sup> <a href="images/UC12-Request-Invitation-Confirmation.png" target="_blank">(Zoom)</a>
 
 * <a name="12.3"></a>`12.3` After the member clicks on the button to "Deliver the Code", see *[Use Case 1 - Invite Someone, Main Flow - 1.18](UC1-Invite-Someone#1.18)*, the system displays to the non-member the newly generated invitation code with a link/button to complete the registration *[(S-3)](#s-3-non-member-clicks-to-register-after-code-is-displayed)*, see the example mockup below. The use case ends.
 
@@ -46,9 +46,9 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 ### S-3. Non-member clicks to register after code is displayed
 
-* <a name="12.16"></a>`12.16` During the existing browser session, the non-member can click on one of the two links leading to the registration pages: (a) the persistent navigation "Register" button or (b) "register now" link in the confirmation message, see *[(12.3)](#12.3)* and the example mockup above.
+* <a name="12.16"></a>`12.16` During the existing browser session, the non-member can click on one of the two links leading to the registration pages: (a) the persistent navigation "Register" button or (b) "register now", click-through link in the confirmation message, see *[(12.3)](#12.3)* and the example mockup above.
 
-* <a name="12.17"></a>`12.17` If the non-member executes the click-through action, then the system shall pass the invitation code to pre-populate the appropriate registration form so that the user does not have to enter the code manually. See also *[Use Case 2 - Register, Main Flow](UC2-Register#main-flow)* or *[Use Case 2 - Register, Subflow S-1. Non-member submits invitation code at a later time](UC2-Register#s-1-non-member-submits-invitation-code-at-a-later-time)*. The use case ends.
+* <a name="12.17"></a>`12.17` If the non-member executes the "register now" click-through action, then the system shall pass the invitation code to pre-populate the appropriate registration form so that the user does not have to enter the code manually. See also *[Use Case 2 - Register, Main Flow](UC2-Register#main-flow)* or *[Use Case 2 - Register, Subflow S-1. Non-member submits invitation code at a later time](UC2-Register#s-1-non-member-submits-invitation-code-at-a-later-time)*. The use case ends.
 
 ## Alternative Flows
 
