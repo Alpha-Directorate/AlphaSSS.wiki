@@ -27,7 +27,10 @@ See the mockup below
 <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-2.png" alt="Use Case 4, Default WordPress Login Screen Mockup" /></a><br>
 **An example mockup of default log-in screen.** <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank">(Zoom)</a>
 
-* <a name="4.3"></a>`4.3` If the login is successful *[(S-1)](#s-1-user-has-forgotten-password)*, *[(E-1)](#e-1-login-attempt-failure)*, then the WordPress default behavior continues, and the member is redirected to the site theme user interface (TODO: need more detail, and a mockup of  the page here or a link to a mockup) *[(S-2)](#s-2-pre-member-logs-in)*. See the mockup below.
+* <a name="4.3"></a>`4.3` If the login is successful *[(S-1)](#s-1-user-has-forgotten-password)*, *[(E-1)](#e-1-login-attempt-failure)*, then the WordPress default behavior continues, and the member is redirected to his Wall tab within BuddyPress/ BuddyBoss default user interface *[(S-2)](#s-2-pre-member-logs-in)*. See the mockup below.
+
+<a href="images/UC4-Log-In-Out-Browse-Wall.png" target="_blank"><img src="images/UC4-Log-In-Out-Browse-Wall.png" alt="Use Case 4, Log In/Out successful login, browse the Wall" /></a><br>
+**An example mockup of login success page – redirecting to the member wall.** <a href="images/UC4-Log-In-Out-Browse-Wall.png" target="_blank">(Zoom)</a>
 
 * <a name="4.5"></a>`4.5` The following dynamic navigation elements shall **not** be displayed in the log-in state. See the mockup below.
   * "Register"
@@ -55,15 +58,15 @@ TODO. Because email is not collected (considered a private piece of personal dat
 
 Note that pre-member *does not* have access to the left-side BuddyPress/ BuddyBoss navigation menu. Also, pre-member *does not* have access to and cannot edit his profile using BuddyPress. See the example mockup below.
 
-* <a name="4.9"></a>`4.9` After the pre-member logs in to the system, she is immediately redirected to the screen which displays the final step in the registration flow, see *[Use Case 2 – Register, Main Flow – 2.1](UC2-Register#2.1)*, also shown in the example mockup below. Note the same exact rules apply to the invitation code validation as listed in *[Use Case 2 – Register, Alternate Flow E-1. Invitation code validation fails]( UC2-Register# e-1-invitation-code-validation-fails)*. The use case continues.
+* <a name="4.9"></a>`4.9` Following the pre-member's log in action, she is immediately redirected to the screen where she can submit the invitation code, see also *[Use Case 2 – Register, Main Flow – 2.1](UC2-Register#2.1)*, also shown in the example mockup below. Note the same exact rules apply to the invitation code validation as listed in *[Use Case 2 – Register, Alternate Flow E-1. Invitation code validation fails]( UC2-Register# e-1-invitation-code-validation-fails)*. The use case continues.
 
-<a href="images/UC12-Request-Invitation-Step-1.png" target="_blank"><img src="images/UC12-Request-Invitation-Step-1.png" alt="After a pre-member logs in, the page allows only submission of the invitation code" /></a><br>
-**An example mockup following pre-member login.** <a href="images/UC12-Request-Invitation-Step-1.png" target="_blank">(Zoom)</a>
+<a href="images/UC4-Log-In-Pre-Member.png" target="_blank"><img src="images/UC4-Log-In-Pre-Member.png" alt="After a pre-member logs in, the page allows only submission of the invitation code" /></a><br>
+**An example mockup following pre-member successful login.** <a href="images/UC4-Log-In-Pre-Member.png" target="_blank">(Zoom)</a>
 
 ### E-1. Login attempt failure
 
-This is a carryover default WordPress behavior… with one exception. The link "Lost your password?" is not useful to us, see the Alternative Flow E-2 below. (TODO: please set up a meeting to discuss ideas).
+This is a carryover default WordPress behavior… with one exception. The link "Lost your password?" is not useful to us (TODO: should the link even be there, or should we remove it for now?), see the Alternative Flow E-2 below.
 
 ### E-2. Forgotten password reset
 
-TODO: This is a significant functional side effect and complication resulting from our decision of not to collect personal and private information, such as email. A different idea must be researched and devised, as yet unknown. (Please set up a meeting and discuss ideas.)
+TODO: This is a significant functional side effect and complication resulting from our decision of not to collect personal and private information, such as email. New ideas must be researched and devised, as yet unknown.
