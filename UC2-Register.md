@@ -38,9 +38,9 @@ The use case is started by a non-member. It allows him/her to become a member by
 * <a name="2.3"></a>`2.3` If a valid invitation code is entered before reaching the maximum guesses number limit *[(E-6)](#e-6-maximum-limit-number-of-code-guessing-attempts-is-exceeded)*, then the non-member continues to the final confirmation page (see the mockup below).
 
 ![Mockup for UC2-Register: Final Confirmation Page](images/UC2-Register-Final-Confirmation.png)<br>
-**An example mockup of the successful registration confirmation (TODO: fix the navigation. The user is already logged in here?... needs more analysis).**
+**An example mockup of the successful registration**
 
-* <a name="2.6"></a>`2.6` The member is now registered, and the use case ends. However, the member is *not* logged yet logged-in at the end of this use case. See also, *[Use Case 4 - Log In/Out]( UC4-Log-In-Out)*.
+* <a name="2.6"></a>`2.6` At this juncture, the member has been registered. However, the member is *not* yet logged-in. The action of clicking on the button "Proceed to Login" (see the mockup above) will redirect him to the default log-in screen *[Use Case 4 - Log In/Out, Main Flow - 4.2]( UC4-Log-In-Out#4.2)*.
 
 ## Subflows
 
