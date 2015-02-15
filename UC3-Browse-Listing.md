@@ -8,10 +8,23 @@ This use case is primarily carried over, with minor customizations, from BuddyPr
 
 None.
 
-* <a name="3.1"></a>`3.1` The use case begins after a member logs in, see also *[Use Case 4 - Log In/Out](UC4-Log-In-Out)*, and then navigates to the listing by clicking on the "Browse" menu item (there may be also some other ways to navigate to the listing). See the example mockup below.
+## Main Flow
 
-TODO: create a mockup here.
+* <a name="3.1"></a>`3.1` This use case begins when any type of user visits the site and begins interacting with it. The use case ends when the user: non-member, pre-member or member abandons the site by closing the browser or leaving to a different site.  
+There are 3 different user types that may browse the site with different access privileges and functionalities:
 
-* <a name="3.2"></a>`3.2` The functionality that follows here is carried over directly from the BuddyPress/ BuddyBoss behavior. No further customizations are necessary. The use case ends.
+  1. Browse as a non-member, which is equivalent to logged-out member *[(S-1)](#s-1-browse-as-a-non-member)*.
+  1. Browse as a pre-member *[(S-2)](#s-2-browse-as-a-pre-member)*.
+  1. Browse as a member *[(S-3)](#s-3-browse-as-a-member)*.
 
-TODO: There are 3 separate flows or cases to analyze. (1) Browse as a logged-in member. (2) Browse as a logged-out user. (3) Browse as a pre-member.
+## Subflows
+
+### S-1. Browse as a non-member
+
+### S-2. Browse as a pre-member
+
+### S-3. Browse as a member 
+
+## Alternative Flows
+
+None.
