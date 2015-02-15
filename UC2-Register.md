@@ -24,7 +24,7 @@ The use case is started by a non-member. It allows him/her to become a member by
 * <a name="2.13"></a>`2.13` On the intermediate confirmation page, the non-member must click inside the checkbox to confirm that he/she has read and understood the text above *[(E-5)](#e-5-nicknamepassword-confirmation-checkbox-is-not-checked)* (see the mockup below).
 
 <a href="images/UC2-Register-Confirmation.png" target="_blank"><img src="images/UC2-Register-Confirmation.png" alt="Use Case 2 Registration, intermediate confirmation." /></a><br>
-** An example mockup of the intermediate registration confirmation.** <a href="images/UC2-Register-Confirmation.png" target="_blank">(Zoom)</a>
+**An example mockup of the intermediate registration confirmation.** <a href="images/UC2-Register-Confirmation.png" target="_blank">(Zoom)</a>
 
 * <a name="2.29"></a>`2.29` After the non-member clicks on the "Next" button and proceeds to the final registration page (see the mockup below), the status of the member changes to *pre-member*. (See the definition above.)
 
@@ -38,7 +38,7 @@ The use case is started by a non-member. It allows him/her to become a member by
 * <a name="2.3"></a>`2.3` If a valid invitation code is entered before reaching the maximum guesses number limit *[(E-6)](#e-6-maximum-limit-number-of-code-guessing-attempts-is-exceeded)*, then the non-member continues to the final confirmation page (see the mockup below).
 
 <a href="images/UC2-Register-Final-Confirmation.png" target="_blank"><img src="images/UC2-Register-Final-Confirmation.png" alt="Use Case 2 Registration, final confirmation." /></a><br>
-** An example mockup of the successful registration confirmation.** <a href="images/UC2-Register-Final-Confirmation.png" target="_blank">(Zoom)</a>
+**An example mockup of the successful registration confirmation.** <a href="images/UC2-Register-Final-Confirmation.png" target="_blank">(Zoom)</a>
 
 * <a name="2.6"></a>`2.6` At this juncture, the member has been registered. However, the member is *not* yet logged-in. The action of clicking on the button "Proceed to Login" (see the mockup above) will redirect him to the default log-in screen *[Use Case 4 - Log In/Out, Main Flow - 4.2]( UC4-Log-In-Out#4.2)*.
 
