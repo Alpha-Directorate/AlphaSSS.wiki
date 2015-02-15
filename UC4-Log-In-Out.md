@@ -60,8 +60,8 @@ Note that pre-member *does not* have access to the left-side BuddyPress/ BuddyBo
 
 * <a name="4.9"></a>`4.9` Following the pre-member's log in action, she is immediately redirected to the screen where she can submit the invitation code, see also *[Use Case 2 – Register, Main Flow – 2.1](UC2-Register#2.1)*, also shown in the example mockup below. Note the same exact rules apply to the invitation code validation as listed in *[Use Case 2 – Register, Alternate Flow E-1. Invitation code validation fails]( UC2-Register# e-1-invitation-code-validation-fails)*. The use case continues.
 
-<a href="images/UC4-Log-In-Pre-Member.png" target="_blank"><img src="images/UC4-Log-In-Pre-Member.png" alt="After a pre-member logs in, the page allows only submission of the invitation code" /></a><br>
-**An example mockup following pre-member successful login.** <a href="images/UC4-Log-In-Pre-Member.png" target="_blank">(Zoom)</a>
+<a href="images/UC4-Log-In-Out-Pre-Member.png" target="_blank"><img src="images/UC4-Log-In-Out-Pre-Member.png" alt="After a pre-member logs in, the page allows only submission of the invitation code" /></a><br>
+**An example mockup following pre-member successful login.** <a href="images/UC4-Log-In-Out-Pre-Member.png" target="_blank">(Zoom)</a>
 
 ### E-1. Login attempt failure
 
