@@ -8,7 +8,7 @@ Navigation
 * [**Use Case Diagram**](Use-Case-Diagram)
 * [**UC1 - Invite Someone**](UC1-Invite-Someone)
 * [**UC2 - Register**](UC2-Register)
-* [**UC3 - Browse Listing**](UC3-Navigate)
+* [**UC3 - Navigate**](UC3-Navigate)
 * [**UC4 - Log In/Out**](UC4-Log-In-Out)
 * [**UC9 - Private Group Chat**](UC9-Private-Group-Chat) <sup>TODO: needs work</sup>
 * [**UC12 - Request Invitation**](UC12-Request-Invitation)
