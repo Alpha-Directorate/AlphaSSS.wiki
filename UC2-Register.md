@@ -16,8 +16,8 @@ The use case is started by a non-member. It allows him/her to become a member by
 
 * <a name="2.12"></a>`2.12` On the first registration page, the non-member must click inside the checkbox to confirm that he/she is of adult age (see the mockup below).
 
-![Mockup for UC2-Register: First Step](images/UC2-Register-Step-1.png)<br>
-**An example mockup of the registration first step.**
+<a href="images/UC2-Register-Step-1.png" target="_blank"><img src="images/UC2-Register-Step-1.png" alt="Use Case 2, Register Step 1" /></a><br>
+**An example mockup of the registration flow first step.** <a href="images/UC2-Register-Step-1.png" target="_blank">(Zoom)</a>
 
 * <a name="2.11"></a>`2.11` If the nickname and the password are valid, and the age confirmation checkbox is checked *[(E-2)](#e-2-nickname-validation-fails)*, *[(E-3)](#e-3-password-validation-fails)*, *[(E-4)](#e-4-age-confirmation-checkbox-is-not-checked)*; then the non-member continues to the intermediate confirmation page (see the mockup below).
 
