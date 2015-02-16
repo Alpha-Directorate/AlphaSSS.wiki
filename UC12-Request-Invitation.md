@@ -12,7 +12,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 * <a name="12.1"></a>`12.1` The use case begins when a non-member browses the members listing and clicks on the button "Request invitation" *[(S-1)](#s-1-several-request-invitation-buttons-clicked)*, see the mockup below. See also *[Use Case 3 - Browse Listing]() <sup>TODO: create</sup>*.
 
-* <a name="12.13"></a>`12.13` While a non-member is browsing the member listings or profiles, the buttons "Request Invitation" should appear next to the nickname/ avatar of all the online members, see the mockup below. See also *[System Requirement - 12.8](#12.8)* below.
+* <a name="12.13"></a>`12.13` While a non-member *or* a pre-member is browsing the member listings or profiles, the buttons "Request Invitation" should appear next to the nickname/ avatar of all the online members, see the mockup below. See also *[System Requirement - 12.8](#12.8)* below.
 
 <a href="images/UC12-Request-Invitation-Step-1.png" target="_blank"><img src="images/UC12-Request-Invitation-Step-1.png" alt="Use Case 12, Screen 1, request invitation, step 1" /></a><br>
 **An example mockup of non-member requesting invitation.** <a href="images/UC12-Request-Invitation-Step-1.png" target="_blank">(Zoom)</a>
@@ -22,7 +22,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 * <a name="12.2"></a>`12.2` After the non-member clicks the "Request Invitation" button, the system shall attempt in "real-time" to deliver the message to the the requested member. A confirmation is displayed on the same page to show that the invitation request has been sent. See also *[(12.10)](#12.10)* and *[(E-1)](#e-1-member-to-whom-request-has-been-sent-is-now-offline)* below.
 
 <a href="images/UC12-Request-Invitation-Confirmation.png" target="_blank"><img src="images/UC12-Request-Invitation-Confirmation.png" alt="Use Case 12, Screen 2, confirmation that request has been sent." /></a><br>
-**An example mockup of the confirmation that request has been sent.** <sup>TODO: fix mockup (request sent)</sup> <a href="images/UC12-Request-Invitation-Confirmation.png" target="_blank">(Zoom)</a>
+**An example mockup of the confirmation that request has been sent.** <a href="images/UC12-Request-Invitation-Confirmation.png" target="_blank">(Zoom)</a>
 
 * <a name="12.3"></a>`12.3` After the member clicks on the button to "Deliver the Code", see *[Use Case 1 - Invite Someone, Main Flow - 1.18](UC1-Invite-Someone#1.18)*, the system displays to the non-member the newly generated invitation code with a link/button to complete the registration *[(S-3)](#s-3-non-member-clicks-to-register-after-code-is-displayed)*, see the example mockup below. The use case ends.
 
