@@ -2,7 +2,7 @@
 
 ## Brief Description
 
-As much as possible, the functionality is carried over from WordPress, BuddyPress and/or BuddyBoss. Only specific customized behavior is described in this use case.
+As much as possible, the functionality is carried over from WordPress, BuddyPress and/or BuddyBoss. Any AlphaSSS-specific, customized behavior is described in this use case.
 
 ## Precondition
 
@@ -36,11 +36,11 @@ See the mockup below.
 
 * <a name="3.3"></a>`3.3` Non-member can login to the system by clicking or tapping on the "Login" link or button. The login functionality is described in *[Use Case 4 – Log In/Out](UC4-Log-In-Out)*.
 
-* <a name="3.4"></a>`3.4` Non-member can browse the member listings by clicking or tapping on the "Browse" link or button. This functionality is described in the Subflow [S-4]() below.
+* <a name="3.4"></a>`3.4` Non-member can browse the member listings by clicking or tapping on the "Browse" link or button. This functionality is described in the Subflow [S-4]() TODO below.
 
-* <a name="3.5"></a>`3.5` Non-member can navigate to home page by clicking or tapping on the "Home" link or button, or on the logo. This functionality is described in the Subflow [S-5]() below.
+* <a name="3.5"></a>`3.5` Non-member can navigate to home page by clicking or tapping on the "Home" link or button, or on the logo. This functionality is described in the Subflow [S-5]() TODO below.
 
-TODO: The thin top bar default (XXX) WordPress navigation is never available.
+* <a name="3.7"></a>`3.7` The top bar WordPress navigation is never available to non-members.
 
 ### S-2. Navigate as a pre-member
 
