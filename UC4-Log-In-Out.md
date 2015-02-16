@@ -15,7 +15,7 @@ None.
 * <a name="4.4"></a>`4.4` The following dynamic navigation elements shall be displayed in the log-out state:
   * "Register". This navigation element leads to the registration flow. See *[Use Case 2 - Register](UC2-Register)*
   * "Login". This navigation element continues with this main flow, see *[(4.2)](#4.2)* below.
-See the mockup below
+See the mockup below.
 
 <a href="images/UC4-Log-In-Out-Screen-1.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-1.png" alt="Use Case 4, Log In, Home Page Example Mockup" /></a><br>
 **An example mockup of home page leading to login screen.** <a href="images/UC4-Log-In-Out-Screen-1.png" target="_blank">(Zoom)</a>
