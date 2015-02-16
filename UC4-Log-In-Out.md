@@ -4,6 +4,12 @@
 
 This use case is carried over from WordPress, BuddyPress and/or BuddyBoss theme default functionalities with a few additional requirements as specified below. Only customized behavior need to be implemented as listed in this document.
 
+## Definitions
+
+* *A __pre-member__ is a user who has partially completed registration  by submitting his nickname and password. However he has not provided a valid invitation code yet; therefore, his registration is incomplete.*  
+  
+* *A __non-member__ is a user who has never previously registered or who is a registered user, but is presently logged out.*
+
 ## Precondition
 
 None.
@@ -49,20 +55,16 @@ TODO. Because email is not collected (considered a private piece of personal dat
 
 ### S-2. Pre-member logs in
 
-*Definition: A pre-member is a user who has partially completed registration  by submitting his nickname and password. However he has not provided a valid invitation code yet; therefore, his registration is incomplete.*
+* <a name="4.9"></a>`4.9` Following the pre-member's log in action, she is immediately redirected to the screen where she can submit the invitation code, see also *[Use Case 2 – Register, Main Flow – 2.1](UC2-Register#2.1)*. Note the same exact rules apply to the invitation code validation as listed in *[Use Case 2 – Register, Alternate Flow E-1. Invitation code validation fails](UC2-Register#e-1-invitation-code-validation-fails)*. The use case continues.
 
-* <a name="4.8"></a>`4.8` A pre-member can login to the system, but he/she can perform only 2 activities:
+* <a name="4.12"></a>`4.12` The pre-member can also request additional invitation codes by browsing the online member listing. The member listing is displayed when the pre-member clicks/taps on the "Browse" or "request" links. See Use *[Case 12 – Request Invitation, Main Flow](UC12-Request-Invitation#main-flow)*.
 
- 1. Complete the registration by submitting a valid invitation code.
- 1. Request additional invitation codes by browsing the online member listing, see *[Use Case 12 – Request Invitation, Main Flow – 12.1](UC12-Request-Invitation#12.1)*.
+* <a name="4.10"></a>`4.10` Note that the screen to submit the invitation code following the successful pre-member login action must have different text content from the final step of the registration. Therefore, these i18n key/value pairs are different from the registration flow i18n key/value pairs. See *[Use Case 2 – Register, Main Flow – 2.1](UC2-Register#e-1-invitation-code-validation-fails#2.1)* and the mockup below.
 
-Note that pre-member *does not* have access to the left-side BuddyPress/ BuddyBoss navigation menu. Also, pre-member *does not* have access to and cannot edit his profile using BuddyPress. See the example mockup below.
-
-* <a name="4.9"></a>`4.9` Following the pre-member's log in action, she is immediately redirected to the screen where she can submit the invitation code, see also *[Use Case 2 – Register, Main Flow – 2.1](UC2-Register#2.1)*, also shown in the example mockup below. Note the same exact rules apply to the invitation code validation as listed in *[Use Case 2 – Register, Alternate Flow E-1. Invitation code validation fails](UC2-Register#e-1-invitation-code-validation-fails)*. The use case continues.
+* <a name="4.11"></a>`4.11` This screen/page is accessible only to logged-in pre-members. It must not be accessible to non-members or regular members.
 
 <a href="images/UC4-Log-In-Out-Pre-Member.png" target="_blank"><img src="images/UC4-Log-In-Out-Pre-Member.png" alt="After a pre-member logs in, the page allows only submission of the invitation code" /></a><br>
 **An example mockup following pre-member successful login.** <a href="images/UC4-Log-In-Out-Pre-Member.png" target="_blank">(Zoom)</a>
-
 ### E-1. Login attempt failure
 
 This is a carryover default WordPress behavior… with one exception. The link "Lost your password?" is not useful to us (TODO: should the link even be there, or should we remove it for now?), see the Alternative Flow E-2 below.
