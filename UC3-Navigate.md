@@ -5,15 +5,18 @@
 As much as possible, the functionality is carried over from WordPress, BuddyPress and/or BuddyBoss. Any AlphaSSS-specific, customized behavior is described in this use case.
 
 ## Definitions
-TODO.
 
-## Precondition
+* *A __pre-member__ is a user who has partially completed registration  by submitting his nickname and password. However he has not provided a valid invitation code yet; therefore, his registration is incomplete.*  
+  
+* *A __non-member__ is a user who has never previously registered or who is a registered user, but is presently logged out.*
+
+## Precondition 
 
 None.
 
 ## Main Flow
 
-* <a name="3.1"></a>`3.1` This use case begins when any type of user visits the site and begins interacting with it. The use case ends when the user: non-member, pre-member or member abandons the site by closing the browser tab or pointing it to a different site.  
+* <a name="3.1"></a>`3.1` This use case begins when any type of user visits the site and begins interacting with it. This use case is persistent; it ends only when a user (non-member, pre-member or member) leaves the site by closing the browser tab or by pointing it to a different site.  
 The 3 different user types may use the site with different access privileges and available functionalities:
 
   1. Navigate as a non-member, which is exactly the same as a logged-out member, see *[(S-1)](#s-1-navigate-as-a-non-member)*.
@@ -55,6 +58,15 @@ See the mockup below.
 
 <a href="images/UC3-Navigate-Non-Member-WP-Menu.png" target="_blank"><img src="images/UC3-Navigate-Non-Member-WP-Menu.png" alt="Use Case 3, Non-member WP limited top bar navigation" /></a><br>
 **An example mockup of non-member WP top bar limited navigation menu.** <a href="images/UC3-Navigate-Non-Member-WP-Menu.png" target="_blank">(Zoom)</a>
+
+* <a name="3.11"></a>`3.11` When the pre-member selects "Edit My Profile", the *[Use Case 3 – Edit Profile](UC3-Edit-Profile)* begins.
+
+* <a name="3.13"></a>`3.13` The left-side BuddyPress/BuddyBoss navigation must never be shown to pre-members. See the example mockup below.
+
+<a href="images/UC3-Navigate-Non-Member-No-Left-Side-Menu.png" target="_blank"><img src="images/UC3-Navigate-Non-Member-No-Left-Side-Menu.png" alt="Use Case 3, Non-member No Access to Left-Side Menu" /></a><br>
+**An example mockup to illustrate non-member has no access to left-side BuddyPress navigation menu.** <a href="images/UC3-Navigate-Non-Member-No-Left-Side-Menu.png" target="_blank">(Zoom)</a>
+
+* <a name="3.12"></a>`3.12` When the pre-member selects "Log Out", the *[Use Case 4 – Log In/Out, Main Flow – 4.6](UC4-Log-In-Out#4.6)* is executed.
 
 ### S-3. Navigate as a member
 
