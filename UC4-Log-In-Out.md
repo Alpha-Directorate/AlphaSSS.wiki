@@ -1,19 +1,3 @@
-# Flow of Events for *Log In/Out* Use Case 4
-
-## Brief Description
-
-This use case is carried over from WordPress, BuddyPress and/or BuddyBoss theme default functionalities with a few additional requirements as specified below. Only customized behavior need to be implemented as listed in this document.
-
-## Definitions
-
-* *A __pre-member__ is a user who has partially completed registration  by submitting his nickname and password. However he has not provided a valid invitation code yet; therefore, his registration is incomplete.*  
-  
-* *A __non-member__ is a user who has never previously registered or who is a registered user, but is presently logged out.*
-
-## Precondition
-
-None.
-
 ## Main Flow
 
 * <a name="4.1"></a>`4.1` The use case begins from the home page when a visitor clicks on the Login menu item *or* the Login button in the top right corner of the screen. See the mockup below.
@@ -45,13 +29,20 @@ See the mockup below.
 <a href="images/UC4-Log-In-Out-Screen-3.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-3.png" alt="Use Case 4, Successful Login State Screen" /></a><br>
 **An example mockup of successful login state screen.** <a href="images/UC4-Log-In-Out-Screen-3.png" target="_blank">(Zoom)</a>
 
-* <a name="4.6"></a>`4.6` Regardless of the state, the dynamic navigation elements "Logout" shall **never** be immediately visible as a navigation choice. The only way to perform the logout action is  as follows: the member shall hover in the top-right corner of the default BuddyBoss black navigation strip on the nickname or avatar. On the hover event, a menu will appears with the "Log Out" menu selection. After the member chooses the "Log Out" selection, the use case ends.
+* <a name="4.13"></a>`4.13` AlphaSSS shall implement persistent login strategy based on default WordPress/ BuddyPress/ BuddyBoss implementation. For additional helpful information see the *[Notes](#Notes)* section below.
+
+* <a name="4.6"></a>`4.6` Regardless of the state, the dynamic navigation elements "Logout" shall never be immediately visible as a navigation choice. The only way to perform the logout action is by hovering in the top-right corner of the default WordPress black navigation strip on the nickname or avatar. On the hover event, a menu will appears with the "Log Out" menu selection. After the member chooses the "Log Out" selection (with default redirection, and no customization needed), the use case ends.
 
 ## Subflows
 
 ### S-1. User has forgotten password
 
-TODO. Because email is not collected (considered a private piece of personal data), a new strategy for password recovery/ reset must be devised.
+TODO. Because email is not collected (considered a private and personal piece of data), a brand-new strategy for password recovery/ reset must be devised. The following requirement is only temporary and does not solve the inherent problem.
+
+* <a name="4.14"></a>`4.14` If a user clicks/ taps on the WordPress default "Lost your password?" link, then the user will be redirected to a basic page containing only some image and explanation. See the example mockup below.
+
+<a href="images/UC4-Log-In-Out-Lost-Password-Temp.png" target="_blank"><img src="images/UC4-Log-In-Out-Lost-Password-Temp.png" alt="Use Case 4, Temporary Screen with Explanation for Lost Your Password" /></a><br>
+**An example mockup of a temporary page explaining what to do when a user looses his/her password.** <a href="images/UC4-Log-In-Out-Lost-Password-Temp.png" target="_blank">(Zoom)</a>
 
 ### S-2. Pre-member logs in
 
@@ -65,6 +56,9 @@ TODO. Because email is not collected (considered a private piece of personal dat
 
 <a href="images/UC4-Log-In-Out-Pre-Member.png" target="_blank"><img src="images/UC4-Log-In-Out-Pre-Member.png" alt="After a pre-member logs in, the page allows only submission of the invitation code" /></a><br>
 **An example mockup following pre-member successful login.** <a href="images/UC4-Log-In-Out-Pre-Member.png" target="_blank">(Zoom)</a>
+
+## Alternative Flows
+
 ### E-1. Login attempt failure
 
 This is a carryover default WordPress behavior… with one exception. The link "Lost your password?" is not useful to us (TODO: should the link even be there, or should we remove it for now?), see the Alternative Flow E-2 below.
@@ -72,3 +66,9 @@ This is a carryover default WordPress behavior… with one exception. The link "
 ### E-2. Forgotten password reset
 
 TODO: This is a significant functional side effect and complication resulting from our decision of not to collect personal and private information, such as email. New ideas must be researched and devised, as yet unknown.
+
+## Notes
+
+The following information is based on my prior research. *This is not a requirement – just a notes.* It may be useful as background info:
+
+* *[Persistent Login Strategy Discussion on StackOverflow]( http://stackoverflow.com/questions/244882/what-is-the-best-way-to-implement-remember-me-for-a-website)*.
