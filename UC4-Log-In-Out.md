@@ -1,6 +1,22 @@
+# Flow of Events for *Log In/Out* Use Case 4
+
+## Brief Description
+
+This use case is carried over from WordPress, BuddyPress and/or BuddyBoss theme default functionalities with a few additional requirements as specified below. Only customized behavior need to be implemented as listed in this document.
+
+## Definitions
+
+* *A __pre-member__ is a user who has partially completed registration  by submitting his nickname and password. However he has not provided a valid invitation code yet; therefore, his registration is incomplete.*  
+  
+* *A __non-member__ is a user who has never previously registered or who is a registered user, but is presently logged out.*
+
+## Precondition
+
+None.
+
 ## Main Flow
 
-* <a name="4.1"></a>`4.1` The use case begins from the home page when a visitor clicks on the Login menu item *or* the Login button in the top right corner of the screen. See the mockup below.
+* <a name="4.1"></a>`4.1` The use case begins from the home page when a non-member clicks on the Login menu item *or* the Login button in the top right corner of the screen. See the mockup below.
 
 * <a name="4.4"></a>`4.4` The following dynamic navigation elements shall be displayed in the log-out state:
   * "Register". This navigation element leads to the registration flow. See *[Use Case 2 - Register](UC2-Register)*
@@ -10,12 +26,12 @@ See the mockup below.
 <a href="images/UC4-Log-In-Out-Screen-1.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-1.png" alt="Use Case 4, Log In, Home Page Example Mockup" /></a><br>
 **An example mockup of home page leading to login screen.** <a href="images/UC4-Log-In-Out-Screen-1.png" target="_blank">(Zoom)</a>
 
-* <a name="4.2"></a>`4.2` When the visitor clicks on either one of the two "Log-In" links, he/she is redirected to the WordPress log-in screen. See the mockup below.
+* <a name="4.2"></a>`4.2` When the non-member clicks on either one of the two "Log-In" links, he/she is redirected to the WordPress log-in screen. See the mockup below.
 
 * <a name="4.7"></a>`4.7` The default WordPress logo shall be replaced with AlphaSSS custom logo. See the mockup below. (TODO: need to hire an artist to create a logo.)
 
 <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-2.png" alt="Use Case 4, Default WordPress Login Screen Mockup" /></a><br>
-**An example mockup of default log-in screen.** <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank">(Zoom)</a>
+**An example mockup of default log-in screen. TODO: Remove the yellow sticky note. Fix this image.** <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank">(Zoom)</a>
 
 * <a name="4.3"></a>`4.3` If the login is successful *[(S-1)](#s-1-user-has-forgotten-password)*, *[(E-1)](#e-1-login-attempt-failure)*, then the WordPress default behavior continues, and the member is redirected to his Wall tab within BuddyPress/ BuddyBoss default user interface *[(S-2)](#s-2-pre-member-logs-in)*. See the mockup below.
 
@@ -61,11 +77,11 @@ TODO. Because email is not collected (considered a private and personal piece of
 
 ### E-1. Login attempt failure
 
-This is a carryover default WordPress behavior… with one exception. The link "Lost your password?" is not useful to us (TODO: should the link even be there, or should we remove it for now?), see the Alternative Flow E-2 below.
+This is a carryover default WordPress behavior… with one exception. The link "Lost your password?" is not useful to us (TODO: fix this flow), see the Alternative Flow E-2 below.
 
 ### E-2. Forgotten password reset
 
-TODO: This is a significant functional side effect and complication resulting from our decision of not to collect personal and private information, such as email. New ideas must be researched and devised, as yet unknown.
+TODO: Edit this flow. This is a significant functional side effect and complication resulting from our decision of not to collect personal and private information, such as email. New ideas must be researched and devised, as yet unknown.
 
 ## Notes
 
