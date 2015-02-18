@@ -52,14 +52,14 @@ See the mockup below.
 
 ### S-2. Navigate as a pre-member
 
-* <a name="3.9"></a>`3.9` The pre-member has access to the default WordPress (WP) top-bar navigation menu. The pre-member's chosen nickname and a default silhouette (TODO: prepare a default image) shall be displayed in the top right corner at all time when the pre-member is logged in to the system. See the example mockup below.
+* <a name="3.9"></a>`3.9` The pre-member has access to the default WordPress (WP) top-bar navigation menu. The pre-member's chosen nickname and a default silhouette (TODO: prepare a default image artwork) shall be displayed in the top right corner at all time when the pre-member is logged in to the system. See the example mockup below.
 
 * <a name="3.10"></a>`3.10` When the pre-member hovers over the WP top-bar nickname or silhouette area, a menu will expand (default WP behavior). Only the following two navigation options shall be available to pre-member: (1) "Edit My Profile" and (2) "Log Out". See the mockup example below.
 
 <a href="images/UC3-Navigate-Non-Member-WP-Menu.png" target="_blank"><img src="images/UC3-Navigate-Non-Member-WP-Menu.png" alt="Use Case 3, Non-member WP limited top bar navigation" /></a><br>
 **An example mockup of non-member WP top bar limited navigation menu.** <a href="images/UC3-Navigate-Non-Member-WP-Menu.png" target="_blank">(Zoom)</a>
 
-* <a name="3.11"></a>`3.11` When the pre-member selects "Edit My Profile", the *[Use Case 3 – Edit Profile](UC3-Edit-Profile)* begins.
+* <a name="3.11"></a>`3.11` When the pre-member selects "Edit My Profile", the *[Use Case 5 – Edit Profile](UC5-Edit-Profile)* begins.
 
 * <a name="3.13"></a>`3.13` The left-side BuddyPress/BuddyBoss navigation must never be shown to pre-members. See the example mockup below.
 
@@ -70,9 +70,25 @@ See the mockup below.
 
 ### S-3. Navigate as a member
 
+* <a name="3.14"></a>`3.14` Following successful log-in action, see the *[Use Case 4 – Log In/Out, Main Flow – 4.3](UC-Log-In-Out#4.3)*, the member is able to navigate all the default BuddyPress/ BuddyBoss menu selections with a few extras, as follows:
+
+  * Wall, default behavior
+  * Profile, see *[Use Case 5, Edit Profile](UC5-Edit-Profile)*
+  * Notifications, default behavior
+  * Friends, default behavior
+  * Groups (TODO: some customization)
+  * Forums (TODO: some customization)
+  * Photos, default behavior
+  * Settings, default behavior
+  * Invitations, see *[Use Case 1, Invite Someone, Subflow S-1. Send invitation code via an external message](UC1-Invite-Someone#s-1-send-invitation-code-via-an-external-message)*
+
 ### S-4. Browse member listing
 
+TODO: Need to analyze and elaborate.
+
 ### S-5. Navigate home page
+
+TODO: Need to analyze and elaborate.
 
 ## Alternative Flows
 
