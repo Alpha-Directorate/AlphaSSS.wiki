@@ -52,9 +52,9 @@ See the mockup below.
 
 ### S-2. Navigate as a pre-member
 
-* <a name="3.9"></a>`3.9` The pre-member has access to the default WordPress (WP) top-bar navigation menu. The pre-member's chosen nickname and a default silhouette (TODO: prepare a default image artwork) shall be displayed in the top right corner at all time when the pre-member is logged in to the system. See the example mockup below.
+* <a name="3.9"></a>`3.9` The pre-member has access to the default WordPress (WP) top-bar navigation menu. The pre-member's chosen nickname and a default silhouette or miniature profile image, avatar (TODO: prepare a default image artwork) shall be displayed in the top right corner at all time when the pre-member is logged in to the system. See the example mockup below.
 
-* <a name="3.10"></a>`3.10` When the pre-member hovers over the WP top-bar nickname or silhouette area, a menu will expand (default WP behavior). Only the following two navigation options shall be available to pre-member: (1) "Edit My Profile" and (2) "Log Out". See the mockup example below.
+* <a name="3.10"></a>`3.10` When the pre-member hovers over the WP top-bar nickname or image area, a menu will expand (default WP behavior). Only the following two navigation options shall be available to pre-member: (1) "Edit My Profile" and (2) "Log Out". See the mockup example below.
 
 <a href="images/UC3-Navigate-Non-Member-WP-Menu.png" target="_blank"><img src="images/UC3-Navigate-Non-Member-WP-Menu.png" alt="Use Case 3, Non-member WP limited top bar navigation" /></a><br>
 **An example mockup of non-member WP top bar limited navigation menu.** <a href="images/UC3-Navigate-Non-Member-WP-Menu.png" target="_blank">(Zoom)</a>
