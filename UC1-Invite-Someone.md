@@ -2,30 +2,34 @@
 
 ## Brief Description
 
-The only way for a non-member to join AlphaSSS is by invitation. This use case provides a mechanism for a member to invite any non-member to join AlphaSSS. See also *[Use Case 12 - Request Invitation]( UC12-Request-Invitation)*.
+The only way to join AlphaSSS is by invitation. This use case provides a mechanism for a member to invite any pre-member to join AlphaSSS. See also *[Use Case 12 - Request Invitation]( UC12-Request-Invitation)*.
 
 ## Preconditions
 
-* <a name="1.1"></a>`1.1` Only a logged-in member can invite a non-member to join AlphaSSS. Therefore, before this use case can start, the *[Use Case 2 - Log In/Out, Main Flow - 4.3](UC4-Log-In-Out#4.3)* must have completed successfully.
+* <a name="1.1"></a>`1.1` Only a logged-in member can invite a pre-member to join AlphaSSS. Therefore, before this use case can start, the *[Use Case 2 - Log In/Out, Main Flow - 4.3](UC4-Log-In-Out#4.3)* must have completed successfully.
 
 ## Main Flow
 
 * <a name="1.12"></a>`1.12` This use case begins through one of the two distinct scenarios described below:
 
-  1. Send the invitation code automatically, in "real-time", in response to a request from the non-member who is using the system at the same time as the member is. This scenario is described here in the Main Flow.
+  1. Send the invitation code automatically, in "real-time", in response to a request from the pre-member who is using the system at the same time as the member is. This scenario is described here in the Main Flow.
 
-  1. Generate the invitation code manually and deliver it through some external method of communication (e.g. SMS, email, phone call, Facebook, Twitter etc.) to a non-member. This scenario is described in the *[Subflow S-1. Send invitation code via an external message](#s-1-send-invitation-code-via-an-external-message)* below.
+  1. Generate the invitation code manually and deliver it through some external method of communication (e.g. SMS, email, phone call, Facebook, Twitter etc.) to a pre-member. This scenario is described in the subflow *[(S-1)](#s-1-send-invitation-code-via-an-external-message)* below.
 
-* <a name="1.17"></a>`1.17` In the first scenario, if the invitation request is triggered in "real-time" by a non-member who presses the "Request Invitation" button (see also *[Use Case 12 - Request Invitation, Main Flow](UC12-Request-Invitation#main-flow)*), then the system shall generate the invitation code automatically with no additional actions required of the member *[(S-2)](#s-2-two or more users request the code)*. See the example mockup below. See also *[System Requirements - Invitation Code Generation Rules](#invitation-code-generation-rules)* below.
+* <a name="1.17"></a>`1.17` In the first scenario, if the invitation request is triggered in "real-time" by a pre-member who presses the "Request Invitation" button (see also *[Use Case 12 - Request Invitation, Main Flow](UC12-Request-Invitation#main-flow)*), then the system shall generate the invitation code automatically with no additional actions required of the member *[(S-2)](#s-2-two or more users request the code)*, *[(E-2)](#communication-breakdown)*. See the example mockup below. See also *[System Requirements - Invitation Code Generation Rules](#invitation-code-generation-rules)* below.
 
-<a href="images/UC1-Invite-Real-Time.png" target="_blank"><img src="images/UC1-Invite-Real-Time.png" alt="Use Case 1, Screen 1, real-time non-member invitation code request" /></a><br>
-**An example mockup of the "real-time" non-member request with automatic code generation.** <a href="images/UC1-Invite-Real-Time.png" target="_blank">(Zoom)</a>
+<a href="images/UC1-Invite-Real-Time.png" target="_blank"><img src="images/UC1-Invite-Real-Time.png" alt="Use Case 1, Screen 1, real-time pre-member invitation code request" /></a><br>
+**An example mockup of the "real-time" pre-member request with automatic code generation.** <a href="images/UC1-Invite-Real-Time.png" target="_blank">(Zoom)</a>
 
-* <a name="1.18"></a>`1.18` The invitation message ~~shall appear persistently and cannot~~ can be dismissed ~~in any other way except~~ by clicking on the "Deliver the Code" button or the [X] button in the top-right corner of the popup box. ~~If the member does not click the button, and navigates to another page within our domain (for example, by typing a URL in the browser), then the invitation message must immediately pop up on any other page for as long as the member is on our site. *Note: The intent of this requirement is to emphasize the importance of such requests from non-members, and to ensure that they are handled promptly. (Of course, we can do nothing about the user navigating away to another website or closing the browser window.)*~~
+* <a name="1.18"></a>`1.18` The invitation message ~~shall appear persistently and cannot~~ can be dismissed ~~in any other way except~~ by clicking on the "Deliver the Code" button or the [X] button in the top-right corner of the popup box *[(E-2)](#communication-breakdown)*. ~~If the member does not click the button, and navigates to another page within our domain (for example, by typing a URL in the browser), then the invitation message must immediately pop up on any other page for as long as the member is on our site. *Note: The intent of this requirement is to emphasize the importance of such requests from pre-members, and to ensure that they are handled promptly. (Of course, we can do nothing about the user navigating away to another website or closing the browser window.)*~~
 
-* <a name="1.27"></a>`1.27` Note that the member's action of pressing the [X] button is equivalent to his/ her rejection. In other words, this member is not offering the invitation code to the requesting non-member. No feedback message at all shall be presented to the non-member as a response.
+* <a name="1.28"></a>`1.28` As shown in the example mockup above, the invitation message shall contain 2 dynamically inserted pieces of content:
+  * The nickname of the pre-member who is requesting the invitation code.
+  * The actual invitation code that has been automatically generated by the system.
 
-* <a name="1.21"></a>`1.21` Any invitation popup message shall automatically disappear if the new member has already registered, and therefore the invitation code is no longer needed. For example, such situation might occur if the non-member receives multiple invitation codes, see *[Use Case 12, Subflow S-1. Several "Request Invitation" buttons clicked](UC12-Request-Invitation#s-1-several-request-invitation-buttons-clicked)*.
+* <a name="1.27"></a>`1.27` Note that the member's action of pressing the [X] button is equivalent to his/ her rejection. In other words, this member is not offering the invitation code to the requesting pre-member. No feedback message at all shall be presented to the pre-member as a response.
+
+* <a name="1.21"></a>`1.21` Any invitation popup message shall automatically disappear if the new member has already registered, and therefore the invitation code is no longer needed *[(E-2)](#communication-breakdown)*. For example, such situation might occur if the pre-member receives multiple invitation codes, see *[Use Case 12, Subflow S-1. Several "Request Invitation" buttons clicked](UC12-Request-Invitation#s-1-several-request-invitation-buttons-clicked)*.
 
 * <a name="1.20"></a>`1.20` After the "Deliver the Code" button or the [X] button in the top-right corner of the popup box has been pressed, the message shall disappear. ~~Note these kind of modal popup messages are rather annoying. However, for this user functionality, fast and frictionless registration of new members is overriding the unfortunate added friction for the existing members.~~ The use case ends.
 
@@ -45,13 +49,13 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 <a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank"><img src="images/UC1-Request-Invitation-Generate-Step-2.png" alt=" Use Case 1, Screen 3, manual invitation generation by the member – step 2" /></a><br>
 **An example mockup of manual invitation code generation, step 2.** <a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank">(Zoom)</a>
 
-* <a name="1.3"></a>`1.3` The member can now deliver the code to the non-member via any means he/she chooses: by email, by phone, by text message, by bike messenger, by owl, by teleportation, etc. *Note that this item* `1.3` *is not truly our requirement since all the functionality occurs outside the AlphaSSS system*. The use case ends.
+* <a name="1.3"></a>`1.3` The member can now deliver the code to the pre-member via any means he/she chooses: by email, by phone, by text message, by bike messenger, by owl, by teleportation, etc. *Note that this item* `1.3` *is not truly our requirement since all the functionality occurs outside the AlphaSSS system*. The use case ends.
 
 ### S-2. Two or more users request the code
 
 * <a name="1.24"></a>`1.24` If two or more members request the invitation code of the same member in close succession, then the system shall internally queue their requests in the sequential order based on their time of events (first come, first served).
 
-* <a name="1.26"></a>`1.26` After the first popup has been displayed – see also *[(1.18)](#1.18)*, *[(1.21)](#1.21)*, *[(1.20)](#1.20)* and *[(1.27)](#1.27)* above – then the user interface shall close the first popup, and display the next one, and continue this process until all the queued code request messages have been dismissed either by pressing on the "[X]" close button or "Deliver the Code" button. See the mockup below. The use case ends.
+* <a name="1.26"></a>`1.26` After the first popup has been displayed – see also *[(1.18)](#1.18)*, *[(1.21)](#1.21)*, *[(1.20)](#1.20)*, *[(1.27)](#1.27)* and *[(1.28)](#1.28)* above – then the user interface shall close the first popup, and display the next one, and continue this process until all the queued code request messages have been dismissed either by pressing on the "[X]" close button or "Deliver the Code" button *[(E-2)](#communication-breakdown)*. See the example mockup below. The use case ends.
 
 <a href="images/UC1-Request-Invitation-Generate-Multiple.png" target="_blank"><img src="images/UC1-Request-Invitation-Generate-Multiple.png" alt="Use Case 1, Subflow S-2, example of the next code request popup displayed after the first has been dismissed" /></a><br>
 **An example mockup of the next code request popup displayed after the previous one has been dismissed.** <a href="images/UC1-Request-Invitation-Generate-Multiple.png" target="_blank">(Zoom)</a>
@@ -60,7 +64,14 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 ### E-1. A member cannot generate a valid code to invite himself/herself
 
-*TODO: stub*  
+*TODO: stub*
+
+### E-2. Communication breakdown
+
+* <a name="1.29"></a>`1.29` If the system detects any kind of a communication problem that makes sending the invitation code message impossible, then an alert message should be displayed to the user. When the alert message is displayed, then any other popup message (e.g. invitation request popup specified above) must disappear from the screen. See the example mockup below. The use case ends.
+
+<a href="images/UC1-Invite-Someone-Comms-Error.png" target="_blank"><img src="images/UC1-Invite-Someone-Comms-Error.png" alt="Use Case 1, Alternative Flow E-2, communications error occurred" /></a><br>
+**An example mockup indicating a communications problem with an error message.** <a href="images/UC1-Invite-Someone-Comms-Error.png" target="_blank">(Zoom)</a>
 
 ## System Requirements
 
@@ -85,7 +96,7 @@ The only way for a non-member to join AlphaSSS is by invitation. This use case p
 
 * <a name="1.25"></a>`1.25` The code expiration time should be a calibratable so that it is easy to adjust it in the future. Do not hard-code the value. Code "defensively" to avoid potential future bugs.
 
-* <a name="1.10"></a>`1.10` Any code, and its associated information, must be recorded in the database. Here's a minimum set of information to be stored: the non-member who requested the code, the member who was invited using the code, the non-member who used the code to complete registration, date-time generated, date-time expired. The information will be used for the purpose of *[Use Case 11 - Grow Reputation]() <sup>TODO: create</sup>*.
+* <a name="1.10"></a>`1.10` Any code, and its associated information, must be recorded in the database. Here's a minimum set of information to be stored: the pre-member who requested the code, the member who was invited using the code, the pre-member who used the code to complete registration, date-time generated, date-time expired. The information will be used for the purpose of *[Use Case 11 - Grow Reputation]() <sup>TODO: create</sup>*.
 
 ## Notes
 
