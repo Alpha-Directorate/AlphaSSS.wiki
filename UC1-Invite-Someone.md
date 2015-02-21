@@ -2,7 +2,7 @@
 
 ## Brief Description
 
-The only way to join AlphaSSS is by invitation. This use case provides a mechanism for a member to invite any pre-member to join AlphaSSS. See also *[Use Case 12 - Request Invitation]( UC12-Request-Invitation)*.
+The only way to join AlphaSSS is by invitation. This use case provides a mechanism for a member to invite any pre-member to join AlphaSSS. See also *[Use Case 12 - Request Invitation](UC12-Request-Invitation)*.
 
 ## Preconditions
 
@@ -82,7 +82,7 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
  * Length: 4-characters long.
  * Random combination of only these characters: 0-9, A-Z
  * The UI should display all letters in the codes as capitals.
- * The code is always case insensitive, for example, 'abc1' is identical to 'aBC1'. See also *[Use Case 2 - Register, Alternate Flow E-1. Invitation code validation fails]( UC2-Register#e-1-invitation-code-validation-fails)*.
+ * The code is always case insensitive, for example, 'abc1' is identical to 'aBC1'. See also *[Use Case 2 - Register, Alternate Flow E-1. Invitation code validation fails](UC2-Register#e-1-invitation-code-validation-fails)*.
 
 * <a name="1.5"></a>`1.5` A member can generate one code at a time for each click on a button. There are no restrictions on how many codes can a member generate in any single session. However, there will be no bulk generation functionality, whereas a set of multiple invitation codes are generated with each single click.
 
@@ -102,8 +102,8 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 The following information is based on my prior research. *These are not requirements – just a few related notes.* They might be useful as some additional background while brainstorming, designing and implementing this use case.
 
-1. [Easy Invitation Codes]( https://wordpress.org/plugins/baw-invitation-codes/) plugin. It is no longer maintained by the developer. Therefore, it should not be relied upon for the purpose of our project. However, a code inspection might be useful to help us expand or brainstorm the ideas.
-1. [CM Invitation codes]( https://www.cminds.com/cmdownloads/cm-invitation-codes/). I know nothing about this site or its author. Little information is provided.
-1. [Viral Invites]( http://pluginferno.com/products/viral-invites/). Looks quite interesting. The plugin is not free, but we can purchase it if we believe it might be useful. There is a [refund policy]( http://pluginferno.com/about/).
+1. [Easy Invitation Codes](https://wordpress.org/plugins/baw-invitation-codes/) plugin. It is no longer maintained by the developer. Therefore, it should not be relied upon for the purpose of our project. However, a code inspection might be useful to help us expand or brainstorm the ideas.
+1. [CM Invitation codes](https://www.cminds.com/cmdownloads/cm-invitation-codes/). I know nothing about this site or its author. Little information is provided.
+1. [Viral Invites](http://pluginferno.com/products/viral-invites/). Looks quite interesting. The plugin is not free, but we can purchase it if we believe it might be useful. There is a [refund policy](http://pluginferno.com/about/).
 1. [Invitation codes combinations number](http://math.stackexchange.com/questions/605450/using-the-english-alphabet-a-z-and-digits-0-9-how-many-combinations-are-possibl). For the lazy ones (like me), that's the math showing the total number of unique invitation code combinations.
-1. [Example of tabular UI at 1:15]( https://www.youtube.com/watch?v=u6_zl1nj3cs). The plugin Pie Register is not much useful for us for the purpose of this use case. But they are using invitation codes. I put it here because the UI looks good. That's the basic idea.
+1. [Example of tabular UI at 1:15](https://www.youtube.com/watch?v=u6_zl1nj3cs). The plugin Pie Register is not much useful for us for the purpose of this use case. But they are using invitation codes. I put it here because the UI looks good. That's the basic idea.
