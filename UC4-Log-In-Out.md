@@ -87,4 +87,4 @@ TODO: Edit this flow. This is a significant functional side effect and complicat
 
 The following information is based on my prior research. *This is not a requirement – just a notes.* It may be useful as background info:
 
-* *[Persistent Login Strategy Discussion on StackOverflow]( http://stackoverflow.com/questions/244882/what-is-the-best-way-to-implement-remember-me-for-a-website)*.
+* *[Persistent Login Strategy Discussion on StackOverflow](http://stackoverflow.com/questions/244882/what-is-the-best-way-to-implement-remember-me-for-a-website)*.
