@@ -44,11 +44,11 @@ The use case is started by a non-member or a pre-member. The use case allows him
 <a href="images/UC2-Register-Final-Confirmation.png" target="_blank"><img src="images/UC2-Register-Final-Confirmation.png" alt="Use Case 2 Registration, final confirmation." /></a><br>
 **An example mockup of the successful registration confirmation.** <a href="images/UC2-Register-Final-Confirmation.png" target="_blank">(Zoom)</a>
 
-* <a name="2.6"></a>`2.6` At this juncture, the member has been registered. However, the member is *not* yet logged-in. The action of clicking on the button "Proceed to Login" (see the mockup above) will redirect him to the default log-in screen *[Use Case 4 - Log In/Out, Main Flow - 4.2]( UC4-Log-In-Out#4.2)*.
+* <a name="2.6"></a>`2.6` At this juncture, the member has been registered. However, the member is *not* yet logged-in. The action of clicking on the button "Proceed to Login" (see the mockup above) will redirect him to the default log-in screen *[Use Case 4 - Log In/Out, Main Flow - 4.2](UC4-Log-In-Out#4.2)*.
 
 ## Subflows
 
-### S-1. Pre-member submits invitation code at a later time.
+### S-1. Pre-member submits invitation code at a later time
 
 * <a name="2.26"></a>`2.26` If the non-member successfully completes the main flow sequence of the following steps listed above: *[(2.4)](#2.4)*, *[(2.12)](#2.12)*, *[(2.11)](#2.11)* and *[(2.13)](#2.13)*; then his status changes to pre-member, and he should be able to log in to the site at any future time, see also *[Use Case 4 - Log In/Out, Subflow S-2. Pre-member logs in](UC4-Log-In-Out#s-2-pre-member-logs-in)*. However, until he/she submits the valid invitation code, this non-member can only log in to check if he/she has received an invitation code, and then use it to complete the final registration step. See the example mockup below.
 
@@ -61,7 +61,7 @@ The use case is started by a non-member or a pre-member. The use case allows him
 
 ## Alternative Flows
 
-### E-1. Invitation code validation fails.
+### E-1. Invitation code validation fails
 
 * <a name="2.28"></a>`2.28` *Before* testing any invitation code validation rules, see *[(2.8)](#2.8)* below, the system shall *first* remove any blank space characters from the user input. (So for example: a user input string: "   X YZ  7 " is converted to "XYZ7" before validation can begin).
 
@@ -83,7 +83,7 @@ The use case is started by a non-member or a pre-member. The use case allows him
 <a href="images/UC2-Validation-Invitation-Code.png" target="_blank"><img src="images/UC2-Validation-Invitation-Code.png" alt="Use Case 2, Register, Invitation Code Validation Error example" /></a><br>
 **An example mockup showing an invitation code validation error.** <a href="images/UC2-Validation-Invitation-Code.png" target="_blank">(Zoom)</a>
 
-### E-2. Nickname validation fails.
+### E-2. Nickname validation fails
 
 * <a name="2.9"></a>`2.9` The nickname is invalid if:
 
@@ -100,7 +100,7 @@ The use case is started by a non-member or a pre-member. The use case allows him
 
 * <a name="2.20"></a>`2.20` The non-member can re-enter the nickname. The use case continues.
 
-### E-3. Password validation fails.
+### E-3. Password validation fails
 
 * <a name="2.10"></a>`2.10` The password field contains two fields; see requirement *[(2.4)](#2.4)* above. The password is invalid if:
 
@@ -117,7 +117,7 @@ The use case is started by a non-member or a pre-member. The use case allows him
 
 * <a name="2.21"></a>`2.21` The non-member re-enters the password. The use case continues.
 
-### E-4. Age confirmation checkbox is not checked.
+### E-4. Age confirmation checkbox is not checked
 
 * <a name="2.15"></a>`2.15` The age confirmation checkbox must be checked before continuing to the next step.
     * Error message: "Please confirm if you are at least 21-years of age?"
@@ -129,7 +129,7 @@ The use case is started by a non-member or a pre-member. The use case allows him
 
 * <a name="2.22"></a>`2.22` The non-member re-enters the checkbox. The use case continues.
 
-### E-5. Nickname/password confirmation checkbox is not checked.
+### E-5. Nickname/password confirmation checkbox is not checked
 
 * <a name="2.16"></a>`2.16` The nickname/password confirmation checkbox must be checked before continuing to the next step.
     * Error message: "Please confirm you have written down or memorized your nickname/password? You are anonymous, and we cannot recover your lost login info."
@@ -141,7 +141,7 @@ The use case is started by a non-member or a pre-member. The use case allows him
 
 * <a name="2.23"></a>`2.23` The non-member re-enters the checkbox. The use case continues.
 
-### E-6. Maximum limit number of code guessing attempts is exceeded.
+### E-6. Maximum limit number of code guessing attempts is exceeded
 
 * <a name="2.17"></a>`2.17` A non-member has a limited number of invitation code guessing attempts, or errors, that he/she can generate during a single session. (The purpose of this requirement is to discourage users from excessive guessing, or brute-force hacking attacks.)
 
@@ -162,5 +162,5 @@ See the mockup below.
 
 *This section does not introduce any more requirements, just a variety of notes and comments.* They might be useful as reminders, additional background, and for brainstorming, or evolving and designing the use case.
 
-1. **Note for the future.**<br>
-The commonly-expected user functionality of resetting forgotten passwords must be implemented without email (since we believe email addresses are *private and personal* pieces of information which we do ask for). One inspiration that tickles my fancy is the idea of the *"secret keeper"* from J.K. Rowling's, Harry Potter and The Order of Phoenix. Ha ha. However, this particular piece of magic needs further elaboration to make it a viable use case scenario. As usual, the devil is in the detail.
+1. **Note for the future.**  
+The commonly-expected user functionality of resetting forgotten passwords must be implemented without email (since we believe email addresses are *private and personal* pieces of information which we do ask for). One inspiration that tickles my fancy is the idea of the *"secret keeper"* from J.K. Rowling's, Harry Potter and The Order of Phoenix. However, this particular piece of magic needs further elaboration to make it a viable use case scenario. As usual, the devil is in the detail.
