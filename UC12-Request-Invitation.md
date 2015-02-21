@@ -36,7 +36,7 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 ### S-1. Several "Request Invitation" buttons clicked
 
-* <a name="12.4"></a>`12.4` The pre-member can click the "Request Invitation" button for one or more members who are currently online. See also *[(12.1)]( #12.1)* above.
+* <a name="12.4"></a>`12.4` The pre-member can click the "Request Invitation" button for one or more members who are currently online. See also *[(12.1)](#12.1)* above.
 
 * <a name="12.5"></a>`12.5` The system shall deliver, in real-time, the invitation code requests to all members whose "Request Invitation" buttons have been clicked. See also *[Use Case 1 - Invite Someone, Main Flow - 1.17](UC1-Invite-Someone#1.17)*.
 
@@ -70,4 +70,4 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 * <a name="12.15"></a>`12.15` The alerts or confirmation messages, as specified in requirements `12.10` directly above, can be closed by the user by clicking on the [X] button in the top-right corner, as shown in the example mockup sketches above.
 
-* <a name="12.8"></a>`12.8` The system should be capable of detecting the member's presence online vs. offline. Note this requirement is non-trivial. One possibility is to interface via custom API to [iFlyChat]( https://iflychat.com/). We need to further investigate and discuss the requirement to determine the implementation strategies: short-term vs. long-term.
+* <a name="12.8"></a>`12.8` The system should be capable of detecting the member's presence online vs. offline. Note this requirement is non-trivial. One possibility is to interface via custom API to [iFlyChat](https://iflychat.com/). We need to further investigate and discuss the requirement to determine the implementation strategies: short-term vs. long-term.
