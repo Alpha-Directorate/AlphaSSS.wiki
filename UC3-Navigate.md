@@ -2,13 +2,7 @@
 
 ## Brief Description
 
-As much as possible, the functionality is carried over from WordPress, BuddyPress and/or BuddyBoss. Any AlphaSSS-specific, customized behavior is described in this use case.
-
-## Definitions
-
-* *A __pre-member__ is a user who has partially completed registration by submitting his nickname and password. However he has not provided a valid invitation code yet; therefore, his registration is incomplete.*  
-  
-* *A __non-member__ is a user who has never previously registered or who is a registered user, but is presently logged out.*
+This use case describes top-level navigation actions by different user types. As much as possible, the functionality is carried over from WordPress, BuddyPress and/or BuddyBoss. Customized behaviors are described in this use case.
 
 ## Precondition 
 
