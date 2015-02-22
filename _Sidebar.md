@@ -3,6 +3,8 @@ Navigation
 
 ### [The Vision (Big Picture)](Overview-or-Big-Picture)
 
+### [Definitions](Definitions)
+
 ### User Requirements
 
 * [**Use Case Diagram**](Use-Case-Diagram)
@@ -15,6 +17,7 @@ Navigation
 * [**UC12 - Request Invitation**](UC12-Request-Invitation)
 
 ### Software Specifications
+* TODO
 
 ### Development Process
 * [**CONTRIBUTING**](CONTRIBUTING)
