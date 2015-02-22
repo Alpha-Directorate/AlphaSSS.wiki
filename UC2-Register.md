@@ -4,12 +4,6 @@
 
 The use case is started by a non-member or a pre-member. The use case allows him to become a member by supplying only a minimum amount of information: invitation code, nickname and password. No personal info is collected.
 
-## Definitions
-
-* *A __pre-member__ is a user who has partially completed registration by submitting his nickname and password. However he has not provided a valid invitation code yet; therefore, his registration is incomplete.*  
-  
-* *A __non-member__ is a user who has never previously registered or who is a registered user, but is presently logged out.*
-
 ## Preconditions
 
 * <a name="2.25"></a>`2.25` This use case can be started by any user who is *not* currently logged in. In fact, since we do not have a rule *"one account per one person"*, any existing member can log out and go through this registration use case to create a new, separate account. See also *[UC4 - Log In/Out, Subflow S-2. Pre-member logs in](UC4-Log-In-Out#s-2-pre-member-logs-in)*.
