@@ -14,6 +14,7 @@ Navigation
 * [**UC3 - Navigate**](UC3-Navigate)
 * [**UC4 - Log In/Out**](UC4-Log-In-Out)
 * [**UC5 - Edit Profile**](UC5-Edit-Profile)
+* [**UC6 - Search**](UC6-Search)
 * [**UC9 - Private Group Chat**](UC9-Private-Group-Chat) <sup>TODO: needs work</sup>
 * [**UC12 - Request Invitation**](UC12-Request-Invitation)
 
