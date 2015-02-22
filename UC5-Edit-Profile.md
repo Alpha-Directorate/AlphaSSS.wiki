@@ -12,7 +12,7 @@ This use case describes all the customized behaviors, which are specifically rel
 
 ## Preconditions
 
-The pre-member or member must have successfully logged in, before this use case can begin. See *[Use Case 4, Log In/Out, Main Flow – 4.3](UC4-Log-In-Out#4.3)*.
+* <a name="5.10"></a>`5.10` The pre-member or member must have successfully logged in, before this use case can begin. See *[Use Case 4, Log In/Out, Main Flow – 4.3](UC4-Log-In-Out#4.3)*.
 
 ## Main Flow
 
