@@ -7,6 +7,7 @@ Navigation
 
 ### User Requirements
 
+* [**Global Requirements**](Global-Requirements)
 * [**Use Case Diagram**](Use-Case-Diagram)
 * [**UC1 - Invite Someone**](UC1-Invite-Someone)
 * [**UC2 - Register**](UC2-Register)
