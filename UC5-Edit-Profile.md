@@ -45,7 +45,7 @@ There are no other user profile values. (This is for our first public release. I
 
 * <a name="5.8"></a>`5.8` The "About" box is initially empty by default. However, when empty or only space character(s), then the display will present a short instructional text inside the box in gray color. Once the user starts typing, the instructional text will disappear. However, when the "About" value is not empty, then the available text should be displayed in the input box in gray color. The "About" box will accept any safe and secure text string (note, beware of SQL injection or other hacking exploits; always sanitize any user input) up to the maximum of 140 characters in length (the "tweet" size). See also the example mockup below.
 
-* <a name="5.8"></a>`5.8`  The "About" profile area shall have the same tooltips as the "View" profile area. See *[(5.3)](#5.3)* above and the example mockup below.
+* <a name="5.9"></a>`5.9`  The "Edit" profile area shall have the same tooltips as the "View" profile area. See *[(5.3)](#5.3)* above and the example mockup below.
 
 <a href="images/UC5-Edit-Profile-Edit-Area.png" target="_blank"><img src="images/UC5-Edit-Profile-Edit-Area.png" alt="Use Case 5, User Profile Edit Area" /></a><br>
 **An example mockup of user profile edit tab area.** <a href="images/UC5-Edit-Profile-Edit-Area.png" target="_blank">(Zoom)</a>
