@@ -1,11 +1,19 @@
-# Global Functional and System Requirements
+# Global Functional/System Requirements
 
 ## User Interface
 
-* **<a name="G1"></a>`G1` Responsive Web Design (RWD).**  
+* <a name="G1"></a>`G1` **Responsive Web Design (RWD).**  
 The User Interface (UI) shall be responsive and follow the fundamental RWD precepts. Because we use the [BuddyBoss]( http://www.buddyboss.com/product/buddyboss-theme/) theme, we may assume that it satisfies RWD principles as advertised. In addition, we may also assume that the following 2 plugins which we use: [BuddyBoss Media](http://www.buddyboss.com/product/buddyboss-media/) and [BuddyBoss Wall](http://www.buddyboss.com/product/buddyboss-wall/) also satisfy the RWD commandments. However, it is very important that *any and all* UI customizations added to BuddyBoss and related plugins do not break the responsiveness of the site. We must ensure that the UI adapts gracefully to *any and all* screen sizes.
 
-## Security
+## Security and Privacy
 
-* **<a name="G2"></a>`G2` Cryptographic Protection of Data Transfer.**  
-AlphaSSS shall use the latest available TLS (Transport Layer Security) encryption technology together with HTTPS (Hypertext Transfer Protocol Secure) for *all* network communication exchanges: client-server as well as peer-to-peer.
+* <a name="G2"></a>`G2` **Cryptographic Protection of Data Transfer.**  
+AlphaSSS shall use the latest stable release TLS (Transport Layer Security) encryption technology together with HTTPS (Hypertext Transfer Protocol Secure) for *all* network communication exchanges: client-server as well as peer-to-peer.
+
+* <a name="G3"></a>`G3` **One-way Encryption of IP Address.**  
+We shall treat IP address as private and sensitive personal information. Therefore, we shall *never* store on our server an unencrypted IP address of any user who interacts with our system via the Internet. The encryption shall be unique for each physical device end-point, but it shall be one-way only. In other words, decryption shall be impossible. AlphaSSS servers shall automatically purge from or encrypt the IP addresses in the web server logs. The database shall store only one-way unique encryptions of the IP addresses of our pre-member and members.
+
+## Internationalization and Localization
+
+* <a name="G4"></a>`G4` **i18n and l10n Enabled.**  
+All the visible text on the AlphaSSS WordPress website must be ready for translating and localizing. The internationalization shall follow the principles outlined in the WP codex, such as http://codex.wordpress.org/I18n_for_WordPress_Developers. Any plugins that do not support i18n out-of-the-box shall be modified or extended in such a way that any strings that are visible to website users can be appropriately internationalized and localized.
