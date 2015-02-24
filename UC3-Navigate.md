@@ -10,7 +10,8 @@ None.
 
 ## Main Flow
 
-* <a name="3.1"></a>`3.1` This use case begins when any type of user visits the site and begins interacting with it. This use case is persistent; it ends only when a user (non-member, pre-member or member) leaves the site by closing the browser tab or by pointing it to a different site.  
+* <a name="3.1"></a>`3.1` This use case begins any user visits the site and begins interacting with it. This use case is persistent; it ends only when a user (non-member, pre-member or member) leaves the site by closing the browser tab or by redirecting it to a different website.  
+  
 The 3 different user types may use the site with different access privileges and available functionalities:
 
   1. Navigate as a non-member, which is exactly the same as a logged-out member, see *[(S-1)](#s-1-navigate-as-a-non-member)*.
@@ -21,32 +22,34 @@ The 3 different user types may use the site with different access privileges and
 
 ### S-1. Navigate as a non-member
 
-* <a name="3.6"></a>`3.6` The four elements available to non-member are listed and shown below. These four navigation elements are only available when the user is navigating as a non-member (same as a logged-out member). They are not available in the same navigation layout to pre-members or members.
+* <a name="3.6"></a>`3.6` The five elements available to non-member are listed and shown below. The five elements are not available in the same navigation layout to logged-in pre-members or members. See the mockup below.
 
+  1. Home *[(3.5)](#3.5)*  
+  1. Browse *[(3.4)](#3.4)*
+  1. Blog *[(3.15)](#3.15)*
   1. Register *[(3.2)](#3.2)*
   1. Login *[(3.3)](#3.3)*
-  1. Browse *[(3.4)](#3.4)*
-  1. Home *[(3.5)](#3.5)*  
-See the mockup below.
 
 <a href="images/UC3-Navigate-Non-Member.png" target="_blank"><img src="images/UC3-Navigate-Non-Member.png" alt="Use Case 3, Non-member main navigation elements" /></a><br>
 **An example mockup of non-member main navigation elements on any page.** <a href="images/UC3-Navigate-Non-Member.png" target="_blank">(Zoom)</a>
 
-* <a name="3.2"></a>`3.2` A non-member can start a new member registration by clicking or tapping on the "Register" link or button. The registration functionality is further described in *[Use Case 2 – Register, Main Flow](UC2-Register#main-flow)*.
+* <a name="3.2"></a>`3.2` A non-member can start a new member registration by clicking or tapping on the "Register" link on the main menu or the link/button in the top right corner of the screen. The registration functionality is further described in *[Use Case 2 – Register, Main Flow](UC2-Register#main-flow)*.
 
-* <a name="3.3"></a>`3.3` An existing member, who is currently logged out and therefore using the system as a non-member, can login to the system by clicking or tapping on the "Login" link or button. The member login functionality is described in *[Use Case 4 – Log In/Out, Main Flow](UC4-Log-In-Out#main-flow)*.
+* <a name="3.3"></a>`3.3` An existing logged-out member, who is therefore navigating the site as a non-member, can login to the system by clicking or tapping on the "Login" link on the main menu or the link/button in the top right corner of the screen. The member login functionality is described in *[Use Case 4 – Log In/Out, Main Flow](UC4-Log-In-Out#main-flow)*.
 
-* <a name="3.8"></a>`3.8` An existing pre-member, who is currently logged out and therefore using the system as a non-member, can login to the system by clicking or tapping on the "Login" link or button. The member login functionality is described in *[Use Case 4 – Log In/Out, Subflow S-2. Pre-member logs in](UC4-Log-In-Out#s-2-pre-member-logs-in)*. 
+* <a name="3.8"></a>`3.8` An existing logged-out pre-member, who is therefore navigating the site as a non-member, can login to the system by clicking or tapping on the "Login" link on the main menu or the link/button in the top right corner of the screen. The member login functionality is described in *[Use Case 4 – Log In/Out, Subflow S-2. Pre-member logs in](UC4-Log-In-Out#s-2-pre-member-logs-in)*. 
 
-* <a name="3.4"></a>`3.4` Any non-member can browse the member listings by clicking or tapping on the "Browse" link or button. This functionality is described in the Subflow *[(S-4)](#s-4-browse-member-listing)* below.
+* <a name="3.4"></a>`3.4` A non-member can browse the member listings (TODO: remember that pre-members shall not appear in the listing) by clicking or tapping on the "Browse" element in the main menu. This functionality is described in the Subflow *[(S-4)](#s-4-browse-member-listing)* below.
 
-* <a name="3.5"></a>`3.5` Non-member can navigate to home page by clicking or tapping on the "Home" link or button, or on the logo. This functionality is described in the Subflow *[(S-5)](#s-5-navigate-home-page)* below.
+* <a name="3.5"></a>`3.5`  A non-member can navigate to home page by clicking or tapping on the "Home" element in the main menu or by clicking on the website logo. This functionality is described in the Subflow *[(S-5)](#s-5-navigate-home-page)* below.
+
+* <a name="3.15"></a>`3.15` A non-member can navigate to blog main page by clicking on the "Blog" element in the main menu. See Subflow *[(S-6)](#s-6-navigate-blog)*.
 
 * <a name="3.7"></a>`3.7` The default WordPress top bar navigation must never be displayed to non-members (or logged-out members).
 
 ### S-2. Navigate as a pre-member
 
-* <a name="3.9"></a>`3.9` The pre-member has access to the default WordPress (WP) top-bar navigation menu. The pre-member's chosen nickname and a default silhouette or miniature profile image, avatar (TODO: prepare a default image artwork) shall be displayed in the top right corner at all time when the pre-member is logged in to the system. See the example mockup below.
+* <a name="3.9"></a>`3.9` (TODO: continue… replace old images with new ones.) The pre-member has access to the default WordPress (WP) top-bar navigation menu. The pre-member's chosen nickname and a default silhouette or miniature profile image, avatar (TODO: prepare a default image artwork) shall be displayed in the top right corner at all time when the pre-member is logged in to the system. See the example mockup below.
 
 * <a name="3.10"></a>`3.10` When the pre-member hovers over the WP top-bar nickname or image area, a menu will expand (default WP behavior). Only the following two navigation options shall be available to pre-member: (1) "Edit My Profile" and (2) "Log Out". See the mockup example below.
 
