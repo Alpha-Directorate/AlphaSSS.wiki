@@ -87,6 +87,10 @@ TODO: Need to analyze and elaborate.
 
 TODO: Need to analyze and elaborate.
 
+### S-6. Navigate blog
+
+TODO: Need to analyze and elaborate.
+
 ## Alternative Flows
 
 None.
