@@ -39,7 +39,7 @@ See the mockup below.
 <a href="images/UC4-Log-In-Out-Screen-3.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-3.png" alt="Use Case 4, Successful Login State Screen" /></a><br>
 **An example mockup of successful login state screen.** <a href="images/UC4-Log-In-Out-Screen-3.png" target="_blank">(Zoom)</a>
 
-* <a name="4.13"></a>`4.13` AlphaSSS shall implement persistent login strategy based on default WordPress/ BuddyPress/ BuddyBoss implementation. For additional helpful information see the *[Notes](#Notes)* section below.
+* <a name="4.13"></a>`4.13` AlphaSSS shall implement persistent login strategy based on default WordPress/ BuddyPress/ BuddyBoss implementation. For the first software release, there should be no changes. For additional helpful information see the *[Notes](#Notes)* section below.
 
 * <a name="4.6"></a>`4.6` Regardless of the state, the dynamic navigation elements "Logout" shall never be immediately visible as a navigation choice. The only way to perform the logout action is by hovering in the top-right corner of the default WordPress black navigation strip on the nickname or avatar. On the hover event, a menu will appears with the "Log Out" menu selection. After the member chooses the "Log Out" selection (with default redirection, and no customization needed), the use case ends.
 
@@ -79,6 +79,7 @@ TODO: Edit this flow. This is a significant functional side effect and complicat
 
 ## Notes
 
-The following information is based on my prior research. *This is not a requirement – just a notes.* It may be useful as background info:
+The following information is based on my prior readings. These are not user requirements. However, it may be useful in the future, or as additional background info:
 
 * *[Persistent Login Strategy Discussion on StackOverflow](http://stackoverflow.com/questions/244882/what-is-the-best-way-to-implement-remember-me-for-a-website)*.
+* [WordPress Persistent Login]( https://wordpress.org/plugins/wp-persistent-login/) plugin.
