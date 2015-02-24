@@ -77,9 +77,8 @@ This is a carryover default WordPress behavior… with one exception. The link "
 
 TODO: Edit this flow. This is a significant functional side effect and complication resulting from our decision of not to collect personal and private information, such as email. New ideas must be researched and devised, as yet unknown.
 
-## Notes
-
 The following information is based on my prior readings. These are not user requirements. However, it may be useful in the future, or as additional background info:
 
 * *[Persistent Login Strategy Discussion on StackOverflow](http://stackoverflow.com/questions/244882/what-is-the-best-way-to-implement-remember-me-for-a-website)*.
-* [WordPress Persistent Login]( https://wordpress.org/plugins/wp-persistent-login/) plugin.
+* [WordPress Persistent Login]( https://wordpress.org/plugins/wp-persistent-login/) plugin. (Not required, just a potential solution to keep in mind.)
+
