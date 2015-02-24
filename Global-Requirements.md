@@ -11,7 +11,7 @@ The User Interface (UI) shall be responsive and follow the fundamental RWD prece
 AlphaSSS shall use the latest stable release TLS (Transport Layer Security) encryption technology together with HTTPS (Hypertext Transfer Protocol Secure) for *all* network communication exchanges: client-server as well as peer-to-peer.
 
 * <a name="G3"></a>`G3` **One-way Encryption of IP Address.**  
-We shall treat IP address as private and sensitive personal information. Therefore, we shall *never* store on our server an unencrypted IP address of any user who interacts with our system via the Internet. The encryption shall be unique for each physical device end-point, but it shall be one-way only. In other words, decryption shall be impossible. AlphaSSS servers shall automatically purge from or encrypt the IP addresses in the web server logs. The database shall store only one-way unique encryptions of the IP addresses of our pre-member and members.
+We shall treat IP address as private and sensitive personal information. Therefore, we shall *never* store on our server an unencrypted IP address of any user who interacts with our system via the Internet. The encryption shall be unique for each physical device end-point, but it shall be one-way only. In other words, decryption shall be impossible. AlphaSSS servers shall automatically purge from or encrypt the IP addresses in the web **server logs**. The **database** shall store only one-way unique encryptions of the IP addresses of our pre-member and members. (TODO: let's discuss this requirement prior to implementation.)
 
 ## Internationalization and Localization
 
