@@ -1,6 +1,4 @@
 
-https://github.com/Alpha-Directorate/AlphaSSS/wiki/UC7-Blog
-
 # Flow of Events for *Blog* Use Case 7
 
 ## Brief Description
@@ -27,4 +25,4 @@ None.
 
 *The following are not requirements – just notes and comments.*
 
-1. In the future releases (but not now), we need to consider certain user levels, groups, teams, ranks, roles, etc. (whatever nomenclature might be) for which access to editing or authoring privileges would be granted. This concept needs to evolve further – TODO.
+1. In the future releases, we need to consider and specify a variety of user levels, groups, teams, ranks, roles, etc. (whatever nomenclature might be) for which access to editing or authoring privileges would be granted. The concept needs further evolution – TODO.
