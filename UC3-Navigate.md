@@ -10,7 +10,7 @@ None.
 
 ## Main Flow
 
-* <a name="3.1"></a>`3.1` This use case begins any user visits the site and begins interacting with it. This use case is persistent; it ends only when a user (non-member, pre-member or member) leaves the site by closing the browser tab or by redirecting it to a different website.  
+* <a name="3.1"></a>`3.1` This use case begins when any user visits the site and begins interacting with it. This use case is persistent; it ends only when a user (non-member, pre-member or member) leaves the site by closing the browser tab or by redirecting it to a different website.  
   
 The 3 different user types may use the site with different access privileges and available functionalities:
 
@@ -27,6 +27,7 @@ The 3 different user types may use the site with different access privileges and
   1. Home *[(3.5)](#3.5)*  
   1. Browse *[(3.4)](#3.4)*
   1. Blog *[(3.15)](#3.15)*
+  1. Forum *[(3.16)](#3.16)*
   1. Register *[(3.2)](#3.2)*
   1. Login *[(3.3)](#3.3)*
 
@@ -39,17 +40,19 @@ The 3 different user types may use the site with different access privileges and
 
 * <a name="3.8"></a>`3.8` An existing logged-out pre-member, who is therefore navigating the site as a non-member, can login to the system by clicking or tapping on the "Login" link on the main menu or the link/button in the top right corner of the screen. The member login functionality is described in *[Use Case 4 – Log In/Out, Subflow S-2. Pre-member logs in](UC4-Log-In-Out#s-2-pre-member-logs-in)*. 
 
-* <a name="3.4"></a>`3.4` A non-member can browse the member listings (TODO: remember that pre-members shall not appear in the listing) by clicking or tapping on the "Browse" element in the main menu. This functionality is described in the Subflow *[(S-4)](#s-4-browse-member-listing)* below.
+* <a name="3.4"></a>`3.4` A non-member can browse the member listings (TODO: remember that pre-members shall not appear in the listing. This needs to be captured in *Browse Listing UC* requirement.) by clicking or tapping on the "Browse" element in the main menu. This functionality is described in the Subflow *[(S-4)](#s-4-browse-member-listing)* below.
 
 * <a name="3.5"></a>`3.5`  A non-member can navigate to home page by clicking or tapping on the "Home" element in the main menu or by clicking on the website logo. This functionality is described in the Subflow *[(S-5)](#s-5-navigate-home-page)* below.
 
-* <a name="3.15"></a>`3.15` A non-member can navigate to blog main page by clicking on the "Blog" element in the main menu. See Subflow *[(S-6)](#s-6-navigate-blog)*.
+* <a name="3.15"></a>`3.15` A non-member can navigate to the blog top-level screen by clicking on the "Blog" element in the main menu. See Subflow *[(S-6)](#s-6-navigate-blog)*.
 
-* <a name="3.7"></a>`3.7` The default WordPress top bar navigation must never be displayed to non-members (or logged-out members).
+* <a name="3.16"></a>`3.16` A non-member can navigate to the forum top-level screen by clicking on the "Forum" element in the main menu. See Subflow *[(S-7)](#s-7-navigate-forum)*.
+
+* <a name="3.7"></a>`3.7` The default WordPress top bar navigation must never be displayed to non-members (or logged-out members). Note this is just the expected default WP behavior.
 
 ### S-2. Navigate as a pre-member
 
-* <a name="3.9"></a>`3.9` (TODO: continue… replace old images with new ones.) The pre-member has access to the default WordPress (WP) top-bar navigation menu. The pre-member's chosen nickname and a default silhouette or miniature profile image, avatar (TODO: prepare a default image artwork) shall be displayed in the top right corner at all time when the pre-member is logged in to the system. See the example mockup below.
+* <a name="3.9"></a>`3.9` (TODO: replace all the old images with new ones.) The pre-member has access to the default WordPress (WP) top-bar navigation menu. The pre-member's chosen nickname and a default silhouette or miniature profile image, avatar (TODO: prepare a default image artwork) shall be displayed in the top right corner at all time when the pre-member is logged in to the system. See the example mockup below.
 
 * <a name="3.10"></a>`3.10` When the pre-member hovers over the WP top-bar nickname or image area, a menu will expand (default WP behavior). Only the following two navigation options shall be available to pre-member: (1) "Edit My Profile" and (2) "Log Out". See the mockup example below.
 
@@ -74,20 +77,24 @@ The 3 different user types may use the site with different access privileges and
   * Notifications, default behavior
   * Friends, default behavior
   * Groups (TODO: some customization)
-  * Forums (TODO: some customization)
+  * Forums, default behavior
   * Photos, default behavior
   * Settings, default behavior
   * Invitations, see *[Use Case 1, Invite Someone, Subflow S-1. Send invitation code via an external message](UC1-Invite-Someone#s-1-send-invitation-code-via-an-external-message)*
 
 ### S-4. Browse member listing
 
-TODO: Need to analyze and elaborate.
+* <a name="3.17"></a>`3.17` Any user can navigate member listing by clicking/ tapping on the "Browse" link on the main menu. The "Browse Listing" functionality is further described in *[Use Case 14 – Browse Listing, Main Flow](UC14-Browse-Listing#main-flow)*.
 
 ### S-5. Navigate home page
 
 TODO: Need to analyze and elaborate.
 
 ### S-6. Navigate blog
+
+TODO: Need to analyze and elaborate.
+
+### S-7. Navigate forum
 
 TODO: Need to analyze and elaborate.
 
