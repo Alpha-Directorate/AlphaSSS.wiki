@@ -29,7 +29,7 @@
 
 1. An **anonymous** pamphlet inspired colonies to declare and fight for independence from the Brits in 1776. The United States began to form.
 
-1. To clarify, once you assumes a nickname, he becomes **pseudo-anonymous**. The member's nickname becomes his assumed identity.
+1. To clarify, once you assume a nickname, you become **pseudo-anonymous**. Your nickname becomes a short-hand for your assumed identity.
 
 1. Anonymity does not imply nefarious intent. Anonymity is noble, freedom-giving and **liberating**. Yet, anonymous or not, all must obey the laws.
 
