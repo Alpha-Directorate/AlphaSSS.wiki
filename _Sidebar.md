@@ -20,6 +20,7 @@ Navigation
 * [**UC9 - Private Group Chat**](UC9-Private-Group-Chat) <sup>TODO: needs work</sup>
 * [**UC12 - Request Invitation**](UC12-Request-Invitation)
 * [**UC14 - Browse Listing**](UC14-Browse-Listing)
+* [**UC16 - Present Home**](UC16-Present-Home)
 
 ### Software Specifications
 * TODO
