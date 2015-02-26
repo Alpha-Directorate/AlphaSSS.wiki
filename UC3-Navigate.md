@@ -2,7 +2,7 @@
 
 ## Brief Description
 
-This use case describes top-level navigation actions by different user types. As much as possible, the functionality is carried over from WordPress, BuddyPress and/or BuddyBoss. Customized behaviors are described in this use case.
+This use case describes top-level navigation actions by different user types. As much as possible, the lower-level functionality is carried over from WordPress, BuddyPress and/or BuddyBoss. Customized behaviors are described in other use cases as explained below.
 
 ## Precondition 
 
@@ -11,7 +11,6 @@ None.
 ## Main Flow
 
 * <a name="3.1"></a>`3.1` This use case begins when any user visits the site and begins interacting with it. This use case is persistent; it ends only when a user (non-member, pre-member or member) leaves the site by closing the browser tab or by redirecting it to a different website.  
-  
 The 3 different user types may use the site with different access privileges and available functionalities:
 
   1. Navigate as a non-member, which is exactly the same as a logged-out member, see *[(S-1)](#s-1-navigate-as-a-non-member)*.
@@ -22,7 +21,7 @@ The 3 different user types may use the site with different access privileges and
 
 ### S-1. Navigate as a non-member
 
-* <a name="3.6"></a>`3.6` The five elements available to non-member are listed and shown below. The five elements are not available in the same navigation layout to logged-in pre-members or members. See the mockup below.
+* <a name="3.6"></a>`3.6` The five elements available to non-member are listed and shown below. Note that these five elements might not be available in the same navigation structure to logged-in pre-members or members. See the mockup below.
 
   1. Home *[(3.5)](#3.5)*  
   1. Browse *[(3.4)](#3.4)*
@@ -36,67 +35,64 @@ The 3 different user types may use the site with different access privileges and
 
 * <a name="3.2"></a>`3.2` A non-member can start a new member registration by clicking or tapping on the "Register" link on the main menu or the link/button in the top right corner of the screen. The registration functionality is further described in *[Use Case 2 – Register, Main Flow](UC2-Register#main-flow)*.
 
-* <a name="3.3"></a>`3.3` An existing logged-out member, who is therefore navigating the site as a non-member, can login to the system by clicking or tapping on the "Login" link on the main menu or the link/button in the top right corner of the screen. The member login functionality is described in *[Use Case 4 – Log In/Out, Main Flow](UC4-Log-In-Out#main-flow)*.
+* <a name="3.3"></a>`3.3` An existing logged-out member, who is therefore navigating the site as a *non-member*, can login to the system by clicking or tapping on the "Login" link on the main menu or the link/button in the top right corner of the screen. The functionality is further described in *[Use Case 4 – Log In/Out, Main Flow](UC4-Log-In-Out#main-flow)*.
 
-* <a name="3.8"></a>`3.8` An existing logged-out pre-member, who is therefore navigating the site as a non-member, can login to the system by clicking or tapping on the "Login" link on the main menu or the link/button in the top right corner of the screen. The member login functionality is described in *[Use Case 4 – Log In/Out, Subflow S-2. Pre-member logs in](UC4-Log-In-Out#s-2-pre-member-logs-in)*. 
+* <a name="3.8"></a>`3.8` An existing logged-out pre-member, who is therefore navigating the site as a *non-member*, can login to the system by clicking or tapping on the "Login" link on the main menu or the link/button in the top right corner of the screen. The functionality is further described in *[Use Case 4 – Log In/Out, Subflow S-2. Pre-member logs in](UC4-Log-In-Out#s-2-pre-member-logs-in)*. 
 
-* <a name="3.4"></a>`3.4` A non-member can browse the member listings (TODO: remember that pre-members shall not appear in the listing. This needs to be captured in *Browse Listing UC* requirement.) by clicking or tapping on the "Browse" element in the main menu. This functionality is described in the Subflow *[(S-4)](#s-4-browse-member-listing)* below.
+* <a name="3.4"></a>`3.4` A non-member can browse the member listings (TODO: remember that pre-members shall not appear in the listing. This must be captured in *Browse Listing Use Case* requirements.) by clicking or tapping on the "Browse" element in the main menu. The functionality is further described in *[Use Case 14 – Browse Listing](UC14-Browse-Listing)*.
 
-* <a name="3.5"></a>`3.5`  A non-member can navigate to home page by clicking or tapping on the "Home" element in the main menu or by clicking on the website logo. This functionality is described in the Subflow *[(S-5)](#s-5-navigate-home-page)* below.
+* <a name="3.5"></a>`3.5`  A non-member can navigate to home page by clicking or tapping on the "Home" element in the main menu or by clicking/ tapping on the website logo area. The functionality is further described in *[Use Case 16 – Present Home](UC16-Present-Home)*.
 
-* <a name="3.15"></a>`3.15` A non-member can navigate to the blog top-level screen by clicking on the "Blog" element in the main menu. See Subflow *[(S-6)](#s-6-navigate-blog)*.
+* <a name="3.15"></a>`3.15` A non-member can navigate to the blog top-level screen by clicking on the "Blog" element in the main menu. The functionality is further described in *[Use Case 7 – Blog](UC7-Blog)*.
 
-* <a name="3.16"></a>`3.16` A non-member can navigate to the forum top-level screen by clicking on the "Forum" element in the main menu. See Subflow *[(S-7)](#s-7-navigate-forum)*.
+* <a name="3.16"></a>`3.16` A non-member can navigate to the forum top-level screen by clicking on the "Forum" element in the main menu. The functionality is further described in *[Use Case 8 – Forum](UC8-Forum)*.
 
-* <a name="3.7"></a>`3.7` The default WordPress top bar navigation must never be displayed to non-members (or logged-out members). Note this is just the expected default WP behavior.
+* <a name="3.7"></a>`3.7` The default WordPress top bar navigation must never be displayed to non-members, or to logged-out members. Note that such a behavior is the expected WP behavior by default, and this requirement is added here only for emphasis and clarification.
 
 ### S-2. Navigate as a pre-member
 
-* <a name="3.9"></a>`3.9` (TODO: replace all the old images with new ones.) The pre-member has access to the default WordPress (WP) top-bar navigation menu. The pre-member's chosen nickname and a default silhouette or miniature profile image, avatar (TODO: prepare a default image artwork) shall be displayed in the top right corner at all time when the pre-member is logged in to the system. See the example mockup below.
+* <a name="3.18"></a>`3.18` The top-level navigation structure for pre-member shall be the same as the non-member's navigation *[(S-1)](#s-1-navigate-as-a-non-member)* with the following exception. The following 2 navigation elements must *not* appear to the pre-member anywhere within the website (see the example mockup below):
+  * "Register"
+  * "Login"
 
-* <a name="3.10"></a>`3.10` When the pre-member hovers over the WP top-bar nickname or image area, a menu will expand (default WP behavior). Only the following two navigation options shall be available to pre-member: (1) "Edit My Profile" and (2) "Log Out". See the mockup example below.
+* <a name="3.9"></a>`3.9` The default WordPress (WP) top-bar navigation menu shall appear for pre-member. The pre-member's chosen nickname and a default silhouette (TODO: prepare a default image artwork) or miniature profile image shall be displayed in the right corner of WP top bar navigation at all times when the pre-member is logged in to the system. Note that this is a default WP behavior. See the example mockup below.
+
+* <a name="3.10"></a>`3.10` When the pre-member hovers over the WP top-bar nickname or image area, a menu will expand (a default WP behavior). However, only the following 2 navigation choices shall be available to the pre-member from the expanded menu (see the example mockup below): 
+  * "Edit My Profile"
+  * "Log Out". 
 
 <a href="images/UC3-Navigate-Non-Member-WP-Menu.png" target="_blank"><img src="images/UC3-Navigate-Non-Member-WP-Menu.png" alt="Use Case 3, Non-member WP limited top bar navigation" /></a><br>
 **An example mockup of non-member WP top bar limited navigation menu.** <a href="images/UC3-Navigate-Non-Member-WP-Menu.png" target="_blank">(Zoom)</a>
 
-* <a name="3.11"></a>`3.11` When the pre-member selects "Edit My Profile", the *[Use Case 5 – Edit Profile](UC5-Edit-Profile)* begins.
+* <a name="3.11"></a>`3.11` When the pre-member selects "Edit My Profile" from the WP top bar navigation, the *[Use Case 5 – Edit Profile](UC5-Edit-Profile)* begins.
 
-* <a name="3.13"></a>`3.13` The left-side BuddyPress/BuddyBoss navigation must never be shown to pre-members. See the example mockup below.
+* <a name="3.13"></a>`3.13` The default left-side BuddyPress/ BuddyBoss navigation menu must be removed and never shown to the pre-member anywhere within the website. See the example mockup below.
 
 <a href="images/UC3-Navigate-Non-Member-No-Left-Side-Menu.png" target="_blank"><img src="images/UC3-Navigate-Non-Member-No-Left-Side-Menu.png" alt="Use Case 3, Non-member No Access to Left-Side Menu" /></a><br>
 **An example mockup to illustrate non-member has no access to BuddyPress left-side navigation menu.** <a href="images/UC3-Navigate-Non-Member-No-Left-Side-Menu.png" target="_blank">(Zoom)</a>
 
-* <a name="3.12"></a>`3.12` When the pre-member selects "Log Out", the *[Use Case 4 – Log In/Out, Main Flow – 4.6](UC4-Log-In-Out#4.6)* is executed.
+* <a name="3.12"></a>`3.12` When the pre-member selects "Log Out" from the WP top bar navigation, the *[Use Case 4 – Log In/Out, Main Flow – 4.6](UC4-Log-In-Out#4.6)* is executed.
 
 ### S-3. Navigate as a member
 
-* <a name="3.14"></a>`3.14` Following successful log-in action, see the *[Use Case 4 – Log In/Out, Main Flow – 4.3](UC-Log-In-Out#4.3)*, the member is able to navigate all the default BuddyPress/ BuddyBoss menu selections with a few extras, as follows:
+* <a name="3.19"></a>`3.19` The member top-level navigation shall be identical to the pre-member's navigation with the exceptions specified below in *[(3.14)](#3.14)* and *[(3.20)](#3.20)*. See the example mockup below.
 
-  * Wall, default behavior
-  * Profile, see *[Use Case 5, Edit Profile](UC5-Edit-Profile)*
-  * Notifications, default behavior
-  * Friends, default behavior
-  * Groups (TODO: some customization)
-  * Forums, default behavior
-  * Photos, default behavior
-  * Settings, default behavior
-  * Invitations, see *[Use Case 1, Invite Someone, Subflow S-1. Send invitation code via an external message](UC1-Invite-Someone#s-1-send-invitation-code-via-an-external-message)*
+* <a name="3.14"></a>`3.14` Following a successful log-in action, see the *[Use Case 4 – Log In/Out, Main Flow – 4.3](UC-Log-In-Out#4.3)*, the member is able to navigate all the following default BuddyPress/ BuddyBoss default top bar menu selections *plus* the "Invitations" element (see the example mockup below):
 
-### S-4. Browse member listing
+  * "Wall," default behavior
+  * "Edit My Profile," see *[Use Case 5, Edit Profile](UC5-Edit-Profile)*
+  * "Notifications," default behavior
+  * "Friends," default behavior
+  * "Groups," default behavior
+  * "Forums," default behavior
+  * "Photos," default behavior
+  * "Settings," default behavior
+  * "Invitations," see *[Use Case 1, Invite Someone, Subflow S-1. Send invitation code via an external message](UC1-Invite-Someone#s-1-send-invitation-code-via-an-external-message)*
 
-* <a name="3.17"></a>`3.17` Any user can navigate member listing by clicking/ tapping on the "Browse" link on the main menu. The "Browse Listing" functionality is further described in *[Use Case 14 – Browse Listing, Main Flow](UC14-Browse-Listing#main-flow)*.
+* <a name="3.20"></a>`3.20` The default left-side BuddyPress/ BuddyBoss navigation menu must be presented to the member (default BP/ BB behavior). See the example mockup below.
 
-### S-5. Navigate home page
-
-TODO: Need to analyze and elaborate.
-
-### S-6. Navigate blog
-
-TODO: Need to analyze and elaborate.
-
-### S-7. Navigate forum
-
-TODO: Need to analyze and elaborate.
+<a href="images/UC3-Navigate-Member.png" target="_blank"><img src="images/UC3-Navigate-Member.png" alt="Use Case 3, Member navigation menus" /></a><br>
+**An example mockup of member navigation menus.** <a href="images/UC3-Navigate-Member.png" target="_blank">(Zoom)</a>
 
 ## Alternative Flows
 
