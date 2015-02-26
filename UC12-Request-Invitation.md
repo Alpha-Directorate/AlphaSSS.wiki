@@ -10,14 +10,14 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 ## Main Flow
 
-* <a name="12.1"></a>`12.1` The use case begins when a pre-member browses the members listing and clicks on the button "Request invitation" *[(S-1)](#s-1-several-request-invitation-buttons-clicked)*, see the mockup below. See also *[Use Case 3 - Browse Listing](UC3-Browse-Listing)*.
+* <a name="12.1"></a>`12.1` The use case begins when a pre-member browses the members listing and clicks on the button "Request invitation" *[(S-1)](#s-1-several-request-invitation-buttons-clicked)*, see the mockup below. See also *[Use Case 14 - Browse Listing](UC14-Browse-Listing)*.
 
 * <a name="12.13"></a>`12.13` While a a pre-member is browsing the member listings or profiles, the buttons "Request Invitation" should appear next to the nickname/ avatar of all the online members, see the mockup below. See also *[System Requirement - 12.8](#12.8)* below.
 
 <a href="images/UC12-Request-Invitation-Step-1.png" target="_blank"><img src="images/UC12-Request-Invitation-Step-1.png" alt="Use Case 12, Screen 1, request invitation, step 1" /></a><br>
 **An example mockup of pre-member requesting invitation.** <a href="images/UC12-Request-Invitation-Step-1.png" target="_blank">(Zoom)</a>
 
-* <a name="12.14"></a>`12.14` The button "Request Invitation" must never appear anywhere on the site for any *logged-in* member who is browsing the site.
+* <a name="12.14"></a>`12.14` The button "Request Invitation" must *never* appear anywhere on the site for any logged-in member.
 
 * <a name="12.2"></a>`12.2` After the pre-member clicks the "Request Invitation" button, the system shall attempt in "real-time" to deliver the message to the the requested member. A confirmation insert is displayed on the same page to show that the invitation request has been sent. See the example mockup, as well as *[(12.10)](#12.10)* and *[(E-1)](#e-1-member-to-whom-request-has-been-sent-is-now-offline)* below.
 
@@ -44,7 +44,7 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 ### S-2. Request invitation code by posting in the general forum
 
-*TODO: Stub. Need Use Case 8 - Participate in Forum.*
+*TODO: Stub. Need Use Case 8 - Forum.*
 
 ### S-3. Pre-member clicks to register after code is displayed
 
