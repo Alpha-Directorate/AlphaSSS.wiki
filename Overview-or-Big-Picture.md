@@ -3,10 +3,10 @@
   
 ---
 ### Content
-* [**Fundamental Values**]()
-* [**Self-governance**]()
-* [**Anonymity (or Pseudonymity) – Elaboration**]()
-* [**Cryptocurrency (Bitcoin) – Changing Everything**]()  
+* [**Fundamental Values**](#fundamental-values)
+* [**Self-governance**](#self-governance)
+* [**Anonymity (or Pseudonymity) – Elaboration**](#anonymity-or-pseudonymity--elaboration)
+* [**Cryptocurrency (Bitcoin) – Changing Everything**](cryptocurrency-bitcoin--changing-everything)  
   
 ---
 
