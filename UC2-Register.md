@@ -168,7 +168,7 @@ See the mockup below.
 <a href="images/UC2-Validation-Excessive-Code-Guessing.png" target="_blank"><img src="images/UC2-Validation-Excessive-Code-Guessing.png" alt="Use Case 2, Register, Too Many Guess Attempts" /></a><br>
 **Too many guessing attempts -- an example mockup with advice and button.** <a href="images/UC2-Validation-Excessive-Code-Guessing.png" target="_blank">(Zoom)</a>
 
-## Additional System Requirements
+## System Requirements
 
 * <a name="2.7"></a>`2.7` Use the *Gravity Forms* plugin with the *User Registration* add-on to design and implement this use case. (The plugin and add-on are simple to use, easy to extend with extensive API allowing for almost any kind of customization.)
 
