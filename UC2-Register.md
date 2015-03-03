@@ -36,28 +36,28 @@ The password must be submitted twice (see the mockup below).
 * <a name="2.12"></a>`2.12` On the first registration page, the non-member must click inside the checkbox to certify that she is of a minimum acceptable age (see the mockup below).  
 *TODO: must define what's the minimum acceptable age.*
 
-<a href="images/UC2-Register-Step-1.png" target="_blank"><img src="images/UC2-Register-Step-1.png" alt="Use Case 2, Register Step 1" /></a><br>
+<a href="images/UC2-Register-Step-1.png" target="_blank"><img src="images/UC2-Register-Step-1.png" alt="Use Case 2, Register Step 1" height="479" width="640" /></a><br>
 **An example mockup of the registration flow first step.** <a href="images/UC2-Register-Step-1.png" target="_blank">(Zoom)</a>
 
 * <a name="2.11"></a>`2.11` Upon clicking/ tapping the "Next" button, if the nickname and the password are valid, and the age confirmation checkbox is checked *[(E-2)](#e-2-nickname-validation-fails)*, *[(E-3)](#e-3-password-validation-fails)*, *[(E-4)](#e-4-age-confirmation-checkbox-is-not-checked)*; then the non-member continues to the final registration step (see the mockup below).
 
 * <a name="2.13"></a>`2.13` On the intermediate confirmation page, the non-member must click inside the checkbox to confirm that he/she has read and understood the text above *[(E-5)](#e-5-nicknamepassword-confirmation-checkbox-is-not-checked)* (see the mockup below).
 
-<a href="images/UC2-Register-Confirmation.png" target="_blank"><img src="images/UC2-Register-Confirmation.png" alt="Use Case 2 Registration, intermediate confirmation." /></a><br>
+<a href="images/UC2-Register-Confirmation.png" target="_blank"><img src="images/UC2-Register-Confirmation.png" alt="Use Case 2 Registration, intermediate confirmation." height="479" width="640" /></a><br>
 **An example mockup of the intermediate registration confirmation.** <a href="images/UC2-Register-Confirmation.png" target="_blank">(Zoom)</a>
 
 * <a name="2.29"></a>`2.29` After the non-member clicks on the "Next" button and proceeds to the final registration page (see the mockup below), the status of the member changes to *pre-member* (see the [definitions](#Definitions)).
 
 * <a name="2.1"></a>`2.1` On the final registration page, the non-member enters and submits the invitation code into the text field (see the mockup below).
 
-<a href="images/UC2-Register-Step-2.png" target="_blank"><img src="images/UC2-Register-Step-2.png" alt="Use Case 2, Register Step 2, submit invitation code" /></a><br>
+<a href="images/UC2-Register-Step-2.png" target="_blank"><img src="images/UC2-Register-Step-2.png" alt="Use Case 2, Register Step 2, submit invitation code" height="480" width="640" /></a><br>
 **An example mockup of the final registration step – invitation code submit.** <a href="images/UC2-Register-Step-2.png" target="_blank">(Zoom)</a>
 
 * <a name="2.14"></a>`2.14` The non-member is allowed to submit invalid invitation codes a limited number of times during one session *[(E-1)](#e-1-invitation-code-validation-fails)*.
 
 * <a name="2.3"></a>`2.3` If a valid invitation code is entered before reaching the maximum guesses number limit *[(E-6)](#e-6-maximum-limit-number-of-code-guessing-attempts-is-exceeded)*, then the non-member continues to the final confirmation page (see the mockup below).
 
-<a href="images/UC2-Register-Final-Confirmation.png" target="_blank"><img src="images/UC2-Register-Final-Confirmation.png" alt="Use Case 2 Registration, final confirmation." /></a><br>
+<a href="images/UC2-Register-Final-Confirmation.png" target="_blank"><img src="images/UC2-Register-Final-Confirmation.png" alt="Use Case 2 Registration, final confirmation." height="480" width="640" /></a><br>
 **An example mockup of the successful registration confirmation.** <a href="images/UC2-Register-Final-Confirmation.png" target="_blank">(Zoom)</a>
 
 * <a name="2.6"></a>`2.6` At this juncture, the member has been registered. However, the member is *not* yet logged-in. The action of clicking on the button "Proceed to Login" (see the mockup above) will redirect him to the default log-in screen *[Use Case 4 - Log In/Out, Main Flow - 4.2](UC4-Log-In-Out#4.2)*.
@@ -70,7 +70,7 @@ The password must be submitted twice (see the mockup below).
 
 * <a name="2.30"></a>`2.30` The system shall display all the invitation codes and the nicknames of the members and invitation codes that were sent to the pre-member. The inserted message with all the expired and valid invitation code(s) should be displayed. The expired code messages should be presented in different styles than the valid invitation code messages. The system will indicate in the message how long ago the message was received. See the example mockup below, and also note the desired time formatting shown in the example.
 
-<a href="images/UC2-Register-Subflow-S1-Invitation-Code.png" target="_blank"><img src="images/UC2-Register-Subflow-S1-Invitation-Code.png" alt="Use Case 2, Register Step 2, Pre-member logs-in to submit invitation code" /></a><br>
+<a href="images/UC2-Register-Subflow-S1-Invitation-Code.png" target="_blank"><img src="images/UC2-Register-Subflow-S1-Invitation-Code.png" alt="Use Case 2, Register Step 2, Pre-member logs-in to submit invitation code" height="568" width="640" /></a><br>
 **An example mockup of a pre-member login action to check invitation codes.** <a href="images/UC2-Register-Subflow-S1-Invitation-Code.png" target="_blank">(Zoom)</a>
 
 * <a name="2.27"></a>`2.27` This subflow continues with the main flow requirements *[(2.1)](#2.1)*, *[(2.14)](#2.14)*, *[(2.3)](#2.3)* and *[(2.6)](#2.6)*.
@@ -96,7 +96,7 @@ The password must be submitted twice (see the mockup below).
 
 * <a name="2.24"></a>`2.24` The non-member re-enters the invitation code. The use case continues.
 
-<a href="images/UC2-Validation-Invitation-Code.png" target="_blank"><img src="images/UC2-Validation-Invitation-Code.png" alt="Use Case 2, Register, Invitation Code Validation Error example" /></a><br>
+<a href="images/UC2-Validation-Invitation-Code.png" target="_blank"><img src="images/UC2-Validation-Invitation-Code.png" alt="Use Case 2, Register, Invitation Code Validation Error example" height="480" width="640" /></a><br>
 **An example mockup showing an invitation code validation error.** <a href="images/UC2-Validation-Invitation-Code.png" target="_blank">(Zoom)</a>
 
 ### E-2. Nickname validation fails
@@ -140,7 +140,7 @@ The password must be submitted twice (see the mockup below).
 
   See the mockup below.
 
-<a href="images/UC2-Validation-Nickname-Password.png" target="_blank"><img src="images/UC2-Validation-Nickname-Password.png" alt="Use Case 2, Register, Nickname, Password Validation Error messages example" /></a><br>
+<a href="images/UC2-Validation-Nickname-Password.png" target="_blank"><img src="images/UC2-Validation-Nickname-Password.png" alt="Use Case 2, Register, Nickname, Password Validation Error messages example" height="605" width="640" /></a><br>
 **Registration first step -- an example mockup showing multiple validation errors: E-2, E-3, E-4.** <a href="images/UC2-Validation-Nickname-Password.png" target="_blank">(Zoom)</a>
 
 * <a name="2.22"></a>`2.22` The non-member re-enters the checkbox. The use case continues.
@@ -152,7 +152,7 @@ The password must be submitted twice (see the mockup below).
 
   See the mockup below.
 
-<a href="images/UC2-Validation-Password-Nonrecoverable.png" target="_blank"><img src="images/UC2-Validation-Password-Nonrecoverable.png" alt="Use Case 2, Register, Confirmation checkbox validation error" /></a><br>
+<a href="images/UC2-Validation-Password-Nonrecoverable.png" target="_blank"><img src="images/UC2-Validation-Password-Nonrecoverable.png" alt="Use Case 2, Register, Confirmation checkbox validation error" height="480" width="640" /></a><br>
 **Registration first step -- an example mockup with checkbox validation error** <a href="images/UC2-Validation-Password-Nonrecoverable.png" target="_blank">(Zoom)</a>
 
 * <a name="2.23"></a>`2.23` The non-member re-enters the checkbox. The use case continues.
@@ -165,7 +165,7 @@ The password must be submitted twice (see the mockup below).
 
 See the mockup below.
 
-<a href="images/UC2-Validation-Excessive-Code-Guessing.png" target="_blank"><img src="images/UC2-Validation-Excessive-Code-Guessing.png" alt="Use Case 2, Register, Too Many Guess Attempts" /></a><br>
+<a href="images/UC2-Validation-Excessive-Code-Guessing.png" target="_blank"><img src="images/UC2-Validation-Excessive-Code-Guessing.png" alt="Use Case 2, Register, Too Many Guess Attempts" height="480" width="640" /></a><br>
 **Too many guessing attempts -- an example mockup with advice and button.** <a href="images/UC2-Validation-Excessive-Code-Guessing.png" target="_blank">(Zoom)</a>
 
 ## System Requirements
