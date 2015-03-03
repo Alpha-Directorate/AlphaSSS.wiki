@@ -6,7 +6,7 @@
 * [**Fundamental Values**](#fundamental-values)
 * [**Self-governance**](#self-governance)
 * [**Anonymity (or Pseudonymity) – Elaboration**](#anonymity-or-pseudonymity--elaboration)
-* [**Cryptocurrency (Bitcoin) – Changing Everything**](cryptocurrency-bitcoin--changing-everything)  
+* [**Cryptocurrency (Bitcoin) – Changing Everything**](#cryptocurrency-bitcoin--changing-everything)  
   
 ---
 
