@@ -1,4 +1,4 @@
-Navigation
+Wiki Navigation
 -------
 
 ### [The Vision (Big Picture)](Overview-or-Big-Picture)
