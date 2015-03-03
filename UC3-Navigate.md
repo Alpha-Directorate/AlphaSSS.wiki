@@ -73,21 +73,24 @@ The 3 different user types may use the site with different access privileges and
   * "Edit My Profile"
   * "Log Out". 
 
-<a href="images/UC3-Navigate-Non-Member-WP-Menu.png" target="_blank"><img src="images/UC3-Navigate-Non-Member-WP-Menu.png" alt="Use Case 3, Non-member WP limited top bar navigation" /></a><br>
+<a href="images/UC3-Navigate-Non-Member-WP-Menu.png" target="_blank"><img src="images/UC3-Navigate-Non-Member-WP-Menu.png" alt="Use Case 3, Non-member WP limited top bar navigation" height="187" width="640" /></a>  
 **An example mockup of non-member WP top bar limited navigation menu.** <a href="images/UC3-Navigate-Non-Member-WP-Menu.png" target="_blank">(Zoom)</a>
 
 * <a name="3.11"></a>`3.11` When the pre-member selects "Edit My Profile" from the WP top bar navigation, the *[Use Case 5 – Edit Profile](UC5-Edit-Profile)* begins.
 
 * <a name="3.13"></a>`3.13` The default left-side BuddyPress/ BuddyBoss navigation menu must be removed and never shown to the pre-member anywhere within the website. See the example mockup below.
 
-<a href="images/UC3-Navigate-Non-Member-No-Left-Side-Menu.png" target="_blank"><img src="images/UC3-Navigate-Non-Member-No-Left-Side-Menu.png" alt="Use Case 3, Non-member No Access to Left-Side Menu" /></a><br>
+<a href="images/UC3-Navigate-Non-Member-No-Left-Side-Menu.png" target="_blank"><img src="images/UC3-Navigate-Non-Member-No-Left-Side-Menu.png" alt="Use Case 3, Non-member No Access to Left-Side Menu" height="481" width="640" /></a><br>
 **An example mockup to illustrate non-member has no access to BuddyPress left-side navigation menu.** <a href="images/UC3-Navigate-Non-Member-No-Left-Side-Menu.png" target="_blank">(Zoom)</a>
+
 
 * <a name="3.12"></a>`3.12` When the pre-member selects "Log Out" from the WP top bar navigation, the *[Use Case 4 – Log In/Out, Main Flow – 4.6](UC4-Log-In-Out#4.6)* is executed.
 
 ### S-3. Navigate as a member
 
 * <a name="3.19"></a>`3.19` The member top-level navigation shall be identical to the pre-member's navigation with the exceptions specified below in *[(3.14)](#3.14)* and *[(3.20)](#3.20)*. See the example mockup below.
+
+*TODO: The mockup image below has been updated with new nickname/display name. Replace.*
 
 * <a name="3.14"></a>`3.14` Following a successful log-in action, see the *[Use Case 4 – Log In/Out, Main Flow – 4.3](UC-Log-In-Out#4.3)*, the member is able to navigate all the following default BuddyPress/ BuddyBoss default top bar menu selections *plus* the "Invitations" element (see the example mockup below):
 
@@ -103,7 +106,7 @@ The 3 different user types may use the site with different access privileges and
 
 * <a name="3.20"></a>`3.20` The default left-side BuddyPress/ BuddyBoss navigation menu must be presented to the member (default BP/ BB behavior). See the example mockup below.
 
-<a href="images/UC3-Navigate-Member.png" target="_blank"><img src="images/UC3-Navigate-Member.png" alt="Use Case 3, Member navigation menus" /></a><br>
+<a href="images/UC3-Navigate-Member.png" target="_blank"><img src="images/UC3-Navigate-Member.png" alt="Use Case 3, Member navigation menus" height="375" width="640" /></a><br>
 **An example mockup of member navigation menus.** <a href="images/UC3-Navigate-Member.png" target="_blank">(Zoom)</a>
 
 ## Alternative Flows
