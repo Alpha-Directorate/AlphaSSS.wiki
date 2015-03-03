@@ -42,7 +42,7 @@ The 3 different user types may use the site with different access privileges and
   1. Register *[(3.2)](#3.2)*
   1. Login *[(3.3)](#3.3)*
 
-<a href="images/UC3-Navigate-Non-Member.png" target="_blank"><img src="images/UC3-Navigate-Non-Member.png" alt="Use Case 3, Non-member main navigation elements" height="187" width="640"/></a><br>
+<a href="images/UC3-Navigate-Non-Member.png" target="_blank"><img src="images/UC3-Navigate-Non-Member.png" alt="Use Case 3, Non-member main navigation elements" height="187" width="640" /></a><br>
 **An example mockup of non-member top-level navigation elements on any page.** <a href="images/UC3-Navigate-Non-Member.png" target="_blank">(Zoom)</a>
 
 * <a name="3.2"></a>`3.2` A non-member can start a new member registration by clicking or tapping on the "Register" link on the main menu or the link/button in the top right corner of the screen. The registration functionality is further described in *[Use Case 2 – Register, Main Flow](UC2-Register#main-flow)*.
@@ -51,7 +51,7 @@ The 3 different user types may use the site with different access privileges and
 
 * <a name="3.8"></a>`3.8` An existing logged-out pre-member, who is therefore navigating the site as a *non-member*, can login to the system by clicking or tapping on the "Login" link on the main menu or the link/button in the top right corner of the screen. The functionality is further described in *[Use Case 4 – Log In/Out, Subflow S-2. Pre-member logs in](UC4-Log-In-Out#s-2-pre-member-logs-in)*. 
 
-* <a name="3.4"></a>`3.4` A non-member can browse the member listings (TODO: remember that pre-members shall not appear in the listing. This must be captured in *Browse Listing Use Case* requirements.) by clicking or tapping on the "Browse" element in the main menu. The functionality is further described in *[Use Case 14 – Browse Listing](UC14-Browse-Listing)*.
+* <a name="3.4"></a>`3.4` A non-member can browse the member listings by clicking or tapping on the "Browse" element in the main menu. The functionality is further described in *[Use Case 14 – Browse Listing](UC14-Browse-Listing)*.
 
 * <a name="3.5"></a>`3.5`  A non-member can navigate to home page by clicking or tapping on the "Home" element in the main menu or by clicking/ tapping on the website logo area. The functionality is further described in *[Use Case 16 – Present Home](UC16-Present-Home)*.
 
