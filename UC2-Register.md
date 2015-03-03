@@ -2,29 +2,33 @@
 
 ## Brief Description
 
-The use case is started by a non-member or a pre-member. The use case allows him to become a member by supplying only a minimum amount of information: invitation code, nickname and password. No personal info is collected.
+The use case allows a non-member to become a member by providing only a minimum amount of necessary information: nickname and password. To join AlphaSSS, one must have an invitation code. Personal information is **not** collected.
 
 ## Preconditions
 
-* <a name="2.25"></a>`2.25` This use case can be started by any user who is *not* currently logged in. In fact, since we do not have a rule *"one account per one person"*, any existing member can log out and go through this registration use case to create a new, separate account. See also *[UC4 - Log In/Out, Subflow S-2. Pre-member logs in](UC4-Log-In-Out#s-2-pre-member-logs-in)*.
+* <a name="2.25"></a>`2.25` This use case can be started by a non-member or a pre-member (see [definitions](Definitions). In fact, since we do not subscribe to the rule *"one account per one person"*, any existing member may log out and start the registration use case again to create a new, separate membership account. See also *[UC4 - Log In/Out, Subflow S-2. Pre-member logs in](UC4-Log-In-Out#s-2-pre-member-logs-in)*.
 
 ## Main Flow
 
-* <a name="2.4"></a>`2.4` The use case begins when a non-member navigates to the first page of the registration flow, where he/she enters and submits the nickname and the password. The password must be submitted twice (see the mockup below).
+* <a name="2.4"></a>`2.4` The use case begins when a non-member navigates to the first page of the registration flow, where she types and submits the following information into the input fields:
+  * nickname,
+  * password.  
+The password must be submitted twice (see the mockup below).
 
-* <a name="2.12"></a>`2.12` On the first registration page, the non-member must click inside the checkbox to confirm that he/she is of adult age (see the mockup below).
+* <a name="2.12"></a>`2.12` On the first registration page, the non-member must click inside the checkbox to certify that she is of a minimum acceptable age (see the mockup below).  
+*TODO: must define what's the minimum acceptable age.*
 
 <a href="images/UC2-Register-Step-1.png" target="_blank"><img src="images/UC2-Register-Step-1.png" alt="Use Case 2, Register Step 1" /></a><br>
 **An example mockup of the registration flow first step.** <a href="images/UC2-Register-Step-1.png" target="_blank">(Zoom)</a>
 
-* <a name="2.11"></a>`2.11` If the nickname and the password are valid, and the age confirmation checkbox is checked *[(E-2)](#e-2-nickname-validation-fails)*, *[(E-3)](#e-3-password-validation-fails)*, *[(E-4)](#e-4-age-confirmation-checkbox-is-not-checked)*; then the non-member continues to the intermediate confirmation page (see the mockup below).
+* <a name="2.11"></a>`2.11` Upon clicking/ tapping the "Next" button, if the nickname and the password are valid, and the age confirmation checkbox is checked *[(E-2)](#e-2-nickname-validation-fails)*, *[(E-3)](#e-3-password-validation-fails)*, *[(E-4)](#e-4-age-confirmation-checkbox-is-not-checked)*; then the non-member continues to the final registration step (see the mockup below).
 
 * <a name="2.13"></a>`2.13` On the intermediate confirmation page, the non-member must click inside the checkbox to confirm that he/she has read and understood the text above *[(E-5)](#e-5-nicknamepassword-confirmation-checkbox-is-not-checked)* (see the mockup below).
 
 <a href="images/UC2-Register-Confirmation.png" target="_blank"><img src="images/UC2-Register-Confirmation.png" alt="Use Case 2 Registration, intermediate confirmation." /></a><br>
 **An example mockup of the intermediate registration confirmation.** <a href="images/UC2-Register-Confirmation.png" target="_blank">(Zoom)</a>
 
-* <a name="2.29"></a>`2.29` After the non-member clicks on the "Next" button and proceeds to the final registration page (see the mockup below), the status of the member changes to *pre-member*. (See the definition above.)
+* <a name="2.29"></a>`2.29` After the non-member clicks on the "Next" button and proceeds to the final registration page (see the mockup below), the status of the member changes to *pre-member* (see the [definitions](#Definitions)).
 
 * <a name="2.1"></a>`2.1` On the final registration page, the non-member enters and submits the invitation code into the text field (see the mockup below).
 
