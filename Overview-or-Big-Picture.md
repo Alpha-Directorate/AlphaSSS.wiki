@@ -2,7 +2,7 @@
 *(in tiny tweet-size lists)*
   
 ---
-### Content
+### Contents
 * [**Fundamental Values**](#fundamental-values)
 * [**Self-governance**](#self-governance)
 * [**Anonymity (or Pseudonymity) – Elaboration**](#anonymity-or-pseudonymity--elaboration)
