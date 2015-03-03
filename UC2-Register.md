@@ -3,6 +3,24 @@
 ## Brief Description
 
 The use case allows a non-member to become a member by providing only a minimum amount of necessary information: nickname and password. To join AlphaSSS, one must have an invitation code. Personal information is **not** collected.
+  
+---
+### Contents
+* [**Preconditions**](#preconditions)
+* [**Main Flow**](#main-flow)
+* [**Subflows**](#subflows)
+  * [**S-1. Pre-member submits invitation code at a later time**](#s-1-pre-member-submits-invitation-code-at-a-later-time)
+* [**Alternative Flows**](#alternative-flows)
+  * [**E-1. Invitation code validation fails**](#e-1-invitation-code-validation-fails)
+  * [**E-2. Nickname validation fails**](#e-2-nickname-validation-fails)
+  * [**E-3. Password validation fails**](#e-3-password-validation-fails)
+  * [**E-4. Age confirmation checkbox is not checked**](#e-4-age-confirmation-checkbox-is-not-checked)
+  * [**E-5. Nickname/password confirmation checkbox is not checked**](#e-5-nicknamepassword-confirmation-checkbox-is-not-checked)
+  * [**E-6. Maximum limit number of code guessing attempts is exceeded**](#e-6-maximum-limit-number-of-code-guessing-attempts-is-exceeded)
+* [**System Requirements**](#system-requirements)
+* [**Notes**](#notes)  
+  
+---
 
 ## Preconditions
 
