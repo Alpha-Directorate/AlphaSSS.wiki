@@ -34,7 +34,7 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 * <a name="1.17"></a>`1.17` In the first scenario, if the invitation request is triggered in "real-time" by a pre-member who presses the "Request Invitation" button (see also *[Use Case 12 - Request Invitation, Main Flow](UC12-Request-Invitation#main-flow)*), then the system shall generate the invitation code automatically with no additional actions required of the member *[(S-2)](#s-2-two or more users request the code)*, *[(E-2)](#communication-breakdown)*. See the example mockup below. See also *[System Requirements - Invitation Code Generation Rules](#invitation-code-generation-rules)* below.
 
-<a href="images/UC1-Invite-Real-Time.png" target="_blank"><img src="images/UC1-Invite-Real-Time.png" alt="Use Case 1, Screen 1, real-time pre-member invitation code request" /></a><br>
+<a href="images/UC1-Invite-Real-Time.png" target="_blank"><img src="images/UC1-Invite-Real-Time.png" alt="Use Case 1, Screen 1, real-time pre-member invitation code request" height="479" width="640" /></a><br>
 **An example mockup of the "real-time" pre-member request with automatic code generation.** <a href="images/UC1-Invite-Real-Time.png" target="_blank">(Zoom)</a>
 
 * <a name="1.18"></a>`1.18` The invitation message ~~shall appear persistently and cannot~~ can be dismissed ~~in any other way except~~ by clicking on the "Deliver the Code" button or the [X] button in the top-right corner of the popup box *[(E-2)](#communication-breakdown)*. ~~If the member does not click the button, and navigates to another page within our domain (for example, by typing a URL in the browser), then the invitation message must immediately pop up on any other page for as long as the member is on our site. *Note: The intent of this requirement is to emphasize the importance of such requests from pre-members, and to ensure that they are handled promptly. (Of course, we can do nothing about the user navigating away to another website or closing the browser window.)*~~
@@ -57,12 +57,12 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 * <a name="1.22"></a>`1.22` The member clicks on the button "Generate Invitation Code" to produce the invite code. See the mockup below.
 
-<a href="images/UC1-Request-Invitation-Generate-Step-1.png" target="_blank"><img src="images/UC1-Request-Invitation-Generate-Step-1.png" alt="Use Case 1, Screen 2, manual invitation generation by the member – step 1" /></a><br>
+<a href="images/UC1-Request-Invitation-Generate-Step-1.png" target="_blank"><img src="images/UC1-Request-Invitation-Generate-Step-1.png" alt="Use Case 1, Screen 2, manual invitation generation by the member – step 1" height="480" width="640" /></a><br>
 **An example mockup of manual invitation code generation, step 1**. <a href="images/UC1-Request-Invitation-Generate-Step-1.png" target="_blank">(Zoom)</a>
 
 * <a name="1.23"></a>`1.23` The system generates a new unique invitation code, and the user interface displays the code dynamically in-place (e.g. using AJAX technology). There should be no redirection to another page. See the mockup below.
 
-<a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank"><img src="images/UC1-Request-Invitation-Generate-Step-2.png" alt=" Use Case 1, Screen 3, manual invitation generation by the member – step 2" /></a><br>
+<a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank"><img src="images/UC1-Request-Invitation-Generate-Step-2.png" alt=" Use Case 1, Screen 3, manual invitation generation by the member – step 2" height="480" width="640" /></a><br>
 **An example mockup of manual invitation code generation, step 2.** <a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank">(Zoom)</a>
 
 * <a name="1.3"></a>`1.3` The member can now deliver the code to the pre-member via any means he/she chooses: by email, by phone, by text message, by bike messenger, by owl, by teleportation, etc. *Note that this item* `1.3` *is not truly our requirement since all the functionality occurs outside the AlphaSSS system*. The use case ends.
@@ -73,7 +73,7 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 * <a name="1.26"></a>`1.26` After the first popup has been displayed – see also *[(1.18)](#1.18)*, *[(1.21)](#1.21)*, *[(1.20)](#1.20)*, *[(1.27)](#1.27)* and *[(1.28)](#1.28)* above – then the user interface shall close the first popup, and display the next one, and continue this process until all the queued code request messages have been dismissed either by pressing on the "[X]" close button or "Deliver the Code" button *[(E-2)](#communication-breakdown)*. See the example mockup below. The use case ends.
 
-<a href="images/UC1-Request-Invitation-Generate-Multiple.png" target="_blank"><img src="images/UC1-Request-Invitation-Generate-Multiple.png" alt="Use Case 1, Subflow S-2, example of the next code request popup displayed after the first has been dismissed" /></a><br>
+<a href="images/UC1-Request-Invitation-Generate-Multiple.png" target="_blank"><img src="images/UC1-Request-Invitation-Generate-Multiple.png" alt="Use Case 1, Subflow S-2, example of the next code request popup displayed after the first has been dismissed" height="480" width="640" /></a><br>
 **An example mockup of the next code request popup displayed after the previous one has been dismissed.** <a href="images/UC1-Request-Invitation-Generate-Multiple.png" target="_blank">(Zoom)</a>
 
 ## Alternative Flows
@@ -86,7 +86,7 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 * <a name="1.29"></a>`1.29` If the system detects any kind of a communication problem that makes sending the invitation code message impossible, then an alert message should be displayed to the user. When the alert message is displayed, then any other popup message (e.g. invitation request popup specified above) must disappear from the screen. See the example mockup below. The use case ends.
 
-<a href="images/UC1-Invite-Someone-Comms-Error.png" target="_blank"><img src="images/UC1-Invite-Someone-Comms-Error.png" alt="Use Case 1, Alternative Flow E-2, communications error occurred" /></a><br>
+<a href="images/UC1-Invite-Someone-Comms-Error.png" target="_blank"><img src="images/UC1-Invite-Someone-Comms-Error.png" alt="Use Case 1, Alternative Flow E-2, communications error occurred" height="313" width="640" /></a><br>
 **An example mockup indicating a communications problem with an error message.** <a href="images/UC1-Invite-Someone-Comms-Error.png" target="_blank">(Zoom)</a>
 
 ## System Requirements
