@@ -1,7 +1,7 @@
 # Global Functional/System Requirements
   
 ---
-### Content
+### Contents
 * [**User Interface**](#user-interface)
 * [**Security and Privacy**](#security-and-privacy)
 * [**Internationalization and Localization**](#internationalization-and-localization)  
