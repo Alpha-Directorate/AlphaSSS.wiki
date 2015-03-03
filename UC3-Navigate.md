@@ -90,8 +90,6 @@ The 3 different user types may use the site with different access privileges and
 
 * <a name="3.19"></a>`3.19` The member top-level navigation shall be identical to the pre-member's navigation with the exceptions specified below in *[(3.14)](#3.14)* and *[(3.20)](#3.20)*. See the example mockup below.
 
-*TODO: The mockup image below has been updated with new nickname/display name. Replace.*
-
 * <a name="3.14"></a>`3.14` Following a successful log-in action, see the *[Use Case 4 – Log In/Out, Main Flow – 4.3](UC-Log-In-Out#4.3)*, the member is able to navigate all the following default BuddyPress/ BuddyBoss default top bar menu selections *plus* the "Invitations" element (see the example mockup below):
 
   * "Wall," default behavior
@@ -106,7 +104,7 @@ The 3 different user types may use the site with different access privileges and
 
 * <a name="3.20"></a>`3.20` The default left-side BuddyPress/ BuddyBoss navigation menu must be presented to the member (default BP/ BB behavior). See the example mockup below.
 
-<a href="images/UC3-Navigate-Member.png" target="_blank"><img src="images/UC3-Navigate-Member.png" alt="Use Case 3, Member navigation menus" height="375" width="640" /></a><br>
+<a href="images/UC3-Navigate-Member.png" target="_blank"><img src="images/UC3-Navigate-Member.png" alt="Use Case 3, Member navigation menus" /></a><br>
 **An example mockup of member navigation menus.** <a href="images/UC3-Navigate-Member.png" target="_blank">(Zoom)</a>
 
 ## Alternative Flows
