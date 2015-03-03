@@ -3,6 +3,22 @@
 ## Brief Description
 
 The only way to join AlphaSSS is by invitation. This use case provides a mechanism for a member to invite any pre-member to join AlphaSSS. See also *[Use Case 12 - Request Invitation](UC12-Request-Invitation)*.
+  
+---
+### Contents
+* [**Preconditions**](#preconditions)
+* [**Main Flow**](#main-flow)
+* [**Subflows**](#subflows)
+  * [**S-1. Send Invitation code via an external message**](#s-1-send-invitation-code-via-an-external-message)
+  * [**S-2. Two or more users request the code**](#s-2-two-or-more-users-request-the-code)
+* [**Alternative Flows**](#alternative-flows)
+  * [**E-1. A member cannot generate a valid code to invite himself/herself**](#e-1-a-member-cannot-generate-a-valid-code-to-invite-himselfherself)
+  * [**E-2. Communication breakdown**](#e-2-communication-breakdown)
+* [**System Requirements**](#system-requirements)
+  * [**Invitation Code Generation Rules**](#invitation-code-generation-rules)
+* [**Notes**](#notes)  
+  
+---
 
 ## Preconditions
 
