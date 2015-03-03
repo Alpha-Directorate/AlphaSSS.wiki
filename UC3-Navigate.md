@@ -104,7 +104,7 @@ The 3 different user types may use the site with different access privileges and
 
 * <a name="3.20"></a>`3.20` The default left-side BuddyPress/ BuddyBoss navigation menu must be presented to the member (default BP/ BB behavior). See the example mockup below.
 
-<a href="images/UC3-Navigate-Member.png" target="_blank"><img src="images/UC3-Navigate-Member.png" alt="Use Case 3, Member navigation menus" /></a><br>
+<a href="images/UC3-Navigate-Member.png" target="_blank"><img src="images/UC3-Navigate-Member.png" alt="Use Case 3, Member navigation menus" height="375" width="640" /></a><br>
 **An example mockup of member navigation menus.** <a href="images/UC3-Navigate-Member.png" target="_blank">(Zoom)</a>
 
 ## Alternative Flows
