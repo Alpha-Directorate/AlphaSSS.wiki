@@ -3,6 +3,18 @@
 ## Brief Description
 
 This use case describes top-level navigation actions by different user types. As much as possible, the lower-level functionality is carried over from WordPress, BuddyPress and/or BuddyBoss. Customized behaviors are described in other use cases as explained below.
+  
+---
+### Contents
+* [**Preconditions**](#preconditions)
+* [**Main Flow**](#main-flow)
+* [**Subflows**](#subflows)
+  * [**S-1. Navigate as a non-member**](#s-1-navigate-as-a-non-member)
+  * [**S-2. Navigate as a pre-member**](#s-2-navigate-as-a-pre-member)
+  * [**S-3. Navigate as a member**](#s-3-navigate-as-a-member)
+* [**Alternative Flows**](#alternative-flows)  
+  
+---
 
 ## Precondition 
 
