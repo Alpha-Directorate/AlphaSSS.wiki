@@ -30,7 +30,7 @@ The 3 different user types may use the site with different access privileges and
   1. Register *[(3.2)](#3.2)*
   1. Login *[(3.3)](#3.3)*
 
-<a href="images/UC3-Navigate-Non-Member.png" target="_blank"><img src="images/UC3-Navigate-Non-Member.png" alt="Use Case 3, Non-member main navigation elements" /></a><br>
+<a href="images/UC3-Navigate-Non-Member.png" target="_blank"><img src="images/UC3-Navigate-Non-Member.png" alt="Use Case 3, Non-member main navigation elements" height="187" width="640"/></a><br>
 **An example mockup of non-member top-level navigation elements on any page.** <a href="images/UC3-Navigate-Non-Member.png" target="_blank">(Zoom)</a>
 
 * <a name="3.2"></a>`3.2` A non-member can start a new member registration by clicking or tapping on the "Register" link on the main menu or the link/button in the top right corner of the screen. The registration functionality is further described in *[Use Case 2 – Register, Main Flow](UC2-Register#main-flow)*.
