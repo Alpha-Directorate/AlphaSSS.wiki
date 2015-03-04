@@ -18,12 +18,12 @@ This use case describes top-level navigation actions by different user types. As
 
 ## Precondition 
 
-None.
+None. Navigation is available to any user.
 
 ## Main Flow
 
-* <a name="3.1"></a>`3.1` This use case begins when any user visits the site and begins interacting with it. This use case is persistent; it ends only when a user (non-member, pre-member or member) leaves the site by closing the browser tab or by redirecting it to a different website.  
-The 3 different user types may use the site with different access privileges and available functionalities:
+* <a name="3.1"></a>`3.1` This use case begins when a user visits the site and begins interacting with it. This use case is perpetual; it ends only when the user (non-member, pre-member or member) leaves the site by closing the browser tab or by redirecting it to a different website.  
+The 3 different user types may use the site with different access privileges and available functionalities. See the subflows below:
 
   1. Navigate as a non-member, which is exactly the same as a logged-out member, see *[(S-1)](#s-1-navigate-as-a-non-member)*.
   1. Navigate as a pre-member, see *[(S-2)](#s-2-navigate-as-a-pre-member)*.
