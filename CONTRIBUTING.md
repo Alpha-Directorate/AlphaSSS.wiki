@@ -1,10 +1,24 @@
+
+*(TODO: Review grammar.)*
+
 # How to contribute
 
 First of all, thank you for wanting to contribute to AlphaSSS! We really appreciate all the awesome support we get from our community. We want to keep it as easy as possible to contribute changes that get things working in your environment. There are a few guidelines that we need contributors to follow so that we have a chance of keeping on top of things.
+  
+---
+### Contents
+* [**How to pickup an issue**](#how-to-pickup-an-issue)
+  * [**Making changes**](#making-changes)
+  * [**Handling Updates from Upstream/Master**](#handling-updates-from-upstreammaster)
+  * [**Sending a Pull Request**](#sending-a-pull-request)
+  * [**Style Guidelines**](#style-guidelines)  
+  
+---
+
 
 # How to pickup an issue
 
-We provide two issue lists, [planned issues](https://alphasss.atlassian.net/secure/RapidBoard.jspa?rapidView=1&view=planning&selectedIssue=ASSS-84&epics=visible) and [sprint issues](https://alphasss.atlassian.net/secure/RapidBoard.jspa?rapidView=1). Planned are issues that we will include for future releases. Sprint issues must be done during cureent sprint (for now one sprint is one week). If you not sure that will complete the sprint issue then better take one from the planned list.
+We provide two issue lists, [planned issues](https://alphasss.atlassian.net/secure/RapidBoard.jspa?rapidView=1&view=planning&selectedIssue=ASSS-84&epics=visible) and [sprint issues](https://alphasss.atlassian.net/secure/RapidBoard.jspa?rapidView=1). Planned are issues that we will include for future releases. Sprint issues must be done during current sprint (for now one sprint is one week). If you not sure that will complete the sprint issue then better take one from the planned list.
 
 ## Making Changes
 
