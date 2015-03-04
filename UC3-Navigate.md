@@ -83,8 +83,7 @@ See the mockup example below.
 
 * <a name="3.23"></a>`3.23` The message specified in *[(3.21)](#3.21)* can be close by the pre-member clicking on the [X] button in the top-right corner of the message box. See the mockup below. However, as specified in *[(3.21)](#3.21)*, the message will be redisplayed for any new URI change with the exception of those specified in *[(3.22)](#3.22)*.
 
-
-<a href="images/UC3-Navigate-Pre-Member-Message-Register-Reminder.png" target="_blank"><img src="images/UC3-Navigate-Pre-Member-Message-Register-Reminder.png" alt="Use Case 3, Pre-member Reminder to Complete the Registration and Submit the Invitation Code." height="187" width="640" /></a><br>
+<a href="images/UC3-Navigate-Pre-Member-Message-Register-Reminder.png" target="_blank"><img src="images/UC3-Navigate-Pre-Member-Message-Register-Reminder.png" alt="Use Case 3, Pre-member Reminder to Complete the Registration and Submit the Invitation Code." height="313" width="640" /></a><br>
 **An example mockup of pre-member reminder to complete the final registration step.** <a href="images/UC3-Navigate-Pre-Member-Message-Register-Reminder.png" target="_blank">(Zoom)</a>
 
 * <a name="3.22"></a>`3.22` As the pre-member navigates through pages, the message specified in *[(3.21)](3.21)* should *not* appear on the following *pages*:
