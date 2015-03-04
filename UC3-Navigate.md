@@ -87,8 +87,8 @@ See the mockup example below.
 **An example mockup of pre-member reminder to complete the final registration step.** <a href="images/UC3-Navigate-Pre-Member-Message-Register-Reminder.png" target="_blank">(Zoom)</a>
 
 * <a name="3.22"></a>`3.22` As the pre-member navigates through pages, the message specified in *[(3.21)](3.21)* should *not* appear on the following *pages*:
-  * final step of the registration flow with the invitation code submission, see XXX,
-  * log in/out page, see XXX.  
+  * final step of the registration flow with the invitation code submission, see *[Use Case 2 – Register, Main Flow – 2.1](UC2-Register#2.1)*,
+  * log in/out page, see *[Use Case 4 – Log In/Out, Main Flow – 4.6](UC4-Log-In-Out#4.6)*.
 
 * <a name="3.24"></a>`3.24` Of course, the message must never be displayed again after the pre-member completes the final registration step and is logged-in as a member.
 
@@ -96,8 +96,8 @@ See the mockup example below.
 
 * <a name="3.13"></a>`3.13` The default left-side BuddyPress/ BuddyBoss navigation menu must be removed and never shown to the pre-member anywhere within the website. See the example mockup below.
 
-<a href="images/UC3-Navigate-Non-Member-No-Left-Side-Menu.png" target="_blank"><img src="images/UC3-Navigate-Non-Member-No-Left-Side-Menu.png" alt="Use Case 3, Non-member No Access to Left-Side Menu" height="481" width="640" /></a><br>
-**An example mockup to illustrate non-member has no access to BuddyPress left-side navigation menu.** <a href="images/UC3-Navigate-Non-Member-No-Left-Side-Menu.png" target="_blank">(Zoom)</a>
+<a href="images/UC3-Navigate-Pre-Member-No-Left-Side-Menu.png" target="_blank"><img src="images/UC3-Navigate-Pre-Member-No-Left-Side-Menu.png" alt="Use Case 3, Pre-Member Has No Access to Left-Side Menu" height="481" width="640" /></a><br>
+**An example mockup to illustrate pre-member has no access to BuddyPress left-side navigation menu.** <a href="images/UC3-Navigate-Pre-Member-No-Left-Side-Menu.png" target="_blank">(Zoom)</a>
 
 * <a name="3.12"></a>`3.12` When the pre-member selects "Log Out" from the WP top bar navigation, the *[Use Case 4 – Log In/Out, Main Flow – 4.6](UC4-Log-In-Out#4.6)* is executed.
 
