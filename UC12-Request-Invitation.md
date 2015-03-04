@@ -3,6 +3,19 @@
 ## Brief Description
 
 The only way to join AlphaSSS is by invitation. This use case provides a mechanism for a pre-member to request an invitation code to join AlphaSSS. See also *[Use Case 1 - Invite Someone](UC1-Invite-Someone)*.
+  
+---
+### Contents
+* [**Preconditions**](#preconditions)
+* [**Main Flow**](#main-flow)
+* [**Subflows**](#subflows)
+  * [**S-1. Several "Request Invitation" buttons clicked**](#s-1-several-request-invitation-buttons-clicked)
+  * [**S-2. Request invitation code by posting in the general forum**](#s-2-request-invitation-code-by-posting-in-the-general-forum)
+* [**Alternative Flows**](#alternative-flows)
+  * [**E-1. Member, to whom request has been sent, is now offline**](#e-1-member-to-whom-request-has-been-sent-is-now-offline)
+* [**System Requirements**](#system-requirements)  
+  
+---
 
 ## Preconditions
 
@@ -14,7 +27,7 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 * <a name="12.13"></a>`12.13` While a a pre-member is browsing the member listings or profiles, the buttons "Request Invitation" should appear next to the nickname/ avatar of all the online members, see the mockup below. See also *[System Requirement - 12.8](#12.8)* below.
 
-<a href="images/UC12-Request-Invitation-Step-1.png" target="_blank"><img src="images/UC12-Request-Invitation-Step-1.png" alt="Use Case 12, Screen 1, request invitation, step 1" /></a><br>
+<a href="images/UC12-Request-Invitation-Step-1.png" target="_blank"><img src="images/UC12-Request-Invitation-Step-1.png" alt="Use Case 12, Screen 1, request invitation, step 1" height="690" width="640" /></a><br>
 **An example mockup of pre-member requesting invitation.** <a href="images/UC12-Request-Invitation-Step-1.png" target="_blank">(Zoom)</a>
 
 * <a name="12.14"></a>`12.14` The button "Request Invitation" must *never* appear anywhere on the site for any logged-in member.
@@ -23,12 +36,12 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 * <a name="12.18"></a>`12.18` As shown in the example mockup below, the confirmation insert message shall contain the nickname of the member to whom the request has been sent.
 
-<a href="images/UC12-Request-Invitation-Confirmation.png" target="_blank"><img src="images/UC12-Request-Invitation-Confirmation.png" alt="Use Case 12, Screen 2, confirmation that request has been sent." /></a><br>
+<a href="images/UC12-Request-Invitation-Confirmation.png" target="_blank"><img src="images/UC12-Request-Invitation-Confirmation.png" alt="Use Case 12, Screen 2, confirmation that request has been sent." height="647" width="640" /></a><br>
 **An example mockup of the confirmation that request has been sent.** <a href="images/UC12-Request-Invitation-Confirmation.png" target="_blank">(Zoom)</a>
 
 * <a name="12.3"></a>`12.3` After the member clicks on the button to "Deliver the Code", see *[Use Case 1 - Invite Someone, Main Flow - 1.18](UC1-Invite-Someone#1.18)*, the system will display to the pre-member a newly inserted message containing the generated invitation code, the nickname of the member who sent the code and a link/button to complete the registration *[(S-3)](#s-3-pre-member-clicks-to-register-after-code-is-displayed)*, see the example mockup below. The use case ends.
 
-<a href="images/UC12-Request-Invitation-Code-Delivered.png" target="_blank"><img src="images/UC12-Request-Invitation-Code-Delivered.png" alt="Use Case 12, Screen 3, confirmation that request has been sent." /></a><br> 
+<a href="images/UC12-Request-Invitation-Code-Delivered.png" target="_blank"><img src="images/UC12-Request-Invitation-Code-Delivered.png" alt="Use Case 12, Screen 3, confirmation that request has been sent." height="649" width="640" /></a><br> 
 **An example mockup of the newly generated invitation code.** 
 <a href="images/UC12-Request-Invitation-Code-Delivered.png" target="_blank">(Zoom)</a>
 
@@ -60,7 +73,7 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 * <a name="12.9"></a>`12.9` Based on the requirement `12.7` directly above, the system will display an error message on the same page so that the pre-member can take further action, see also *[(12.10)](#12.10)* and the example mockup below. The use case continues.
 
-<a href="images/UC12-Request-Invitation-Error-Offline-Member.png" target="_blank"><img src="images/UC12-Request-Invitation-Error-Offline-Member.png" alt="Use Case 12, Screen 4, alert that the member went offline." /></a><br> 
+<a href="images/UC12-Request-Invitation-Error-Offline-Member.png" target="_blank"><img src="images/UC12-Request-Invitation-Error-Offline-Member.png" alt="Use Case 12, Screen 4, alert that the member went offline." height="641" width="640" /></a><br> 
 **An example mockup of the newly generated invitation code.** 
 <a href="images/UC12-Request-Invitation-Error-Offline-Member.png" target="_blank">(Zoom)</a>
 
@@ -70,4 +83,4 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 * <a name="12.15"></a>`12.15` The alerts or confirmation messages, as specified in requirements `12.10` directly above, can be closed by the user by clicking on the [X] button in the top-right corner, as shown in the example mockup sketches above.
 
-* <a name="12.8"></a>`12.8` The system should be capable of detecting the member's presence online vs. offline. Note this requirement is non-trivial. One possibility is to interface via custom API to [iFlyChat](https://iflychat.com/). We need to further investigate and discuss the requirement to determine the implementation strategies: short-term vs. long-term.
+* <a name="12.8"></a>`12.8` The system should be capable of detecting the member's presence online vs. offline. Note this requirement is non-trivial. ~~One possibility is to interface via custom API to [iFlyChat](https://iflychat.com/). We need to further investigate and discuss the requirement to determine the implementation strategies: short-term vs. long-term. ~~ We have chosen [PubNub]( http://www.pubnub.com/) to implement this functionality.
