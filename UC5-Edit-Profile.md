@@ -3,6 +3,16 @@
 ## Brief Description
 
 This use case describes all customized behaviors, which are specifically related to the profile editing and viewing functionalities. Members *and* pre-members have full access to the functionality described in this use case.
+  
+---
+### Contents
+* [**Preconditions**](#preconditions)
+* [**Main Flow**](#main-flow)
+* [**Subflows**](#subflows)
+* [**Alternative Flows**](#alternative-flows)
+* [**Notes**](#notes)  
+  
+---
 
 ## Preconditions
 
@@ -22,7 +32,9 @@ There are no other user profile values. (This is for our first public release. I
 
 * <a name="5.3"></a>`5.3` Profile User Interface (UI) shall have tooltips that present useful explanatory information on cursor hover events. The question mark should be a graphic icon (TODO: prepare an image artwork). See the example mockup below. Note: for basic reference on tooltips, please see [Wikipedia article](http://en.wikipedia.org/wiki/Tooltip) and [jQuery docs](http://jqueryui.com/tooltip/).
 
-<a href="images/UC5-Edit-Profile-View.png" target="_blank"><img src="images/UC5-Edit-Profile-View.png" alt="Use Case 5, Default Profile View Area" /></a><br>
+*TODO: Update images for consistency. Left-side navigation has changed. However, this use case is not affected by the change.* 
+
+<a href="images/UC5-Edit-Profile-View.png" target="_blank"><img src="images/UC5-Edit-Profile-View.png" alt="Use Case 5, Default Profile View Area" height="479" width="640" /></a><br>
 **An example mockup of default profile view with a tooltip hover event.** <a href="images/UC5-Edit-Profile-View.png" target="_blank">(Zoom)</a>
 
 * <a name="5.5"></a>`5.5` When the "Edit" tab is selected, the following information shall be displayed (see also the example mockup below):
@@ -41,17 +53,23 @@ There are no other user profile values. (This is for our first public release. I
 
 * <a name="5.9"></a>`5.9` The "Edit" profile area shall have the same tooltips as the "View" profile area. See *[(5.3)](#5.3)* above and the example mockup below.
 
-<a href="images/UC5-Edit-Profile-Edit-Area.png" target="_blank"><img src="images/UC5-Edit-Profile-Edit-Area.png" alt="Use Case 5, User Profile Edit Area" /></a><br>
+<a href="images/UC5-Edit-Profile-Edit-Area.png" target="_blank"><img src="images/UC5-Edit-Profile-Edit-Area.png" alt="Use Case 5, User Profile Edit Area" height="559" width="640" /></a><br>
 **An example mockup of user profile "Edit" tab area.** <a href="images/UC5-Edit-Profile-Edit-Area.png" target="_blank">(Zoom)</a>
 
 * <a name="5.11"></a>`5.11` The input validation rules for "Display Name" field are identical to the "Nickname" validation rules, see *[Use Case 2 - Register, Alternate Flow E-2. Nickname validation fails](UC2-Register#e-2-nickname-validation-fails)*. The UI styling of the error messages for the "Display Name" input field validation shall be the same as the UI styling for the nickname validation. See the example mockup below.
 
 * <a name="5.12"></a>`5.12` The "About" field shall accept maximum of 140 characters (tweet-size). Below the input area, a text label will display remaining characters. The number of available characters shall increase or decrease in real-time as the user types inside the text box. There is no need for validation error messages for the "About" field. Once the user reaches the maximum number of characters, then the label shall indicate: "0 characters left" and no more user input will be accepted. See the example mockup below. For some implementation ideas (if needed), see this [stackoverfow discussion](http://stackoverflow.com/questions/2136647/character-countdown-like-on-twitter). (TODO: please talk with me prior to implementing this requirement regarding any backend validation needs and user feedback messaging!).
 
-<a href="images/UC5-Edit-Profile-Area-Validation.png" target="_blank"><img src="images/UC5-Edit-Profile-Area-Validation.png" alt="Use Case 5, User Profile Edit Area Validation" /></a><br>
+<a href="images/UC5-Edit-Profile-Area-Validation.png" target="_blank"><img src="images/UC5-Edit-Profile-Area-Validation.png" alt="Use Case 5, User Profile Edit Area Validation" height="479" width="640" /></a><br>
 **An example mockup of user profile "Edit" area with validation.** <a href="images/UC5-Edit-Profile-Area-Validation.png" target="_blank">(Zoom)</a>
 
 * <a name="5.13"></a>`5.13` "Change Profile Photo" tab area is the BuddyPress/ BuddyBoss the default carryover behavior. Initially, the profile photo is the default silhouette unless changed by the user. (TODO: create the silhouette artwork.)
+
+## Subflows
+None.
+
+## Alternative Flows
+None.
 
 ## Notes
 
