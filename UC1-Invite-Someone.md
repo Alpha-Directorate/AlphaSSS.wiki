@@ -22,7 +22,7 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 ## Preconditions
 
-* <a name="1.1"></a>`1.1` Only a logged-in member can invite a pre-member to join AlphaSSS. Therefore, before this use case can start, the *[Use Case 2 - Log In/Out, Main Flow - 4.3](UC4-Log-In-Out#4.3)* must have completed successfully.
+* <a name="1.1"></a>`1.1` Only a logged-in member can invite a pre-member to join AlphaSSS. Therefore, before this use case can start, the *[Use Case 4 - Log In/Out, Main Flow - 4.3](UC4-Log-In-Out#4.3)* must have completed successfully.
 
 ## Main Flow
 
