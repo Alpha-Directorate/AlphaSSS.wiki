@@ -1,6 +1,19 @@
+*(TODO: Review grammar.)*
 # Story points definition
 
 A story point is a metric used in agile project management and development to determine (or estimate) the difficulty of implementing a given story. In this context, a story is a particular business need assigned to the software development team. For our project we use follow metrics for story points: 1, 2, 4, 8, 16, 32. The "1" is easiest task and "32" have highest level of complexity.
+  
+---
+### Contents
+* [**Examples of tasks estimation in story points**](#examples-of-tasks-estimation-in-story-points)
+  * [**1 story point**](#1-story-point)
+  * [**2 story point**](#2-story-points)
+  * [**4 story point**](#4-story-points)
+  * [**8 story point**](#8-story-points)
+  * [**16 story point**](#16-story-points)
+  * [**32 story point**](#32-story-points)  
+  
+---
 
 ## Examples of tasks estimation in story points.
 
