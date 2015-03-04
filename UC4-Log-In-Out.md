@@ -3,6 +3,20 @@
 ## Brief Description
 
 This use case is carried over from WordPress, BuddyPress and/or BuddyBoss theme default functionalities with a few additional requirements as specified below. Only customized behavior need to be implemented as listed in this document.
+  
+---
+### Contents
+* [**Preconditions**](#preconditions)
+* [**Main Flow**](#main-flow)
+* [**Subflows**](#subflows)
+  * [**S-1. User has forgotten password**](#s-1-user-has-forgotten-password)
+  * [**S-2. Pre-member logs in**](#s-2-pre-member-logs-in)
+* [**Alternative Flows**](#alternative-flows)
+  * [**E-1. Login attempt failure**](#e-1-login-attempt-failure)
+  * [**E-2. Forgotten password reset**](#e-2-forgotten-password-reset)
+* [**Notes**](#notes)  
+  
+---
 
 ## Precondition
 
@@ -17,26 +31,26 @@ None.
   * "Login". This navigation element continues with this main flow, see *[(4.2)](#4.2)* below.
 See the mockup below.
 
-<a href="images/UC4-Log-In-Out-Screen-1.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-1.png" alt="Use Case 4, Log In, Home Page Example Mockup" /></a><br>
+<a href="images/UC4-Log-In-Out-Screen-1.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-1.png" alt="Use Case 4, Log In, Home Page Example Mockup" height="480" width="640" /></a><br>
 **An example mockup of home page leading to login screen.** <a href="images/UC4-Log-In-Out-Screen-1.png" target="_blank">(Zoom)</a>
 
 * <a name="4.2"></a>`4.2` When the non-member clicks on either one of the two "Log-In" links, he/she is redirected to the WordPress log-in screen. See the mockup below.
 
 * <a name="4.7"></a>`4.7` The default WordPress logo shall be replaced with AlphaSSS custom logo. See the mockup below. (TODO: need to hire an artist to create a logo.)
 
-<a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-2.png" alt="Use Case 4, Default WordPress Login Screen Mockup" /></a><br>
+<a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-2.png" alt="Use Case 4, Default WordPress Login Screen Mockup" height="480" width="640" /></a><br>
 **An example mockup of default log-in screen. TODO: Remove the yellow sticky note. Fix this image.** <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank">(Zoom)</a>
 
 * <a name="4.3"></a>`4.3` If the login is successful *[(S-1)](#s-1-user-has-forgotten-password)*, *[(E-1)](#e-1-login-attempt-failure)*, then the WordPress default behavior continues, and the member is redirected to his Wall tab within BuddyPress/ BuddyBoss default user interface *[(S-2)](#s-2-pre-member-logs-in)*. See the mockup below.
 
-<a href="images/UC4-Log-In-Out-Browse-Wall.png" target="_blank"><img src="images/UC4-Log-In-Out-Browse-Wall.png" alt="Use Case 4, Log In/Out successful login, browse the Wall" /></a><br>
+<a href="images/UC4-Log-In-Out-Browse-Wall.png" target="_blank"><img src="images/UC4-Log-In-Out-Browse-Wall.png" alt="Use Case 4, Log In/Out successful login, browse the Wall" height="480" width="640" /></a><br>
 **An example mockup of login success page – redirecting to the member wall.** <a href="images/UC4-Log-In-Out-Browse-Wall.png" target="_blank">(Zoom)</a>
 
 * <a name="4.5"></a>`4.5` The following dynamic navigation elements shall **not** be displayed in the log-in state. See the mockup below.
   * "Register"
   * "Login"
 
-<a href="images/UC4-Log-In-Out-Screen-3.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-3.png" alt="Use Case 4, Successful Login State Screen" /></a><br>
+<a href="images/UC4-Log-In-Out-Screen-3.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-3.png" alt="Use Case 4, Successful Login State Screen" height="480" width="640" /></a><br>
 **An example mockup of successful login state screen.** <a href="images/UC4-Log-In-Out-Screen-3.png" target="_blank">(Zoom)</a>
 
 * <a name="4.13"></a>`4.13` AlphaSSS shall implement persistent login strategy based on default WordPress/ BuddyPress/ BuddyBoss implementation. For the first software release, there should be no changes. For additional helpful information see the *[Notes](#Notes)* section below.
@@ -51,7 +65,7 @@ TODO. Because email is not collected (considered a private and personal piece of
 
 * <a name="4.14"></a>`4.14` If a user clicks/ taps on the WordPress default "Lost your password?" link, then the user will be redirected to a basic page containing only some image and explanation. See the example mockup below.
 
-<a href="images/UC4-Log-In-Out-Lost-Password-Temp.png" target="_blank"><img src="images/UC4-Log-In-Out-Lost-Password-Temp.png" alt="Use Case 4, Temporary Screen with Explanation for Lost Your Password" /></a><br>
+<a href="images/UC4-Log-In-Out-Lost-Password-Temp.png" target="_blank"><img src="images/UC4-Log-In-Out-Lost-Password-Temp.png" alt="Use Case 4, Temporary Screen with Explanation for Lost Your Password" height="250" width="640" /></a><br>
 **An example mockup of a temporary page explaining what to do when a user looses his/her password.** <a href="images/UC4-Log-In-Out-Lost-Password-Temp.png" target="_blank">(Zoom)</a>
 
 ### S-2. Pre-member logs in
@@ -64,7 +78,7 @@ TODO. Because email is not collected (considered a private and personal piece of
 
 * <a name="4.11"></a>`4.11` This screen/page is accessible only to logged-in pre-members. It must not be accessible to non-members or regular members.
 
-<a href="images/UC4-Log-In-Out-Pre-Member.png" target="_blank"><img src="images/UC4-Log-In-Out-Pre-Member.png" alt="After a pre-member logs in, the page allows only submission of the invitation code" /></a><br>
+<a href="images/UC4-Log-In-Out-Pre-Member.png" target="_blank"><img src="images/UC4-Log-In-Out-Pre-Member.png" alt="After a pre-member logs in, the page allows only submission of the invitation code" height="480" width="640" /></a><br>
 **An example mockup following pre-member successful login.** <a href="images/UC4-Log-In-Out-Pre-Member.png" target="_blank">(Zoom)</a>
 
 ## Alternative Flows
