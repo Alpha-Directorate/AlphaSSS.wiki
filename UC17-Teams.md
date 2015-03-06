@@ -3,7 +3,7 @@
 
 ## Brief Description
 
-This use case is a carryover functionality from BuddyPress/ BuddyBoss. No changes except for some terminology, see [notes](#notes).
+This use case is a carryover functionality from BuddyPress/ BuddyBoss. There are no changes except for some terminology, see [notes](#notes).
   
 ---
 ### Contents
