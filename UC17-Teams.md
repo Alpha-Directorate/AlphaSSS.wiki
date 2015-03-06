@@ -42,7 +42,7 @@ None. The viewing or browsing through Teams' listings and discussions are wide o
 
 * <a name="17.5"></a>`17.5` There will be 3 tooltips that should expand upon the mouse hover events. The strategy and software implementation of the tooltips should be the same as described in the *[Use Case 5 – Edit-Profile, Main Flow – 5.3](UC5-Edit-Profile#5.3)*. See the example mockup below for the tooltips' approximate locations next to the labels "Teams", "Team Name (required)" and "Team Description (required)".
 
-<a href="images/UC17-Teams-Create-Step-1.png" target="_blank"><img src="images/UC17-Teams-Create-Step-1.png" alt="Use Case 17, Create New Team, Step 1." height="" width="" /></a><br> 
+<a href="images/UC17-Teams-Create-Step-1.png" target="_blank"><img src="images/UC17-Teams-Create-Step-1.png" alt="Use Case 17, Create New Team, Step 1." height="375" width="640" /></a><br> 
 **An example mockup illustrating the first step in the new team creation flow.** 
 <a href="images/UC17-Teams-Create-Step-1.png" target="_blank">(Zoom)</a>
 
