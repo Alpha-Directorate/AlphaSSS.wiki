@@ -20,6 +20,8 @@ Wiki Navigation
 * [**UC12 - Request Invitation**](UC12-Request-Invitation)
 * [**UC14 - Browse Listing**](UC14-Browse-Listing)
 * [**UC16 - Present Home**](UC16-Present-Home)
+* [**UC17 – Teams**](UC17-Teams)
+* [**UC18 - User Settings**](UC18-User-Settings)
 
 ### Software Specifications
 * TODO
