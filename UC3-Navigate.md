@@ -110,7 +110,7 @@ See the mockup example below.
   * "Wall," default behavior
   * "Edit My Profile," see *[Use Case 5, Edit Profile](UC5-Edit-Profile)*
   * "Notifications," default behavior
-  * "Contacts," default behavior ("Friends" label renamed)
+  * "Connections," default behavior ("Friends" label renamed)
   * "Teams," default behavior ("Groups" label renamed)
   * "Forums," default behavior
   * "Photos," default behavior
