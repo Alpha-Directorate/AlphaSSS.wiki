@@ -20,9 +20,8 @@ Once again, this use case attempts, as much as possible, to carry over the funct
 
 ## Main Flow
 
-* <a name="18.4"></a>`18.4` There shall be only 2 tabs in the member settings area:
+* <a name="18.4"></a>`18.4` There shall be only 1 tab in the member settings area:
   * Password, see *[(18.2)](#18.2)*
-  * Profile Visibility, see *[(TODO: link)]()*
 
 * <a name="18.2"></a>`18.2` The first tab within the "Settings" area shall contain only the "Change Password" form. The form shall contain the same "strength indicator" as in the registration first step, see *[Use Case 2 – Register, Main Flow](UC2-Register#main-flow)*. See the mockup example below.
 
@@ -32,7 +31,9 @@ Once again, this use case attempts, as much as possible, to carry over the funct
 
 * <a name="18.3"></a>`18.3` The "Change Password" form shall follow the same validation rules as specified in the *[Use Case 2 – Alternate Flow E-3. Password validation fails](UC2-Register#e-3-password-validation-fails)*.
 
-*TODO: To be continued… Also, the "Save Changes" button is missing in the mockup above.*
+* <a name="18.5"></a>`18.5` The following tab areas should be removed and made inaccessible to the members or pre-members:
+  * "Email" is not being collected. Therefore, should not be available as an input field.
+  * "Profile Visibility" should not be available. All the information that members or pre-members provide should be made public and always visible to everyone.
 
 ## Subflows
 
