@@ -32,8 +32,8 @@ Once again, this use case attempts, as much as possible, to carry over the funct
 * <a name="18.3"></a>`18.3` The "Change Password" form shall follow the same validation rules as specified in the *[Use Case 2 – Alternate Flow E-3. Password validation fails](UC2-Register#e-3-password-validation-fails)*.
 
 * <a name="18.5"></a>`18.5` The following tab areas should be removed and made inaccessible to the members or pre-members:
-  * "Email" is not being collected. Therefore, should not be available as an input field.
-  * "Profile Visibility" should not be available. All the information that members or pre-members provide should be made public and always visible to everyone.
+  * "Email" is not being collected. Therefore, the tab and the input field should not be available.
+  * "Profile Visibility" tab should not be available. All the information that members or pre-members provide should be made public and always visible to everyone.
 
 ## Subflows
 
