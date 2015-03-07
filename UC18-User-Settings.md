@@ -21,7 +21,7 @@ Once again, this use case attempts, as much as possible, to carry over the funct
 ## Main Flow
 
 * <a name="18.4"></a>`18.4` There shall be only 1 tab in the member settings area:
-  * Password, see *[(18.2)](#18.2)*
+  * Password, see *[(18.2)](#18.2)*.
 
 * <a name="18.2"></a>`18.2` The first tab within the "Settings" area shall contain only the "Change Password" form. The form shall contain the same "strength indicator" as in the registration first step, see *[Use Case 2 – Register, Main Flow](UC2-Register#main-flow)*. See the mockup example below.
 
