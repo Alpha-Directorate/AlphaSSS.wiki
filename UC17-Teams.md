@@ -50,13 +50,13 @@ None. The viewing or browsing through all Teams' listings and discussions are pu
 
 * <a name="17.7"></a>`17.7` Upon clicking on the button in the first step , the  "Details" screen, the system should next display the "Photo" upload screen. This screen should have the default BuddyPress layout and functionalities without any changes. See the example mockup below.
 
-<a href="images/UC17-Teams-Create-Step-2.png" target="_blank"><img src="images/UC17-Teams-Create-Step-2.png" alt="Use Case 17, Create New Team, Step 2: Photo" height="" width="" /></a><br> 
+<a href="images/UC17-Teams-Create-Step-2.png" target="_blank"><img src="images/UC17-Teams-Create-Step-2.png" alt="Use Case 17, Create New Team, Step 2: Photo" height="480" width="640" /></a><br> 
 **An example mockup illustrating the second step in the new team creation flow.** 
 <a href="images/UC17-Teams-Create-Step-2.png" target="_blank">(Zoom)</a>
 
 * <a name="17.8"></a>`17.8` Upon clicking on the button in the second step , the  "Photo" screen, the system should next display the "Invites" screen. This screen should have the default BuddyPress layout and functionalities without any changes. See the example mockup below.
 
-<a href="images/UC17-Teams-Create-Step-3.png" target="_blank"><img src="images/UC17-Teams-Create-Step-3.png" alt="Use Case 17, Create New Team, Step 3: Invites" height="" width="" /></a><br> 
+<a href="images/UC17-Teams-Create-Step-3.png" target="_blank"><img src="images/UC17-Teams-Create-Step-3.png" alt="Use Case 17, Create New Team, Step 3: Invites" height="375" width="640" /></a><br> 
 **An example mockup illustrating the 3rd and final step in the new team creation flow.** 
 <a href="images/UC17-Teams-Create-Step-3.png" target="_blank">(Zoom)</a>
 
