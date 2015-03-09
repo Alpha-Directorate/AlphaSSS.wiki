@@ -12,7 +12,7 @@
 ```
 // etc.
 
-* <a name="G1"></a>`G1` <sup>`planned ASSS-200`</sup> **Responsive Web Design (RWD). <sup>`planned`</sup>  
+* <a name="G1"></a>`G1` <sup>[planned ASSS-200](https://alphasss.atlassian.net/browse/ASSS-200)</sup> **Responsive Web Design (RWD). <sup>`planned`</sup>  
 The User Interface (UI) shall
 * <a name="G1"></a>`G1` <sup>`implemented ASSS-212`</sup> **Responsive Web Design (RWD). <sup>`implemented`</sup>  
 <font color="red">The User Interface (UI) shall</font>
