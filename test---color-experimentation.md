@@ -12,5 +12,7 @@
 ```
 // etc.
 
-* <a name="G1"></a>`G1`<sup>PLANNED</sup> **Responsive Web Design (RWD).**  
+* <a name="G1"></a>`G1` **Responsive Web Design (RWD). <sup>`planned`</sup>  
 The User Interface (UI) shall
+* <a name="G1"></a>`G1` **Responsive Web Design (RWD). <sup>`implemented`</sup>  
+<font color="red">The User Interface (UI) shall</font>
