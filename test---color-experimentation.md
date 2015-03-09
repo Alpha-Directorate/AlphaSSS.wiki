@@ -1,5 +1,5 @@
 ```json
-   // code for coloring
+   // code #implement
 ```
 ```html
    // code for coloring
@@ -12,5 +12,5 @@
 ```
 // etc.
 
-* <a name="G1"></a>```js G1``` **Responsive Web Design (RWD).**  
+* <a name="G1"></a>`G1`<sup>PLANNED</sup> **Responsive Web Design (RWD).**  
 The User Interface (UI) shall
