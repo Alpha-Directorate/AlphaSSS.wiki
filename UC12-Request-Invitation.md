@@ -10,7 +10,7 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 * [**Main Flow**](#main-flow)
 * [**Subflows**](#subflows)
   * [**S-1. Several "Request Invitation" buttons clicked**](#s-1-several-request-invitation-buttons-clicked)
-  * [**S-2. Request invitation code by posting in the general forum**](#s-2-request-invitation-code-by-posting-in-the-general-forum)
+  * [**S-3. Pre-member clicks to register after code is displayed**](#s-3-pre-member-clicks-to-register-after-code-is-displayed)
 * [**Alternative Flows**](#alternative-flows)
   * [**E-1. Member, to whom request has been sent, is now offline**](#e-1-member-to-whom-request-has-been-sent-is-now-offline)
 * [**System Requirements**](#system-requirements)  
@@ -64,10 +64,6 @@ The system shall deliver, in real-time, the invitation code requests to all memb
 
 * <a name="12.6"></a>`12.6` <sup>`implemented:` [ASSS-110](https://alphasss.atlassian.net/browse/ASSS-110), [ASSS-111](https://alphasss.atlassian.net/browse/ASSS-111)</sup> 
 When one or more of the members accepts the pre-member's request, only *one* invitation code must be displayed to the pre-member. This must be the code that comes from the member who is the first, i.e. *the fastest* to respond and to click on the button "Deliver the Code". See also *[(12.3)](#12.3)* above. The use case ends.
-
-### S-2. Request invitation code by posting in the general forum
-
-*TODO: Stub. Need Use Case 8 - Forum.*
 
 ### S-3. Pre-member clicks to register after code is displayed
 
