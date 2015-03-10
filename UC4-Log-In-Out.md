@@ -55,7 +55,8 @@ See the mockup below.
 
 * <a name="4.13"></a>`4.13` AlphaSSS shall implement persistent login strategy based on default WordPress/ BuddyPress/ BuddyBoss implementation. For the first software release, there should be no changes. For additional helpful information see the *[Notes](#Notes)* section below.
 
-* <a name="4.6"></a>`4.6` Regardless of the state, the dynamic navigation elements "Logout" shall never be immediately visible as a navigation choice. The only way to perform the logout action is by hovering in the top-right corner of the default WordPress black navigation strip on the nickname or avatar. On the hover event, a menu will appears with the "Log Out" menu selection. After the member chooses the "Log Out" selection (with default redirection, and no customization needed), the use case ends.
+* <a name="4.6"></a>`4.6` <sup>`implemented:` [ASSS-141](https://alphasss.atlassian.net/browse/ASSS-141)</sup> 
+Regardless of the state, the dynamic navigation elements "Logout" shall never be immediately visible as a navigation choice. The only way to perform the logout action is by hovering in the top-right corner of the default WordPress black navigation strip on the nickname or avatar. On the hover event, a menu will appears with the "Log Out" menu selection. After the member chooses the "Log Out" selection (with default redirection, and no customization needed), the use case ends.
 
 ## Subflows
 
@@ -74,9 +75,11 @@ TODO. Because email is not collected (considered a private and personal piece of
 
 * <a name="4.12"></a>`4.12` The pre-member can also request additional invitation codes by browsing the online member listing. The member listing is displayed when the pre-member clicks/taps on the "Browse" or "request" links. See Use *[Case 12 – Request Invitation, Main Flow](UC12-Request-Invitation#main-flow)*.
 
-* <a name="4.10"></a>`4.10` Note that the screen to submit the invitation code following the successful pre-member login action must have different text content from the final step of the registration. Therefore, these i18n key/value pairs are different from the registration flow i18n key/value pairs. See *[Use Case 2 – Register, Main Flow – 2.1](UC2-Register#e-1-invitation-code-validation-fails#2.1)* and the mockup below.
+* <a name="4.10"></a>`4.10` <sup>`implemented:` [ASSS-204](https://alphasss.atlassian.net/browse/ASSS-204), [ASSS-205](https://alphasss.atlassian.net/browse/ASSS-205)</sup> 
+Note that the screen to submit the invitation code following the successful pre-member login action must have different text content from the final step of the registration. Therefore, these i18n key/value pairs are different from the registration flow i18n key/value pairs. See *[Use Case 2 – Register, Main Flow – 2.1](UC2-Register#e-1-invitation-code-validation-fails#2.1)* and the mockup below.
 
-* <a name="4.11"></a>`4.11` This screen/page is accessible only to logged-in pre-members. It must not be accessible to non-members or regular members.
+* <a name="4.11"></a>`4.11` <sup>`planned:` [ASSS-206](https://alphasss.atlassian.net/browse/ASSS-206)</sup>
+ This screen/page is accessible only to logged-in pre-members. It must not be accessible to non-members or regular members.
 
 <a href="images/UC4-Log-In-Out-Pre-Member.png" target="_blank"><img src="images/UC4-Log-In-Out-Pre-Member.png" alt="After a pre-member logs in, the page allows only submission of the invitation code" height="480" width="640" /></a><br>
 **An example mockup following pre-member successful login.** <a href="images/UC4-Log-In-Out-Pre-Member.png" target="_blank">(Zoom)</a>
