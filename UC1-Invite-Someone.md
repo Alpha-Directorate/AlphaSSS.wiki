@@ -77,7 +77,7 @@ The system generates a new unique invitation code, and the user interface displa
 ### S-2. Two or more users request the code
 
 * <a name="1.24"></a>`1.24` <sup>`planned:` [ASSS-126](https://alphasss.atlassian.net/browse/ASSS-126), [ASSS-127](https://alphasss.atlassian.net/browse/ASSS-127)</sup> 
-If two or more members request the invitation code of the same member in close succession, then the system shall internally queue their requests in the sequential order based on their time of events (first come, first served).
+If two or more pre-members request the invitation code of the same member in close succession, then the system shall internally queue their requests in the sequential order based on their time of events (first come, first served).
 
 * <a name="1.26"></a>`1.26` <sup>`planned:` [ASSS-128](https://alphasss.atlassian.net/browse/ASSS-128), [ASSS-129](https://alphasss.atlassian.net/browse/ASSS-129)</sup> 
 After the first popup has been displayed – see also *[(1.18)](#1.18)*, *[(1.21)](#1.21)*, *[(1.20)](#1.20)*, *[(1.27)](#1.27)* and *[(1.28)](#1.28)* above – then the user interface shall close the first popup, and display the next one, and continue this process until all the queued code request messages have been dismissed either by pressing on the "[X]" close button or "Deliver the Code" button *[(E-2)](#communication-breakdown)*. See the example mockup below. The use case ends.
