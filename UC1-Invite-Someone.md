@@ -67,12 +67,12 @@ The member clicks on the button "Generate Invitation Code" to produce the invite
 **An example mockup of manual invitation code generation, step 1**. <a href="images/UC1-Request-Invitation-Generate-Step-1.png" target="_blank">(Zoom)</a>
 
 * <a name="1.23"></a>`1.23` <sup>`implemented:` [ASSS-84](https://alphasss.atlassian.net/browse/ASSS-84), [ASSS-85](https://alphasss.atlassian.net/browse/ASSS-85)</sup> 
-The system generates a new unique invitation code, and the user interface displays the code dynamically in-place (e.g. using AJAX technology). There should be no redirection to another page. See the mockup below.
+The system generates a new unique invitation code, and the user interface displays the code dynamically in-place (e.g. using AJAX technology). There should be no redirection to another page. The use case ends. See the mockup below.
 
 <a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank"><img src="images/UC1-Request-Invitation-Generate-Step-2.png" alt=" Use Case 1, Screen 3, manual invitation generation by the member – step 2" height="480" width="640" /></a><br>
 **An example mockup of manual invitation code generation, step 2.** <a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank">(Zoom)</a>
 
-* `Comment` The member can now deliver the code to the pre-member via any means he/she chooses: by email, by phone, by text message, by bike messenger, by owl, by teleportation, etc. *Note that this is not truly a requirement since all its functionality occurs outside AlphaSSS's system*. The use case ends.
+* `Comment` The member can now deliver the code to the pre-member via any means he/she chooses: by email, by phone, by text message, by bike messenger, by owl, by teleportation, etc. *Note that this is not truly a requirement since all its functionality occurs outside AlphaSSS's system*.
 
 ### S-2. Two or more users request the code
 
