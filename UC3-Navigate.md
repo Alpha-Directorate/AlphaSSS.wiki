@@ -89,10 +89,9 @@ When the pre-member hovers over the WP top-bar nickname or image area, a menu wi
 **An example mockup of pre-member WP top bar limited navigation menu.** <a href="images/UC3-Navigate-Pre-Member-WP-Menu.png" target="_blank">(Zoom)</a>
 
 * <a name="3.21"></a>`3.21` <sup>`implemented:` [ASSS-254](https://alphasss.atlassian.net/browse/ASSS-254), [ASSS-255](https://alphasss.atlassian.net/browse/ASSS-255)</sup> 
-As the pre-member navigates through the pages, for any new URI, an inserted message should appear at the top of the page below the main navigation menu, containing *links* to the following 3 pages:
-  * final step of the registration flow with the invitation code submission, see *[Use Case 4 – Log In/Out, Main Flow – 4.6](UC4-Log-In-Out#4.6)*,
-  * browse member listing pages, see *[Use Case 14 – Browse Listing](UC14-Browse-Listing)*,
-  * forum, see *[Use Case 8 – Forum](UC8-Forum)*.  
+As the pre-member navigates through the pages, for any new URI, an inserted message should appear at the top of the page below the main navigation menu, containing *links* to the following 2 screens:
+  * final step of the registration flow with the invitation code submission, see *[Use Case 2 – Register, Subflow S-1. Pre-member submits invitation code at a later time](UC2-Register#s-1-pre-member-submits-invitation-code-at-a-later-time)*,
+  * browse member listing pages, see *[Use Case 14 – Browse Listing](UC14-Browse-Listing)*.  
 See the mockup example below.
 
 * <a name="3.23"></a>`3.23` <sup>`implemented:` [ASSS-258](https://alphasss.atlassian.net/browse/ASSS-258), [ASSS-259](https://alphasss.atlassian.net/browse/ASSS-259)</sup> 
@@ -133,10 +132,10 @@ Following a successful log-in action, see the *[Use Case 4 – Log In/Out, Main 
   * "Edit My Profile," see *[Use Case 5, Edit Profile](UC5-Edit-Profile)*
   * "Notifications," default behavior
   * "Connections," default behavior ("Friends" label renamed)
-  * "Teams," default behavior ("Groups" label renamed)
-  * "Forums," default behavior
+  * "Teams," see *[Use Case 17, Teams](UC17-Teams)*
+  * "Forums," see *[Use Case 18, Forum](UC18-Forum)*
   * "Photos," default behavior
-  * "Settings," default behavior
+  * "Settings," see *[Use Case 18, User Settings](UC18-User-Settings)*
   * "Invitations," see *[Use Case 1, Invite Someone, Subflow S-1. Send invitation code via an external message](UC1-Invite-Someone#s-1-send-invitation-code-via-an-external-message)*
 
 * <a name="3.20"></a>`3.20` <sup>`implemented:` [ASSS-237](https://alphasss.atlassian.net/browse/ASSS-237), [ASSS-238](https://alphasss.atlassian.net/browse/ASSS-238)</sup> 
