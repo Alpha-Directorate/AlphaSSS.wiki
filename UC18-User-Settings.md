@@ -26,7 +26,7 @@ There shall be only 1 tab in the member settings area:
   * Password, see *[(18.2)](#18.2)*.
 
 * <a name="18.2"></a>`18.2` <sup>`planned:` [ASSS-292](https://alphasss.atlassian.net/browse/ASSS-292), [ASSS-293](https://alphasss.atlassian.net/browse/ASSS-293)</sup> 
-The first tab within the "Settings" area shall contain only the "Change Password" form. The form shall contain the same "strength indicator" as in the registration first step, see *[Use Case 2 – Register, Main Flow](UC2-Register#main-flow)*. See the mockup example below.
+The first tab within the "Settings" area shall contain only the "Change Password" form. The form consists of 2 password input fields and the "strength indicator", which is just like the first step of the registration flow, see *[Use Case 2 – Register, Main Flow](UC2-Register#main-flow)* and see the mockup example below.
 
 <a href="images/UC18-Settings-Change-Password.png" target="_blank"><img src="images/UC18-Settings-Change-Password.png" alt="Use Case 18, Settings – Change Password form." height="480" width="640" /></a><br> 
 **An example mockup illustrating the settings password change form.** 
