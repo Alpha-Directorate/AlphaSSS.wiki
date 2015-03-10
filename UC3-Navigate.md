@@ -75,22 +75,26 @@ The 3 different user types may use the site with different access privileges and
 <a href="images/UC3-Navigate-Pre-Member-WP-Menu.png" target="_blank"><img src="images/UC3-Navigate-Pre-Member-WP-Menu.png" alt="Use Case 3, Pre-member WP limited top bar navigation" height="187" width="640" /></a><br>
 **An example mockup of pre-member WP top bar limited navigation menu.** <a href="images/UC3-Navigate-Pre-Member-WP-Menu.png" target="_blank">(Zoom)</a>
 
-* <a name="3.21"></a>`3.21` As the pre-member navigates through the pages, for any new URI, an inserted message should appear at the top of the page below the main navigation menu, containing *links* to the following 3 pages:
+* <a name="3.21"></a>`3.21` <sup>`implemented:` [ASSS-254](https://alphasss.atlassian.net/browse/ASSS-254), [ASSS-255](https://alphasss.atlassian.net/browse/ASSS-255)</sup> 
+As the pre-member navigates through the pages, for any new URI, an inserted message should appear at the top of the page below the main navigation menu, containing *links* to the following 3 pages:
   * final step of the registration flow with the invitation code submission, see *[Use Case 4 – Log In/Out, Main Flow – 4.6](UC4-Log-In-Out#4.6)*,
   * browse member listing pages, see *[Use Case 14 – Browse Listing](UC14-Browse-Listing)*,
   * forum, see *[Use Case 8 – Forum](UC8-Forum)*.  
 See the mockup example below.
 
-* <a name="3.23"></a>`3.23` The message specified in *[(3.21)](#3.21)* can be closed by the pre-member clicking on the [X] button in the top-right corner of the message box. See the mockup below. However, as specified in *[(3.21)](#3.21)*, the message will be redisplayed for any new URI change with the exception of those specified in *[(3.22)](#3.22)*.
+* <a name="3.23"></a>`3.23` <sup>`planned:` [ASSS-259](https://alphasss.atlassian.net/browse/ASSS-259)</sup> 
+The message specified in *[(3.21)](#3.21)* can be closed by the pre-member clicking on the [X] button in the top-right corner of the message box. See the mockup below. However, as specified in *[(3.21)](#3.21)*, the message will be redisplayed for any new URI change with the exception of those specified in *[(3.22)](#3.22)*.
 
 <a href="images/UC3-Navigate-Pre-Member-Message-Register-Reminder.png" target="_blank"><img src="images/UC3-Navigate-Pre-Member-Message-Register-Reminder.png" alt="Use Case 3, Pre-member Reminder to Complete the Registration and Submit the Invitation Code." height="313" width="640" /></a><br>
 **An example mockup of pre-member reminder to complete the final registration step.** <a href="images/UC3-Navigate-Pre-Member-Message-Register-Reminder.png" target="_blank">(Zoom)</a>
 
-* <a name="3.22"></a>`3.22` As the pre-member navigates through pages, the message specified in *[(3.21)](3.21)* should *not* appear on the following *pages*:
+* <a name="3.22"></a>`3.22` <sup>`implemented:` [ASSS-256](https://alphasss.atlassian.net/browse/ASSS-254), [ASSS-255](https://alphasss.atlassian.net/browse/ASSS-257)</sup> 
+As the pre-member navigates through pages, the message specified in *[(3.21)](3.21)* should *not* appear on the following *pages*:
   * final step of the registration flow with the invitation code submission, see *[Use Case 2 – Register, Main Flow – 2.1](UC2-Register#2.1)*,
   * log in/out page, see *[Use Case 4 – Log In/Out, Main Flow – 4.6](UC4-Log-In-Out#4.6)*.
 
-* <a name="3.24"></a>`3.24` Of course, the message must never be displayed again after the pre-member completes the final registration step and is logged-in as a member.
+* <a name="3.24"></a>`3.24` <sup>`planned:` [ASSS-260](https://alphasss.atlassian.net/browse/ASSS-260), [ASSS-261](https://alphasss.atlassian.net/browse/ASSS-261)</sup> 
+Of course, the message must never be displayed again after the pre-member completes the final registration step and is logged-in as a member.
 
 * <a name="3.11"></a>`3.11` When the pre-member selects "Edit My Profile" from the WP top bar navigation, the *[Use Case 5 – Edit Profile](UC5-Edit-Profile)* begins.
 
