@@ -133,7 +133,7 @@ Following a successful log-in action, see the *[Use Case 4 – Log In/Out, Main 
   * "Notifications," default behavior
   * "Connections," default behavior ("Friends" label renamed)
   * "Teams," see *[Use Case 17, Teams](UC17-Teams)*
-  * "Forums," see *[Use Case 18, Forum](UC18-Forum)*
+  * "Forums," see *[Use Case 8, Forum](UC8-Forum)*
   * "Photos," default behavior
   * "Settings," see *[Use Case 18, User Settings](UC18-User-Settings)*
   * "Invitations," see *[Use Case 1, Invite Someone, Subflow S-1. Send invitation code via an external message](UC1-Invite-Someone#s-1-send-invitation-code-via-an-external-message)*
