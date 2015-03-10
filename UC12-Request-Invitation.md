@@ -61,9 +61,11 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 ### S-3. Pre-member clicks to register after code is displayed
 
-* <a name="12.16"></a>`12.16` During the existing browser session, the pre-member can click on one of the two links leading to the registration pages: (a) the persistent navigation "Register" button or (b) "register now", click-through link in the confirmation message, see *[(12.3)](#12.3)* and the example mockup above.
+* <a name="12.16"></a>`12.16` <sup>`planned:` [ASSS-122](https://alphasss.atlassian.net/browse/ASSS-122), [ASSS-123](https://alphasss.atlassian.net/browse/ASSS-123)</sup> 
+During the existing browser session, the pre-member can click on one of the two links leading to the registration pages: (a) the persistent navigation "Register" button or (b) "register now", click-through link in the confirmation message, see *[(12.3)](#12.3)* and the example mockup above.
 
-* <a name="12.17"></a>`12.17` If the pre-member executes the "register now" click-through action, then the system shall pass the invitation code to pre-populate the appropriate registration form so that the user does not have to enter the code manually. See also *[Use Case 2 - Register, Main Flow](UC2-Register#main-flow)* or *[Use Case 2 - Register, Subflow S-1. Non-member submits invitation code at a later time](UC2-Register#s-1-non-member-submits-invitation-code-at-a-later-time)*. The use case ends.
+* <a name="12.17"></a>`12.17` <sup>`planned:` [ASSS-124](https://alphasss.atlassian.net/browse/ASSS-124), [ASSS-125](https://alphasss.atlassian.net/browse/ASSS-125)</sup> 
+If the pre-member executes the "register now" click-through action, then the system shall pass the invitation code to pre-populate the appropriate registration form so that the user does not have to enter the code manually. See also *[Use Case 2 - Register, Main Flow](UC2-Register#main-flow)* or *[Use Case 2 - Register, Subflow S-1. Non-member submits invitation code at a later time](UC2-Register#s-1-non-member-submits-invitation-code-at-a-later-time)*. The use case ends.
 
 ## Alternative Flows
 
