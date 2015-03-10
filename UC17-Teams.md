@@ -64,6 +64,9 @@ Upon clicking on the button in the first step , the  "Details" screen, the syste
 * <a name="17.8"></a>`17.8` <sup>`planned:` [ASSS-285](https://alphasss.atlassian.net/browse/ASSS-285), [ASSS-286](https://alphasss.atlassian.net/browse/ASSS-286)</sup> 
 Upon clicking on the button in the second step , the  "Photo" screen, the system should next display the "Invites" screen. This screen should have the default BuddyPress layout and functionalities without any changes. See the example mockup below.
 
+* <a name="17.9"></a>`17.9` <sup>`planned:` [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX), [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX)</sup> 
+The nicknames list of contacts in *[(17.8)](#17.8)* above should be ordered alphabetically, and the alphabetic ordering should be case-insensitive. *(I assume that this is a default BuddyBoss functionality, but if it isn't, please let me know so that we can decide what to do.)*
+
 <a href="images/UC17-Teams-Create-Step-3.png" target="_blank"><img src="images/UC17-Teams-Create-Step-3.png" alt="Use Case 17, Create New Team, Step 3: Invites" height="375" width="640" /></a><br> 
 **An example mockup illustrating the 3rd and final step in the new team creation flow.** 
 <a href="images/UC17-Teams-Create-Step-3.png" target="_blank">(Zoom)</a>
