@@ -22,52 +22,57 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 
 ## Preconditions
 
-* <a name="1.1"></a>`1.1` Only a logged-in member can invite a pre-member to join AlphaSSS. Therefore, before this use case can start, the *[Use Case 4 - Log In/Out, Main Flow - 4.3](UC4-Log-In-Out#4.3)* must have completed successfully.
+* <a name="1.1"></a>`1.1`  <sup>`implemented:` [ASSS-67](https://alphasss.atlassian.net/browse/ASSS-67), [ASSS-68](https://alphasss.atlassian.net/browse/ASSS-68)</sup> Only a logged-in member can invite a pre-member to join AlphaSSS. Therefore, before this use case can start, the *[Use Case 4 - Log In/Out, Main Flow - 4.3](UC4-Log-In-Out#4.3)* must have completed successfully.
 
 ## Main Flow
 
-* <a name="1.12"></a>`1.12` This use case begins through one of the two distinct scenarios described below:
+* <a name="1.12"></a>`1.12` <sup>`implemented:` [ASSS-71](https://alphasss.atlassian.net/browse/ASSS-71), [ASSS-72](https://alphasss.atlassian.net/browse/ASSS-72)</sup> This use case begins through one of the two distinct scenarios described below:
 
   1. Send the invitation code automatically, in "real-time", in response to a request from the pre-member who is using the system at the same time as the member is. This scenario is described here in the Main Flow.
 
   1. Generate the invitation code manually and deliver it through some external method of communication (e.g. SMS, email, phone call, Facebook, Twitter etc.) to a pre-member. This scenario is described in the subflow *[(S-1)](#s-1-send-invitation-code-via-an-external-message)* below.
 
-* <a name="1.17"></a>`1.17` In the first scenario, if the invitation request is triggered in "real-time" by a pre-member who presses the "Request Invitation" button (see also *[Use Case 12 - Request Invitation, Main Flow](UC12-Request-Invitation#main-flow)*), then the system shall generate the invitation code automatically with no additional actions required of the member *[(S-2)](#s-2-two or more users request the code)*, *[(E-2)](#communication-breakdown)*. See the example mockup below. See also *[System Requirements - Invitation Code Generation Rules](#invitation-code-generation-rules)* below.
+* <a name="1.17"></a>`1.17` <sup>`implemented:` [ASSS-71](https://alphasss.atlassian.net/browse/ASSS-71), [ASSS-72](https://alphasss.atlassian.net/browse/ASSS-72)</sup> In the first scenario, if the invitation request is triggered in "real-time" by a pre-member who presses the "Request Invitation" button (see also *[Use Case 12 - Request Invitation, Main Flow](UC12-Request-Invitation#main-flow)*), then the system shall generate the invitation code automatically with no additional actions required of the member *[(S-2)](#s-2-two or more users request the code)*, *[(E-2)](#communication-breakdown)*. See the example mockup below. See also *[System Requirements - Invitation Code Generation Rules](#invitation-code-generation-rules)* below.
 
 <a href="images/UC1-Invite-Real-Time.png" target="_blank"><img src="images/UC1-Invite-Real-Time.png" alt="Use Case 1, Screen 1, real-time pre-member invitation code request" height="479" width="640" /></a><br>
 **An example mockup of the "real-time" pre-member request with automatic code generation.** <a href="images/UC1-Invite-Real-Time.png" target="_blank">(Zoom)</a>
 
-* <a name="1.18"></a>`1.18` The invitation message ~~shall appear persistently and cannot~~ can be dismissed ~~in any other way except~~ by clicking on the "Deliver the Code" button or the [X] button in the top-right corner of the popup box *[(E-2)](#communication-breakdown)*. ~~If the member does not click the button, and navigates to another page within our domain (for example, by typing a URL in the browser), then the invitation message must immediately pop up on any other page for as long as the member is on our site. *Note: The intent of this requirement is to emphasize the importance of such requests from pre-members, and to ensure that they are handled promptly. (Of course, we can do nothing about the user navigating away to another website or closing the browser window.)*~~
+* <a name="1.18"></a>`1.18` <sup>`implemented:` [ASSS-73](https://alphasss.atlassian.net/browse/ASSS-73), [ASSS-74](https://alphasss.atlassian.net/browse/ASSS-74)</sup> The invitation message ~~shall appear persistently and cannot~~ can be dismissed ~~in any other way except~~ by clicking on the "Deliver the Code" button or the [X] button in the top-right corner of the popup box *[(E-2)](#communication-breakdown)*. ~~If the member does not click the button, and navigates to another page within our domain (for example, by typing a URL in the browser), then the invitation message must immediately pop up on any other page for as long as the member is on our site. *Note: The intent of this requirement is to emphasize the importance of such requests from pre-members, and to ensure that they are handled promptly. (Of course, we can do nothing about the user navigating away to another website or closing the browser window.)*~~
 
 * <a name="1.28"></a>`1.28` <sup>`planned:` [ASSS-250](https://alphasss.atlassian.net/browse/ASSS-250), [ASSS-251](https://alphasss.atlassian.net/browse/ASSS-251)</sup> 
 As shown in the example mockup above, the invitation message shall contain 2 dynamically inserted pieces of content:
   * The nickname of the pre-member who is requesting the invitation code.
   * The actual invitation code that has been automatically generated by the system.
 
-* <a name="1.27"></a>`1.27` <sup>`planned:` [ASSS-249](https://alphasss.atlassian.net/browse/ASSS-249)</sup> 
+* <a name="1.27"></a>`1.27` <sup>`implemented:` [ASSS-248](https://alphasss.atlassian.net/browse/ASSS-248), [ASSS-249](https://alphasss.atlassian.net/browse/ASSS-249)</sup> 
 Note that the member's action of pressing the [X] button is equivalent to his/ her rejection. In other words, this member is not offering the invitation code to the requesting pre-member. No feedback message at all shall be presented to the pre-member as a response.
 
-* <a name="1.21"></a>`1.21` Any invitation popup message shall automatically disappear if the new member has already registered, and therefore the invitation code is no longer needed *[(E-2)](#communication-breakdown)*. For example, such situation might occur if the pre-member receives multiple invitation codes, see *[Use Case 12, Subflow S-1. Several "Request Invitation" buttons clicked](UC12-Request-Invitation#s-1-several-request-invitation-buttons-clicked)*.
+* <a name="1.21"></a>`1.21` <sup>`implemented:` [ASSS-76](https://alphasss.atlassian.net/browse/ASSS-76), [ASSS-75](https://alphasss.atlassian.net/browse/ASSS-75)</sup> 
+Any invitation popup message shall automatically disappear if the new member has already registered, and therefore the invitation code is no longer needed *[(E-2)](#communication-breakdown)*. For example, such situation might occur if the pre-member receives multiple invitation codes, see *[Use Case 12, Subflow S-1. Several "Request Invitation" buttons clicked](UC12-Request-Invitation#s-1-several-request-invitation-buttons-clicked)*.
 
-* <a name="1.20"></a>`1.20` After the "Deliver the Code" button or the [X] button in the top-right corner of the popup box has been pressed, the message shall disappear. ~~Note these kind of modal popup messages are rather annoying. However, for this user functionality, fast and frictionless registration of new members is overriding the unfortunate added friction for the existing members.~~ The use case ends.
+* <a name="1.20"></a>`1.20`  <sup>`implemented:` [ASSS-78](https://alphasss.atlassian.net/browse/ASSS-78), [ASSS-79](https://alphasss.atlassian.net/browse/ASSS-79)</sup> 
+After the "Deliver the Code" button or the [X] button in the top-right corner of the popup box has been pressed, the message shall disappear. ~~Note these kind of modal popup messages are rather annoying. However, for this user functionality, fast and frictionless registration of new members is overriding the unfortunate added friction for the existing members.~~ The use case ends.
 
 ## Subflows
 
 ### S-1. Send invitation code via an external message
 
-* <a name="1.2"></a>`1.2` This subflow begins when a member navigates to his "Invitations" tab area via the left-side navigation menu. See the example mockup below.
+* <a name="1.2"></a>`1.2` <sup>`implemented:` [ASSS-80](https://alphasss.atlassian.net/browse/ASSS-80), [ASSS-81](https://alphasss.atlassian.net/browse/ASSS-81)</sup> 
+This subflow begins when a member navigates to his "Invitations" tab area via the left-side navigation menu. See the example mockup below.
 
-* <a name="1.22"></a>`1.22` The member clicks on the button "Generate Invitation Code" to produce the invite code. See the mockup below.
+* <a name="1.22"></a>`1.22` <sup>`implemented:` [ASSS-82](https://alphasss.atlassian.net/browse/ASSS-82), [ASSS-83](https://alphasss.atlassian.net/browse/ASSS-83)</sup> 
+The member clicks on the button "Generate Invitation Code" to produce the invite code. See the mockup below.
 
 <a href="images/UC1-Request-Invitation-Generate-Step-1.png" target="_blank"><img src="images/UC1-Request-Invitation-Generate-Step-1.png" alt="Use Case 1, Screen 2, manual invitation generation by the member – step 1" height="480" width="640" /></a><br>
 **An example mockup of manual invitation code generation, step 1**. <a href="images/UC1-Request-Invitation-Generate-Step-1.png" target="_blank">(Zoom)</a>
 
-* <a name="1.23"></a>`1.23` The system generates a new unique invitation code, and the user interface displays the code dynamically in-place (e.g. using AJAX technology). There should be no redirection to another page. See the mockup below.
+* <a name="1.23"></a>`1.23` <sup>`implemented:` [ASSS-84](https://alphasss.atlassian.net/browse/ASSS-84), [ASSS-85](https://alphasss.atlassian.net/browse/ASSS-85)</sup> 
+The system generates a new unique invitation code, and the user interface displays the code dynamically in-place (e.g. using AJAX technology). There should be no redirection to another page. See the mockup below.
 
 <a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank"><img src="images/UC1-Request-Invitation-Generate-Step-2.png" alt=" Use Case 1, Screen 3, manual invitation generation by the member – step 2" height="480" width="640" /></a><br>
 **An example mockup of manual invitation code generation, step 2.** <a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank">(Zoom)</a>
 
-* <a name="1.3"></a>`1.3` The member can now deliver the code to the pre-member via any means he/she chooses: by email, by phone, by text message, by bike messenger, by owl, by teleportation, etc. *Note that this item* `1.3` *is not truly our requirement since all the functionality occurs outside the AlphaSSS system*. The use case ends.
+* `Comment` The member can now deliver the code to the pre-member via any means he/she chooses: by email, by phone, by text message, by bike messenger, by owl, by teleportation, etc. *Note that this is not truly a requirement since all its functionality occurs outside AlphaSSS's system*. The use case ends.
 
 ### S-2. Two or more users request the code
 
@@ -98,26 +103,34 @@ If the system detects any kind of a communication problem that makes sending the
 
 ### Invitation Code Generation Rules
 
-* <a name="1.4"></a>`1.4` A high-level of security is *not* a high priority for automatic codes generation. Invitation code strings should be short and simple. The basic string generation rules are as follows:
+* <a name="1.4"></a>`1.4` <sup>`implemented:` [ASSS-86](https://alphasss.atlassian.net/browse/ASSS-86)</sup> 
+A high-level of security is *not* a high priority for automatic codes generation. Invitation code strings should be short and simple. The basic string generation rules are as follows:
 
  * Length: 4-characters long.
  * Random combination of only these characters: 0-9, A-Z
  * The UI should display all letters in the codes as capitals.
  * The code is always case insensitive, for example, 'abc1' is identical to 'aBC1'. See also *[Use Case 2 - Register, Alternate Flow E-1. Invitation code validation fails](UC2-Register#e-1-invitation-code-validation-fails)*.
 
-* <a name="1.5"></a>`1.5` A member can generate one code at a time for each click on a button. There are no restrictions on how many codes can a member generate in any single session. However, there will be no bulk generation functionality, whereas a set of multiple invitation codes are generated with each single click.
+* <a name="1.5"></a>`1.5` <sup>`implemented:` [ASSS-87](https://alphasss.atlassian.net/browse/ASSS-87)</sup> 
+A member can generate one code at a time for each click on a button. There are no restrictions on how many codes can a member generate in any single session. However, there will be no bulk generation functionality, whereas a set of multiple invitation codes are generated with each single click.
 
-* <a name="1.6"></a>`1.6` Each invitation code shall be unique. After a code value has been generated and displayed once, the same value may never be generated again – regardless if this code has been used or not.
+* <a name="1.6"></a>`1.6` <sup>`implemented:` [ASSS-88](https://alphasss.atlassian.net/browse/ASSS-88)</sup> 
+Each invitation code shall be unique. After a code value has been generated and displayed once, the same value may never be generated again – regardless if this code has been used or not.
 
-* <a name="1.7"></a>`1.7` In the future, after the large number of available unique codes have been exhausted, the length of the invitation code strings can increase to 5 (then 6, then 7, etc.). Note there are approximately [1.7 million](http://math.stackexchange.com/questions/605450/using-the-english-alphabet-a-z-and-digits-0-9-how-many-combinations-are-possibl) 4-character-long invitation code combinations.
+* <a name="1.7"></a>`1.7` <sup>`implemented:` [ASSS-89](https://alphasss.atlassian.net/browse/ASSS-89)</sup> 
+In the future, after the large number of available unique codes have been exhausted, the length of the invitation code strings can increase to 5 (then 6, then 7, etc.). Note there are approximately [1.7 million](http://math.stackexchange.com/questions/605450/using-the-english-alphabet-a-z-and-digits-0-9-how-many-combinations-are-possibl) 4-character-long invitation code combinations.
 
-* <a name="1.8"></a>`1.8` Any existing invitation code must be invalidated (see `1.6`, above) after it has been used to complete a new member registration.
+* <a name="1.8"></a>`1.8` <sup>`implemented:` [ASSS-90](https://alphasss.atlassian.net/browse/ASSS-90)</sup> 
+Any existing invitation code must be invalidated (see `1.6`, above) after it has been used to complete a new member registration.
 
-* <a name="1.9"></a>`1.9` Any existing invitation code must be invalidated (see 1.6, above) if it has not been used to register a new member within 24 hours from the time of its generation.
+* <a name="1.9"></a>`1.9` <sup>`implemented:` [ASSS-91](https://alphasss.atlassian.net/browse/ASSS-91)</sup> 
+Any existing invitation code must be invalidated (see 1.6, above) if it has not been used to register a new member within 24 hours from the time of its generation.
 
-* <a name="1.25"></a>`1.25` The code expiration time should be a calibratable so that it is easy to adjust it in the future. Do not hard-code the value. Code "defensively" to avoid potential future bugs.
+* <a name="1.25"></a>`1.25` <sup>`implemented:` [ASSS-92](https://alphasss.atlassian.net/browse/ASSS-92)</sup> 
+The code expiration time should be a calibratable so that it is easy to adjust it in the future. Do not hard-code the value. Code "defensively" to avoid potential future bugs.
 
-* <a name="1.10"></a>`1.10` Any code, and its associated information, must be recorded in the database. Here's a minimum set of information to be stored: the pre-member who requested the code, the member who was invited using the code, the pre-member who used the code to complete registration, date-time generated, date-time expired. The information will be used for the purpose of *[Use Case 11 - Grow Reputation]() <sup>TODO: create</sup>*.
+* <a name="1.10"></a>`1.10` <sup>`implemented:` [ASSS-95](https://alphasss.atlassian.net/browse/ASSS-95)</sup> 
+Any code, and its associated information, must be recorded in the database. Here's a minimum set of information to be stored: the pre-member who requested the code, the member who was invited using the code, the pre-member who used the code to complete registration, date-time generated, date-time expired. The information will be used for the purpose of *[Use Case 11 - Grow Reputation]() <sup>TODO: create</sup>*.
 
 ## Notes
 
