@@ -27,7 +27,6 @@
 * [**UC18 - User Settings**](UC18-User-Settings)
 
 ### Software Specifications
-* TODO
 
 ### Development Process
 * [**CONTRIBUTING**](CONTRIBUTING)
