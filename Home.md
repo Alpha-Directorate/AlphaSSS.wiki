@@ -5,7 +5,7 @@ Wiki Navigation
 
 ### [Definitions](Definitions)
 
-### User Requirements
+### Functional Requirements
 
 * [**Global Requirements**](Global-Requirements)
 * [**Use Case Diagram**](Use-Case-Diagram)
