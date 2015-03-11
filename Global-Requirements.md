@@ -27,4 +27,4 @@ We shall treat IP address as private and sensitive personal information. Therefo
 All the visible text on the AlphaSSS WordPress website must be ready for translating and localizing. The internationalization shall follow the principles outlined in the WP codex, such as http://codex.wordpress.org/I18n_for_WordPress_Developers. Any plugins that do not support i18n out-of-the-box shall be modified or extended in such a way that any strings that are visible to website users can be appropriately internationalized and localized.
 
 ## Plugins and Other Extensions
-*TODO: need to list here all the plugins or other extensions/services that we use. Also, need to clean up and remove plugins that we choose* not *to use.*
+*TODO: need to list here all the plugins or other extensions/services that we use. Also, need to clean up and remove plugins that we choose* not *to use. In fact, it might be a good idea to list all the plugins and their purpose on a separate page. Note credits for the plugins, where the credits are deserved!*
