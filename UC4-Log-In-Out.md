@@ -43,7 +43,7 @@ When the non-member clicks on either one of the two "Log-In" links, he/she is re
 The default WordPress logo shall be replaced with AlphaSSS custom logo. See the mockup below. (TODO: need to hire an artist to create a logo.)
 
 <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank"><img src="images/UC4-Log-In-Out-Screen-2.png" alt="Use Case 4, Default WordPress Login Screen Mockup" height="480" width="640" /></a><br>
-**An example mockup of default log-in screen. TODO: Remove the yellow sticky note. Fix this image.** <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank">(Zoom)</a>
+**An example mockup of default log-in screen.** <a href="images/UC4-Log-In-Out-Screen-2.png" target="_blank">(Zoom)</a>
 
 * <a name="4.3"></a>`4.3` <sup>`implemented:` [ASSS-138](https://alphasss.atlassian.net/browse/ASSS-138), [ASSS-139](https://alphasss.atlassian.net/browse/ASSS-139)</sup> 
 If the login is successful *[(S-1)](#s-1-user-has-forgotten-password)*, *[(E-1)](#e-1-login-attempt-failure)*, then the WordPress default behavior continues, and the member is redirected to his Wall tab within BuddyPress/ BuddyBoss default user interface *[(S-2)](#s-2-pre-member-logs-in)*. See the mockup below.
