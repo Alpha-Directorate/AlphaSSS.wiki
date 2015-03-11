@@ -20,6 +20,7 @@
 * [**UC10 - Video Chat**](UC10-Video-Chat)
 * [**UC11 - Rep Points**](UC11-Rep-Points)
 * [**UC12 - Request Invitation**](UC12-Request-Invitation)
+* [**UC13 - Transact**](UC13-Transact)
 * [**UC14 - Browse Listing**](UC14-Browse-Listing)
 * [**UC16 - Present Home**](UC16-Present-Home)
 * [**UC17 - Teams**](UC17-Teams)
