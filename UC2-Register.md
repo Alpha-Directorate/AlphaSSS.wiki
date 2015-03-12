@@ -25,7 +25,7 @@ The use case allows a non-member to become a member by providing only a minimum 
 ## Preconditions
 
 * <a name="2.25"></a>`2.25` <sup>`implemented:` [ASSS-13](https://alphasss.atlassian.net/browse/ASSS-13), [ASSS-14](https://alphasss.atlassian.net/browse/ASSS-14)</sup> 
-This use case can be started by a non-member or a pre-member (see [definitions](Definitions). In fact, since we do not subscribe to the rule *"one account per one person"*, any existing member may log out and start the registration use case again to create a new, separate membership account. See also *[UC4 - Log In/Out, Subflow S-2. Pre-member logs in](UC4-Log-In-Out#s-2-pre-member-logs-in)*.
+This use case can be started by a non-member (see [definitions](Definitions). In fact, since we do not subscribe to the rule *"one account per one person"*, any existing member (or pre-member) may log out and start the registration use case again to create a new, separate membership account. See also *[UC4 - Log In/Out, Subflow S-2. Pre-member logs in](UC4-Log-In-Out#s-2-pre-member-logs-in)*.
 
 ## Main Flow
 
@@ -52,10 +52,10 @@ On the intermediate confirmation page, the non-member must click inside the chec
 **An example mockup of the intermediate registration confirmation.** <a href="images/UC2-Register-Confirmation.png" target="_blank">(Zoom)</a>
 
 * <a name="2.29"></a>`2.29` <sup>`implemented:` [ASSS-142](https://alphasss.atlassian.net/browse/ASSS-142), [ASSS-143](https://alphasss.atlassian.net/browse/ASSS-143)</sup> 
-After the non-member clicks on the "Next" button and proceeds to the final registration page (see the mockup below), the status of the member changes to *pre-member* (see the [definitions](#Definitions)).
+After the non-member clicks on the "Next" button and proceeds to the final registration page (see the mockup below), the non-member now becomes a *pre-member* (see the [definitions](#Definitions)).
 
 * <a name="2.1"></a>`2.1` <sup>`implemented:` [ASSS-25](https://alphasss.atlassian.net/browse/ASSS-25), [ASSS-26](https://alphasss.atlassian.net/browse/ASSS-26)</sup> 
-On the final registration page, the non-member enters and submits the invitation code into the text field (see the mockup below).
+On the final registration page, the pre-member enters and submits the invitation code into the text field (see the mockup below).
 
 * <a name="2.31"></a>`2.31` <sup>`planned:` [ASSS-303](https://alphasss.atlassian.net/browse/ASSS-303), [ASSS-304](https://alphasss.atlassian.net/browse/ASSS-304)</sup> 
 In the event the pre-member does not have an invitation code, she can request it from any member who is currently online by clicking on the link "members online", see the *[Use Case 12 - Request Invitation, Main Flow](UC12-Request-Invitation#main-flow)*. The "Finish" button should be positioned directly below the text input field. See the example mockup below. Also see the *[Use Case 12 - Request Invitation, Subflow S-4. Request the AlphaSSS team to provide invitation code](UC12-Request-Invitation#s-4-request-the-alphasss-team-to-provide-invitation-code)* for a special case handling of this functionality. 
@@ -64,10 +64,10 @@ In the event the pre-member does not have an invitation code, she can request it
 **An example mockup of the final registration step – invitation code submit.** <a href="images/UC2-Register-Step-2.png" target="_blank">(Zoom)</a>
 
 * <a name="2.14"></a>`2.14` <sup>`implemented:` [ASSS-25](https://alphasss.atlassian.net/browse/ASSS-25), [ASSS-26](https://alphasss.atlassian.net/browse/ASSS-26)</sup> 
-The non-member is allowed to submit invalid invitation codes a limited number of times during one session *[(E-1)](#e-1-invitation-code-validation-fails)*.
+The pre-member is allowed to submit invalid invitation codes a limited number of times during one session *[(E-1)](#e-1-invitation-code-validation-fails)*.
 
 * <a name="2.3"></a>`2.3` <sup>`implemented:` [ASSS-27](https://alphasss.atlassian.net/browse/ASSS-27), [ASSS-32](https://alphasss.atlassian.net/browse/ASSS-32)</sup> 
-If a valid invitation code is entered before reaching the maximum guesses number limit *[(E-6)](#e-6-maximum-limit-number-of-code-guessing-attempts-is-exceeded)*, then the non-member continues to the final confirmation page (see the mockup below).
+If a valid invitation code is entered before reaching the maximum guesses number limit *[(E-6)](#e-6-maximum-limit-number-of-code-guessing-attempts-is-exceeded)*, then the pre-member continues to the final confirmation page (see the mockup below).
 
 <a href="images/UC2-Register-Final-Confirmation.png" target="_blank"><img src="images/UC2-Register-Final-Confirmation.png" alt="Use Case 2 Registration, final confirmation." height="480" width="640" /></a><br>
 **An example mockup of the successful registration confirmation.** <a href="images/UC2-Register-Final-Confirmation.png" target="_blank">(Zoom)</a>
@@ -80,7 +80,7 @@ At this juncture, the member has been registered. However, the member is *not* y
 ### S-1. Pre-member submits invitation code at a later time
 
 * <a name="2.26"></a>`2.26` <sup>`implemented:` [ASSS-3](https://alphasss.atlassian.net/browse/ASSS-3), [ASSS-4](https://alphasss.atlassian.net/browse/ASSS-4)</sup> 
-If the non-member successfully completes the main flow sequence of the following steps listed above: *[(2.4)](#2.4)*, *[(2.12)](#2.12)*, *[(2.11)](#2.11)* and *[(2.13)](#2.13)*; then his status changes to pre-member, and he should be able to log in to the site at any future time, see also *[Use Case 4 - Log In/Out, Subflow S-2. Pre-member logs in](UC4-Log-In-Out#s-2-pre-member-logs-in)*. However, until he/she submits the valid invitation code, this non-member can only log in to check if he/she has received an invitation code, and then use it to complete the final registration step. See the example mockup below.
+If the non-member successfully completes the main flow sequence of the following steps listed above: *[(2.4)](#2.4)*, *[(2.12)](#2.12)*, *[(2.11)](#2.11)* and *[(2.13)](#2.13)*; then his status changes to pre-member, and he should be able to log in to the site at any future time, see also *[Use Case 4 - Log In/Out, Subflow S-2. Pre-member logs in](UC4-Log-In-Out#s-2-pre-member-logs-in)*. However, until he/she submits the valid invitation code, this pre-member can only log in to check if he/she has received an invitation code, and then use it to complete the final registration step. See the example mockup below.
 
 * <a name="2.30"></a>`2.30` <sup>`implemented:` [ASSS-146](https://alphasss.atlassian.net/browse/ASSS-146), [ASSS-147](https://alphasss.atlassian.net/browse/ASSS-147)</sup> 
 The system shall display all the invitation codes and the nicknames of the members and invitation codes that were sent to the pre-member. The inserted message with all the expired and valid invitation code(s) should be displayed. The expired code messages should be presented in different styles than the valid invitation code messages. The system will indicate in the message how long ago the message was received. See the example mockup below, and also note the desired time formatting shown in the example.
@@ -113,7 +113,7 @@ The invitation code is *invalid* if:
   See the mockup below.
 
 * <a name="2.24"></a>`2.24` <sup>`implemented:` [ASSS-34](https://alphasss.atlassian.net/browse/ASSS-34), [ASSS-35](https://alphasss.atlassian.net/browse/ASSS-35)</sup> 
-The non-member re-enters the invitation code. The use case continues.
+The pre-member re-enters the invitation code. The use case continues.
 
 <a href="images/UC2-Validation-Invitation-Code.png" target="_blank"><img src="images/UC2-Validation-Invitation-Code.png" alt="Use Case 2, Register, Invitation Code Validation Error example" height="480" width="640" /></a><br>
 **An example mockup showing an invitation code validation error.** <a href="images/UC2-Validation-Invitation-Code.png" target="_blank">(Zoom)</a>
@@ -186,7 +186,7 @@ The non-member re-enters the checkbox. The use case continues.
 ### E-6. Maximum limit number of code guessing attempts is exceeded
 
 * <a name="2.17"></a>`2.17` <sup>`implemented:` [ASSS-36](https://alphasss.atlassian.net/browse/ASSS-36), [ASSS-37](https://alphasss.atlassian.net/browse/ASSS-37)</sup> 
-A non-member has a limited number of invitation code guessing attempts, or errors, that he/she can generate during a single session. (The purpose of this requirement is to discourage users from excessive guessing, or brute-force hacking attacks.)
+A pre-member has a limited number of invitation code guessing attempts, or errors, that he/she can generate during a single session. (The purpose of this requirement is to discourage users from excessive guessing, or brute-force hacking attacks.)
 
 * <a name="2.18"></a>`2.18` <sup>`implemented:` [ASSS-36](https://alphasss.atlassian.net/browse/ASSS-36), [ASSS-37](https://alphasss.atlassian.net/browse/ASSS-37)</sup> 
 If the number of invitation code erroneous submissions *[(E-1)](#e-1-invitation-code-validation-fails)* exceeds a predefined maximum limit, then a new page is displayed with instructions how to obtain a new code and a link/button to "Request Invitation Code", see *[(12.13)](UC12-Request-Invitation.md#12.13)*. Also see requirement *[(2.19)](#2.19)* directly below. The use case ends.
