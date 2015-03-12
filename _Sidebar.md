@@ -31,5 +31,6 @@
 ### Development Process
 * [**CONTRIBUTING**](CONTRIBUTING)
 * [**Installation – Local Environment**](Installation)
+* [**Database Migrations**](Migrations)
 * [**Project Management**](Project-Management)
 * [**Story Points Estimation**](Story-points-definition)
