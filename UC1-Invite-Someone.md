@@ -72,7 +72,7 @@ The system generates a new unique invitation code, and the user interface displa
 <a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank"><img src="images/UC1-Request-Invitation-Generate-Step-2.png" alt=" Use Case 1, Screen 3, manual invitation generation by the member – step 2" height="480" width="640" /></a><br>
 **An example mockup of manual invitation code generation, step 2.** <a href="images/UC1-Request-Invitation-Generate-Step-2.png" target="_blank">(Zoom)</a>
 
-* *NOTE: The member can now deliver the code to the pre-member via any means he/she chooses: by email, by phone, by text message, by bike messenger, by owl, by teleportation, etc. Since all its functionality occurs outside AlphaSSS's system, this is not a requirement*.
+* *NOTE: The member can now deliver the code to the pre-member via any means he/she chooses: by email, by phone, by text message, by bike messenger, by owl, by teleportation, etc. Since all its functionality occurs outside AlphaSSS's system, this is not our functional requirement*.
 
 ### S-2. Two or more users request the code
 
