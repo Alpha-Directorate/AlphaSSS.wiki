@@ -57,7 +57,7 @@ After the non-member clicks on the "Next" button and proceeds to the final regis
 * <a name="2.1"></a>`2.1` <sup>`implemented:` [ASSS-25](https://alphasss.atlassian.net/browse/ASSS-25), [ASSS-26](https://alphasss.atlassian.net/browse/ASSS-26)</sup> 
 On the final registration page, the non-member enters and submits the invitation code into the text field (see the mockup below).
 
-* <a name="2.31"></a>`2.31` <sup>`planned:` [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX), [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX)</sup> 
+* <a name="2.31"></a>`2.31` <sup>`planned:` [ASSS-303](https://alphasss.atlassian.net/browse/ASSS-303), [ASSS-304](https://alphasss.atlassian.net/browse/ASSS-304)</sup> 
 In the event the pre-member does not have an invitation code, she can request it from any member who is currently online by clicking on the link "members online", see the *[Use Case 12 - Request Invitation, Main Flow](UC12-Request-Invitation#main-flow)*. The "Finish" button should be positioned directly below the text input field. See the example mockup below. Also see the *[Use Case 12 - Request Invitation, Subflow S-4. Request the AlphaSSS team to provide invitation code](UC12-Request-Invitation#s-4-request-the-alphasss-team-to-provide-invitation-code)* for a special case handling of this functionality. 
 
 <a href="images/UC2-Register-Step-2.png" target="_blank"><img src="images/UC2-Register-Step-2.png" alt="Use Case 2, Register Step 2, submit invitation code" height="480" width="640" /></a><br>
