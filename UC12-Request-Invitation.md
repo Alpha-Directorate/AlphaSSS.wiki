@@ -81,8 +81,8 @@ If the pre-member executes the "register now" click-through action, then the sys
 * <a name="12.19"></a>`12.19` <sup>`planned:` [ASSS-305](https://alphasss.atlassian.net/browse/ASSS-305), [ASSS-306](https://alphasss.atlassian.net/browse/ASSS-306)</sup> 
 The system should keep track of the number of members which are presently online. If the number of online members is less than some calibratable value (for example MIN_NUMBER_OF_MEMBERS_ONLINE_GET_CODE_ALPHASSS) and the pre-member navigates to the final registration step to submit the code, then the text content and the link below the button should dynamically change. See the example mockup below. Also, see *[Use Case 2 - Register, Main Flow - 2.31](UC2-Register#2.31)*.
 
-* <a name="12.20"></a>`12.20` <sup>`planned:` [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX), [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX)</sup> 
-The calibratable value in *[(12.19)](#12.19)* should be modifiable by the site administrator from the user interface in WP AlphaSSS Invitation plugin settings. The initial default value should be set to 2. (In other words, if there is 1 member online, then the condition is true to display the above message with AlphaSSS link.)
+* <a name="12.20"></a>`12.20` <sup>`planned:` [ASSS-307](https://alphasss.atlassian.net/browse/ASSS-307), [ASSS-308](https://alphasss.atlassian.net/browse/ASSS-308)</sup> 
+The calibratable value in *[(12.19)](#12.19)* should be modifiable by the site administrator from the user interface in WP AlphaSSS Invitation plugin settings. The initial default value should be set to 2. (In other words, if there is 1 member online, then the condition is true to display the message.)
 
 <a href="images/UC12-Request-Invitation-Of-AlphaSSS.png" target="_blank"><img src="images/UC12-Request-Invitation-Of-AlphaSSS.png" alt="Use Case 12, if nobody is online, request AlphaSSS to send the invitation code." height="480" width="640" /></a><br> 
 **An example mockup for special case to request invitation code from AlphaSSS team.** 
