@@ -78,6 +78,9 @@ If the pre-member executes the "register now" click-through action, then the sys
 
 *NOTE: This subflow solves the problem when there are no members currently online. Therefore, the pre-member cannot request the invitation code from an existing member. This scenario is likely to occur during the early growth phase of AlphaSSS membership.*
 
+<a href="images/UC12-Request-Invitation-Of-AlphaSSS.png" target="_blank"><img src="images/UC12-Request-Invitation-Of-AlphaSSS.png" alt="Use Case 12, if nobody is online, request AlphaSSS to send the invitation code." height="480" width="640" /></a><br> 
+**An example mockup for special case to request invitation code from AlphaSSS team.** 
+<a href="images/UC12-Request-Invitation-Of-AlphaSSS.png" target="_blank">(Zoom)</a>
 ## Alternative Flows
 
 ### E-1. Member, to whom request has been sent, is now offline
