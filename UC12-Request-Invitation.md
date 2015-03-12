@@ -76,7 +76,7 @@ If the pre-member executes the "register now" click-through action, then the sys
 
 ### S-4. Request the AlphaSSS team to provide invitation code
 
-*TODO: Need to create mockups and elaborate the strategy for this subflow.*
+*NOTE: This subflow solves the problem when there are no members currently online. Therefore, the pre-member cannot request the invitation code from an existing member. This scenario is likely to occur during the early growth phase of AlphaSSS membership.*
 
 ## Alternative Flows
 
