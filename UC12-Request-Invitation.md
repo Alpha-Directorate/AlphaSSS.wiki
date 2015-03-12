@@ -88,7 +88,7 @@ The calibratable value in *[(12.19)](#12.19)* should be modifiable by the site a
 **An example mockup for special case to request invitation code from AlphaSSS team.** 
 <a href="images/UC12-Request-Invitation-Of-AlphaSSS.png" target="_blank">(Zoom)</a>
 
-* <a name="12.21"></a>`12.21` <sup>`planned:` [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX), [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX)</sup> 
+* <a name="12.21"></a>`12.21` <sup>`planned:` [ASSS-309](https://alphasss.atlassian.net/browse/ASSS-309), [ASSS-310](https://alphasss.atlassian.net/browse/ASSS-310)</sup> 
 The action of clicking on the link "AlphaSSS" should immediately trigger a request to an AlphaSSS "hidden" member. *(TODO: Need to discuss this prior to implementation. What does "hidden" mean exactly, and how do we implement it without too much complexity?)*.
 
 * <a name="12.22"></a>`12.22` <sup>`planned:` [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX), [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX)</sup> 
