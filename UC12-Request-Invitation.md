@@ -68,8 +68,6 @@ When one or more of the members accepts the pre-member's request, only *one* inv
 
 ### S-3. Pre-member clicks to register after code is displayed
 
-* <a name="12.6"></a>`12.6` <sup>`implemented:` [ASSS-110](https://alphasss.atlassian.net/browse/ASSS-110), [ASSS-111](https://alphasss.atlassian.net/browse/ASSS-111)</sup> 
-
 * <a name="12.16"></a>`12.16` <sup>`implemented:` [ASSS-122](https://alphasss.atlassian.net/browse/ASSS-122), [ASSS-123](https://alphasss.atlassian.net/browse/ASSS-123)</sup> 
 During the existing browser session, the pre-member can click on one of the two links leading to the registration pages: (a) the persistent navigation "Register" button or (b) "register now", click-through link in the confirmation message, see *[(12.3)](#12.3)* and the example mockup above.
 
@@ -81,7 +79,7 @@ If the pre-member executes the "register now" click-through action, then the sys
 *NOTE: This subflow solves the problem when there are no members currently online. Therefore, the pre-member cannot request the invitation code from an existing member. This scenario is likely to occur during the early growth phase of AlphaSSS membership.*
 
 * <a name="12.19"></a>`12.19` <sup>`planned:` [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX), [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX)</sup> 
-The system should keep track of the number of members which are presently online. If the number of online members is less than some calibratable value (for example MIN_NUMBER_OF_MEMBERS_ONLINE_GET_CODE_ALPHASSS) and the pre-member navigates to the final registration step to submit the code, then the text content and the link below the button should change. See the example mockup below.
+The system should keep track of the number of members which are presently online. If the number of online members is less than some calibratable value (for example MIN_NUMBER_OF_MEMBERS_ONLINE_GET_CODE_ALPHASSS) and the pre-member navigates to the final registration step to submit the code, then the text content and the link below the button should dynamically change. See the example mockup below. Also, see *[Use Case 2 - Register, Main Flow - 2.31](UC2-Register#2.31)*
 
 * <a name="12.20"></a>`12.20` <sup>`planned:` [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX), [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX)</sup> 
 The calibratable value in *[(12.19)](#12.19)* should be modifiable by the site administrator from the user interface in WP AlphaSSS Invitation plugin settings. The initial default value should be set to 2. (In other words, if there is 1 member online, then the condition is true to display the message and the link above.)
