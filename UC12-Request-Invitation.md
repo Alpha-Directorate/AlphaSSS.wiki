@@ -81,6 +81,11 @@ If the pre-member executes the "register now" click-through action, then the sys
 <a href="images/UC12-Request-Invitation-Of-AlphaSSS.png" target="_blank"><img src="images/UC12-Request-Invitation-Of-AlphaSSS.png" alt="Use Case 12, if nobody is online, request AlphaSSS to send the invitation code." height="480" width="640" /></a><br> 
 **An example mockup for special case to request invitation code from AlphaSSS team.** 
 <a href="images/UC12-Request-Invitation-Of-AlphaSSS.png" target="_blank">(Zoom)</a>
+
+<a href="images/UC12-Request-Invitation-Of-AlphaSSS-Confirmation.png" target="_blank"><img src="images/UC12-Request-Invitation-Of-AlphaSSS-Confirmation.png" alt="Use Case 12. Nobody online. Your invitation code request to AlphaSSS has been sent." height="480" width="640" /></a><br> 
+**An example mockup confirming that pre-member's request for invitation code has been sent to AlphaSSS team.** 
+<a href="images/UC12-Request-Invitation-Of-AlphaSSS-Confirmation.png" target="_blank">(Zoom)</a>
+
 ## Alternative Flows
 
 ### E-1. Member, to whom request has been sent, is now offline
