@@ -82,11 +82,17 @@ If the pre-member executes the "register now" click-through action, then the sys
 The system should keep track of the number of members which are presently online. If the number of online members is less than some calibratable value (for example MIN_NUMBER_OF_MEMBERS_ONLINE_GET_CODE_ALPHASSS) and the pre-member navigates to the final registration step to submit the code, then the text content and the link below the button should dynamically change. See the example mockup below. Also, see *[Use Case 2 - Register, Main Flow - 2.31](UC2-Register#2.31)*
 
 * <a name="12.20"></a>`12.20` <sup>`planned:` [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX), [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX)</sup> 
-The calibratable value in *[(12.19)](#12.19)* should be modifiable by the site administrator from the user interface in WP AlphaSSS Invitation plugin settings. The initial default value should be set to 2. (In other words, if there is 1 member online, then the condition is true to display the message and the link above.)
+The calibratable value in *[(12.19)](#12.19)* should be modifiable by the site administrator from the user interface in WP AlphaSSS Invitation plugin settings. The initial default value should be set to 2. (In other words, if there is 1 member online, then the condition is true to display the above message with AlphaSSS link.)
 
 <a href="images/UC12-Request-Invitation-Of-AlphaSSS.png" target="_blank"><img src="images/UC12-Request-Invitation-Of-AlphaSSS.png" alt="Use Case 12, if nobody is online, request AlphaSSS to send the invitation code." height="480" width="640" /></a><br> 
 **An example mockup for special case to request invitation code from AlphaSSS team.** 
 <a href="images/UC12-Request-Invitation-Of-AlphaSSS.png" target="_blank">(Zoom)</a>
+
+* <a name="12.21"></a>`12.21` <sup>`planned:` [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX), [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX)</sup> 
+The action of clicking on the link "AlphaSSS" should immediately trigger a request to an AlphaSSS "hidden" member. *(TODO: Need to discuss this prior to implementation. What does "hidden" mean exactly, and how do we implement it without too much complexity?)*.
+
+* <a name="12.22"></a>`12.22` <sup>`planned:` [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX), [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX)</sup> 
+At the same time as the message requesting the invitation code is sent to AlphaSSS -- see *[(12.21)](#12.21)* above -- the system will also display an inserted confirmation message at the top of the screen. See the example mockup below. The use case ends.
 
 <a href="images/UC12-Request-Invitation-Of-AlphaSSS-Confirmation.png" target="_blank"><img src="images/UC12-Request-Invitation-Of-AlphaSSS-Confirmation.png" alt="Use Case 12. Nobody online. Your invitation code request to AlphaSSS has been sent." height="480" width="640" /></a><br> 
 **An example mockup confirming that pre-member's request for invitation code has been sent to AlphaSSS team.** 
