@@ -91,7 +91,7 @@ The calibratable value in *[(12.19)](#12.19)* should be modifiable by the site a
 * <a name="12.21"></a>`12.21` <sup>`planned:` [ASSS-309](https://alphasss.atlassian.net/browse/ASSS-309), [ASSS-310](https://alphasss.atlassian.net/browse/ASSS-310)</sup> 
 The action of clicking on the link "AlphaSSS" should immediately trigger a request to an AlphaSSS "hidden" member. *(TODO: Need to discuss this prior to implementation. What does "hidden" mean exactly, and how do we implement it without too much complexity?)*.
 
-* <a name="12.22"></a>`12.22` <sup>`planned:` [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX), [ASSS-XXX](https://alphasss.atlassian.net/browse/ASSS-XXX)</sup> 
+* <a name="12.22"></a>`12.22` <sup>`planned:` [ASSS-311](https://alphasss.atlassian.net/browse/ASSS-311), [ASSS-312](https://alphasss.atlassian.net/browse/ASSS-312)</sup> 
 At the same time as the message requesting the invitation code is sent to AlphaSSS -- see *[(12.21)](#12.21)* above -- the system will also display an inserted confirmation message at the top of the screen. See the example mockup below. The use case ends.
 
 <a href="images/UC12-Request-Invitation-Of-AlphaSSS-Confirmation.png" target="_blank"><img src="images/UC12-Request-Invitation-Of-AlphaSSS-Confirmation.png" alt="Use Case 12. Nobody online. Your invitation code request to AlphaSSS has been sent." height="480" width="640" /></a><br> 
