@@ -88,8 +88,8 @@ Note that the screen to submit the invitation code following the successful pre-
 * <a name="4.11"></a>`4.11` <sup>`planned:` [ASSS-206](https://alphasss.atlassian.net/browse/ASSS-206), [ASSS-207](https://alphasss.atlassian.net/browse/ASSS-207)</sup> 
 After successful login, the screen to submit the invitation code is accessible only to pre-members. It must not be accessible to non-members or regular members.
 
-<a href="images/UC4-Log-In-Out-Pre-Member.png" target="_blank"><img src="images/UC4-Log-In-Out-Pre-Member.png" alt="After a pre-member logs in, the page allows only submission of the invitation code" height="480" width="640" /></a><br>
-**An example mockup following pre-member successful login.** <a href="images/UC4-Log-In-Out-Pre-Member.png" target="_blank">(Zoom)</a>
+<a href="images/UC2-Register-Step-2.png" target="_blank"><img src="images/UC2-Register-Step-2.png" alt="After a pre-member logs in, the page allows only submission of the invitation code" height="480" width="640" /></a><br>
+**An example mockup following pre-member successful login.** <a href="images/UC2-Register-Step-2.png" target="_blank">(Zoom)</a>
 
 ## Alternative Flows
 
