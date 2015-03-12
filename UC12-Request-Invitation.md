@@ -11,6 +11,7 @@ The only way to join AlphaSSS is by invitation. This use case provides a mechani
 * [**Subflows**](#subflows)
   * [**S-1. Several "Request Invitation" buttons clicked**](#s-1-several-request-invitation-buttons-clicked)
   * [**S-3. Pre-member clicks to register after code is displayed**](#s-3-pre-member-clicks-to-register-after-code-is-displayed)
+  * [**S-4. Request the AlphaSSS team to provide invitation code**](#s-4-request-the-alphasss-team-to-provide-invitation-code)
 * [**Alternative Flows**](#alternative-flows)
   * [**E-1. Member, to whom request has been sent, is now offline**](#e-1-member-to-whom-request-has-been-sent-is-now-offline)
 * [**System Requirements**](#system-requirements)  
@@ -72,6 +73,10 @@ During the existing browser session, the pre-member can click on one of the two 
 
 * <a name="12.17"></a>`12.17` <sup>`planned:` [ASSS-124](https://alphasss.atlassian.net/browse/ASSS-124), [ASSS-125](https://alphasss.atlassian.net/browse/ASSS-125)</sup> 
 If the pre-member executes the "register now" click-through action, then the system shall pass the invitation code to pre-populate the appropriate registration form so that the user does not have to enter the code manually. See also *[Use Case 2 - Register, Main Flow](UC2-Register#main-flow)* or *[Use Case 2 - Register, Subflow S-1. Pre-member submits invitation code at a later time](UC2-Register#s-1-pre-member-submits-invitation-code-at-a-later-time)*. The use case ends.
+
+### S-4. Request the AlphaSSS team to provide invitation code
+
+*TODO: Need to create mockups and elaborate the strategy for this subflow.*
 
 ## Alternative Flows
 
