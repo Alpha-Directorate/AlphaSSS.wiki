@@ -85,7 +85,7 @@ Following the pre-member's log in action, she is immediately redirected to the s
 * <a name="4.10"></a>`4.10` <sup>`implemented:` [ASSS-204](https://alphasss.atlassian.net/browse/ASSS-204), [ASSS-205](https://alphasss.atlassian.net/browse/ASSS-205)</sup> 
 Note that the screen to submit the invitation code following the successful pre-member login action must have different text content from the final step of the registration. Therefore, these i18n key/value pairs are different from the registration flow i18n key/value pairs. See *[Use Case 2 – Register, Main Flow – 2.1](UC2-Register#e-1-invitation-code-validation-fails#2.1)* and the mockup below.
 
-* <a name="4.11"></a>`4.11` <sup>`planned:` [ASSS-206](https://alphasss.atlassian.net/browse/ASSS-206), [ASSS-207](https://alphasss.atlassian.net/browse/ASSS-207)</sup> 
+* <a name="4.11"></a>`4.11` <sup>`implemented:` [ASSS-206](https://alphasss.atlassian.net/browse/ASSS-206), [ASSS-207](https://alphasss.atlassian.net/browse/ASSS-207)</sup> 
 After successful login, the screen to submit the invitation code is accessible only to pre-members. It must not be accessible to non-members or regular members. See also *[Use Case 2 – Register, Main Flow – 2.31](UC2-Register#2.31)*.
 
 <a href="images/UC2-Register-Step-2.png" target="_blank"><img src="images/UC2-Register-Step-2.png" alt="After a pre-member logs in, the page allows only submission of the invitation code" height="480" width="640" /></a><br>
