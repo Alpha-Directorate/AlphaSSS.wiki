@@ -31,7 +31,7 @@ Only the following fields are made viewable to everyone by default.
   * "About." By default, the value is empty.
 There are no other user profile values. (This is for our first public release. In the future, we will be adding more.) See the example mockup below.
 
-* <a name="5.4"></a>`5.4` <sup>`planned:` [ASSS-183](https://alphasss.atlassian.net/browse/ASSS-183), [ASSS-184](https://alphasss.atlassian.net/browse/ASSS-184)</sup> 
+* <a name="5.4"></a>`5.4` <sup>`implemented:` [ASSS-183](https://alphasss.atlassian.net/browse/ASSS-183), [ASSS-184](https://alphasss.atlassian.net/browse/ASSS-184)</sup> 
 By default, the profile image shall be a default silhouette (TODO: prepare an image artwork). The image is editable through the default Change Profile Photo UI. Also, the same image, but appropriately resized, must be displayed in the right corner of the WordPress top-bar navigation. See the example mockup below. (Note: this requirement 5.4 is just the default WordPress behavior, so no work is expected. However, I believe the clarification is important.)
 
 * <a name="5.3"></a>`5.3` <sup>`planned:` [ASSS-185](https://alphasss.atlassian.net/browse/ASSS-185), [ASSS-186](https://alphasss.atlassian.net/browse/ASSS-186)</sup> 
