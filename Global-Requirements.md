@@ -8,7 +8,7 @@
 
 ## User Interface
 
-* <a name="G1"></a>`G1` <sup>`planned:` [ASSS-199](https://alphasss.atlassian.net/browse/ASSS-199)</sup> 
+* <a name="G1"></a>`G1` <sup>`implemented:` [ASSS-199](https://alphasss.atlassian.net/browse/ASSS-199)</sup> 
 **Responsive Web Design (RWD).**  
 The User Interface (UI) shall be responsive and follow the fundamental RWD precepts. Because we use the [BuddyBoss]( http://www.buddyboss.com/product/buddyboss-theme/) theme, we will assume that it satisfies RWD principles as advertised. In addition, we will also assume that the following 2 plugins which we use: [BuddyBoss Media](http://www.buddyboss.com/product/buddyboss-media/) and [BuddyBoss Wall](http://www.buddyboss.com/product/buddyboss-wall/) likewise satisfy the rules of RWD. However, it is important to test and verify that *any* UI customizations added to BuddyBoss and related plugins do not break the responsiveness or functionality of the UI. Note that this global requirement cannot be completed as a single task; it must be retested continually as new UI elements are added, removed or otherwise modified from the original.
 
