@@ -94,8 +94,8 @@ The action of clicking on the link "AlphaSSS" should immediately trigger a reque
 * <a name="12.22"></a>`12.22` <sup>`planned:` [ASSS-311](https://alphasss.atlassian.net/browse/ASSS-311), [ASSS-312](https://alphasss.atlassian.net/browse/ASSS-312)</sup> 
 The action of clicking on the link "AlphaSSS" should immediately trigger the system to deliver and display a valid invitation code to the pre-member. The code should be displayed in a dynamically inserted message at the top of the screen. See the example mockup below. The use case ends.
 
-<a href="images/UC12-Request-Invitation-Of-AlphaSSS-Confirmation.png" target="_blank"><img src="images/UC12-Request-Invitation-Of-AlphaSSS-Confirmation.png" alt="Use Case 12. Nobody online. Your invitation code request to AlphaSSS has been sent." height="480" width="640" /></a><br> 
-**An example mockup confirming that pre-member's request for invitation code has been sent to AlphaSSS team.** 
+<a href="images/UC12-Request-Invitation-Of-AlphaSSS-Confirmation.png" target="_blank"><img src="images/UC12-Request-Invitation-Of-AlphaSSS-Confirmation.png" alt="Use Case 12. Nobody online. The code has been auto-generated." height="480" width="640" /></a><br> 
+**An example mockup showing auto-generated invitation code.** 
 <a href="images/UC12-Request-Invitation-Of-AlphaSSS-Confirmation.png" target="_blank">(Zoom)</a>
 
 ## Alternative Flows
