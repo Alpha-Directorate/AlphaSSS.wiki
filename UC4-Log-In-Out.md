@@ -79,7 +79,7 @@ If a user clicks/ taps on the WordPress default "Lost your password?" link, then
 
 ### S-2. Pre-member logs in
 
-* <a name="4.9"></a>`4.9` <sup>`planned:` [ASSS-202](https://alphasss.atlassian.net/browse/ASSS-202), [ASSS-203](https://alphasss.atlassian.net/browse/ASSS-203)</sup> 
+* <a name="4.9"></a>`4.9` <sup>` implemented:` [ASSS-202](https://alphasss.atlassian.net/browse/ASSS-202), [ASSS-203](https://alphasss.atlassian.net/browse/ASSS-203)</sup> 
 Following the pre-member's log in action, she is immediately redirected to the screen where she can submit the invitation code, see also *[Use Case 2 – Register, Main Flow – 2.1](UC2-Register#2.1)*. Note the same exact rules apply to the invitation code validation as listed in *[Use Case 2 – Register, Alternate Flow E-1. Invitation code validation fails](UC2-Register#e-1-invitation-code-validation-fails)*. The use case continues.
 
 * <a name="4.10"></a>`4.10` <sup>`implemented:` [ASSS-204](https://alphasss.atlassian.net/browse/ASSS-204), [ASSS-205](https://alphasss.atlassian.net/browse/ASSS-205)</sup> 
