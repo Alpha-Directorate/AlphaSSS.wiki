@@ -71,7 +71,7 @@ Regardless of the state, the dynamic navigation elements "Logout" shall never be
 
 TODO. Because email is not collected (considered a private and personal piece of data), a brand-new strategy for password recovery/ reset must be devised. The following requirement is only temporary and does not solve the inherent problem.
 
-* <a name="4.14"></a>`4.14` <sup>`planned:` [ASSS-266](https://alphasss.atlassian.net/browse/ASSS-266), [ASSS-267](https://alphasss.atlassian.net/browse/ASSS-267)</sup> 
+* <a name="4.14"></a>`4.14` <sup>`implemented:` [ASSS-266](https://alphasss.atlassian.net/browse/ASSS-266), [ASSS-267](https://alphasss.atlassian.net/browse/ASSS-267)</sup> 
 If a user clicks/ taps on the WordPress default "Lost your password?" link, then the user will be redirected to a simple static page containing only some text content. For the first temporary implementation, use any random text (3 or 4 paragraphs). See the example mockup below.
 
 <a href="images/UC4-Log-In-Out-Lost-Password-Temp.png" target="_blank"><img src="images/UC4-Log-In-Out-Lost-Password-Temp.png" alt="Use Case 4, Temporary Screen with Explanation for Lost Your Password" height="250" width="640" /></a><br>
