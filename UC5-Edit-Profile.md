@@ -24,7 +24,7 @@ The pre-member or member must have successfully logged in, before this use case 
 * <a name="5.1"></a>`5.1` <sup>`implemented:` [ASSS-179](https://alphasss.atlassian.net/browse/ASSS-179), [ASSS-180](https://alphasss.atlassian.net/browse/ASSS-180)</sup> 
 The use case is started by a pre-member or member (further referred to as a "user") clicking/tapping on the "Edit My Profile" selection in the WP top-bar navigation menu. Upon this action, the user shall be always redirected to the "View" tab in the Profile section. See the example mockup below.
 
-* <a name="5.2"></a>`5.2` <sup>`planned:` [ASSS-181](https://alphasss.atlassian.net/browse/ASSS-181), [ASSS-182](https://alphasss.atlassian.net/browse/ASSS-182)</sup> 
+* <a name="5.2"></a>`5.2` <sup>`implemented:` [ASSS-181](https://alphasss.atlassian.net/browse/ASSS-181), [ASSS-182](https://alphasss.atlassian.net/browse/ASSS-182)</sup> 
 Only the following fields are made viewable to everyone by default.
   * "Nickname." By default, the value is set to the Nickname the user has chosen during the first step of the registration flow. See *[Use Case 2, Register, Main Flow](UC2-Register#main-flow)*.
   * "Display Name." By default, the value is set to be identical to Nickname.
