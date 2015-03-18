@@ -43,8 +43,8 @@ Profile User Interface (UI) shall have tooltips that present useful explanatory 
 **An example mockup of default profile view with a tooltip hover event.** <a href="images/UC5-Edit-Profile-View.png" target="_blank">(Zoom)</a>
 
 * <a name="5.5"></a>`5.5` <sup>`planned:` [ASSS-187](https://alphasss.atlassian.net/browse/ASSS-187), [ASSS-188](https://alphasss.atlassian.net/browse/ASSS-188)</sup> 
-When the "Edit" tab is selected, the following information shall be displayed (see also the example mockup below):
-  * Nickname. Display only, non-editable. The nickname is created when the non-member status changes to pre-member; see *[Use Case 2, Register, Main Flow – 2.29](UC2-Register#2.29)*. (Nomenclature note: our term "nickname" is functionally identical to the WP term "username", which is also non-editable; therefore no customization is needed here.)
+When the "Edit" tab is selected, the following information shall be displayed (see also the example mockup below). There should be no additional data entry input elements on the profile edit form, other than these listed below: 
+  * Nickname. Shown here for display only, non-editable text label. Note that the nickname is created when the non-member status changes to pre-member; see *[Use Case 2, Register, Main Flow – 2.29](UC2-Register#2.29)*. (Nomenclature note: our term "nickname" is functionally identical to the WP term "username", which is also non-editable; therefore no customization is needed here.)
   * Display Name. Editable. See *[(5.7)](#5.7)* below.
   * About. Editable. See *[(5.8)](#5.8)* below.
 
