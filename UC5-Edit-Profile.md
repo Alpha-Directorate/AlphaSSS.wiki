@@ -22,7 +22,7 @@ The pre-member or member must have successfully logged in, before this use case 
 ## Main Flow
 
 * <a name="5.1"></a>`5.1` <sup>`implemented:` [ASSS-179](https://alphasss.atlassian.net/browse/ASSS-179), [ASSS-180](https://alphasss.atlassian.net/browse/ASSS-180)</sup> 
-The use case is started by a pre-member or member (further referred to as a "user") clicking/tapping on the "Edit My Profile" selection in the WP top-bar navigation menu. Upon this action, the user shall be always redirected to the "View" tab in the Profile section. See the example mockup below.
+The use case is started by a pre-member or member (further referred to as a "user") clicking/tapping on the "Profile" selection in the WP top-bar navigation menu. Upon this action, the user shall be always redirected to the "View" tab in the Profile section. See the example mockup below.
 
 * <a name="5.2"></a>`5.2` <sup>`implemented:` [ASSS-181](https://alphasss.atlassian.net/browse/ASSS-181), [ASSS-182](https://alphasss.atlassian.net/browse/ASSS-182)</sup> 
 Only the following fields are made viewable to everyone by default.
