@@ -34,7 +34,7 @@ There are no other user profile values. (This is for our first public release. I
 * <a name="5.4"></a>`5.4` <sup>`implemented:` [ASSS-183](https://alphasss.atlassian.net/browse/ASSS-183), [ASSS-184](https://alphasss.atlassian.net/browse/ASSS-184)</sup> 
 By default, the profile image shall be a default silhouette (TODO: prepare an image artwork). The image is editable through the default Change Profile Photo UI. Also, the same image, but appropriately resized, must be displayed in the right corner of the WordPress top-bar navigation. See the example mockup below. (Note: this requirement 5.4 is just the default WordPress behavior, so no work is expected. However, I believe the clarification is important.)
 
-* <a name="5.3"></a>`5.3` <sup>`planned:` [ASSS-185](https://alphasss.atlassian.net/browse/ASSS-185), [ASSS-186](https://alphasss.atlassian.net/browse/ASSS-186)</sup> 
+* <a name="5.3"></a>`5.3` <sup>`implemented:` [ASSS-185](https://alphasss.atlassian.net/browse/ASSS-185), [ASSS-186](https://alphasss.atlassian.net/browse/ASSS-186)</sup> 
 Profile User Interface (UI) shall have tooltips that present useful explanatory information on cursor hover events. The question mark should be a graphic icon (TODO: prepare an image artwork). See the example mockup below. Note: for basic reference on tooltips, please see [Wikipedia article](http://en.wikipedia.org/wiki/Tooltip) and [jQuery docs](http://jqueryui.com/tooltip/).
 
 *TODO: Update images for consistency. Left-side navigation has changed. However, this use case is not affected by the change.* 
