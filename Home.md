@@ -1,7 +1,7 @@
 [Wiki Navigation](Home)
 -------
 
-### [The Vision (Big Picture)](Overview-or-Big-Picture)
+### [Mission Statement](Mission-Statement)
 
 ### [Definitions](Definitions)
 
