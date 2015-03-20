@@ -32,5 +32,6 @@
 * [**CONTRIBUTING**](CONTRIBUTING)
 * [**Installation – Local Environment**](Installation)
 * [**Database Migrations**](Migrations)
+* [**Internalization**](Internalization)
 * [**Project Management**](Project-Management)
 * [**Story Points Estimation**](Story-points-definition)
