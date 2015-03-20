@@ -1,5 +1,4 @@
-The mission of AlphaSSS Self-governing Social Space is to create an open-source, scalable web application -- a vibrant online community-nation. AlphaSSS shall be created, maintained and democratically governed not by a corporation, but by the members themselves.
-
-Notwithstanding the unstable world we live in, we shall build a social framework of mutual harmony, respect and generosity.
-
-We shall pursue policy of democratic free speech, as defined by our Constitution. We shall devise a cryptocurrency payment system to enable lawful trade within the community. We shall shield the community from any potential 3rd party privacy abuse by maintaining strict data security, anonymity and privacy.
+The mission of AlphaSSS Self-governing Social Space is to create an open-source, scalable web application -- a team-centric, community-nation.
+* AlphaSSS shall be created, maintained and democratically governed by its members; not by a company. The members shall draft a Constitution (aka "Terms of Service") by which the community shall govern its doings.
+* We shall encourage team-centric social activism around any lawful worthy causes, big or small, and we will devise features to fundraise.
+* We shall emphasize anonymity and privacy, for they encourage the freedom of speech and expression, which are so fundamental in high-functioning democracies.
