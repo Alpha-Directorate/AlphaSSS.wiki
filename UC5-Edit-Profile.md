@@ -75,7 +75,7 @@ The "About" field shall accept maximum of 140 characters (tweet-size). Below the
 <a href="images/UC5-Edit-Profile-Area-Validation.png" target="_blank"><img src="images/UC5-Edit-Profile-Area-Validation.png" alt="Use Case 5, User Profile Edit Area Validation" height="479" width="640" /></a><br>
 **An example mockup of user profile "Edit" area with validation.** <a href="images/UC5-Edit-Profile-Area-Validation.png" target="_blank">(Zoom)</a>
 
-* <a name="5.13"></a>`5.13` <sup>`planned:` [ASSS-212](https://alphasss.atlassian.net/browse/ASSS-212), [ASSS-213](https://alphasss.atlassian.net/browse/ASSS-213)</sup> 
+* <a name="5.13"></a>`5.13` <sup>`implemented:` [ASSS-212](https://alphasss.atlassian.net/browse/ASSS-212), [ASSS-213](https://alphasss.atlassian.net/browse/ASSS-213)</sup> 
 "Change Profile Photo" tab area is the BuddyPress/ BuddyBoss the default carryover behavior. Initially, the profile photo is the default silhouette unless changed by the user. (TODO: create the silhouette artwork.)
 
 ## Subflows
