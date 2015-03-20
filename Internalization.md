@@ -5,4 +5,5 @@ Poedit is  one of the best and easiest translations editor for translating apps 
 After instalation you can begin translation. We will describe how to translate one of the alphass plugins in detail. For example you want to translate *alphasss-top-bar* plugin. To do it you should:
 
 1. Start PoEdit. New window should appear.
-2. 
+
+2. Press File/New Catalog and new window should popup.
