@@ -6,4 +6,4 @@ After instalation you can begin translation. We will describe how to translate o
 
 1. Start PoEdit. New window should appear.
 
-2. Press File/New Catalog and new window should popup.
+2. Press *File/New Catalog* and new window should popup.
