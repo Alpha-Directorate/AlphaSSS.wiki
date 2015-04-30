@@ -1,5 +1,9 @@
 # Flow of Events for *Teams* Use Case 17
-
+<br>
+<br>
+_Note this document is no longer maintained here. See the [AlphaSSS Confluence wiki](https://alphasss.atlassian.net/wiki/display/REQ/Use+Case+17+-+Create+Group) for any further documentation updates._
+<br>
+<br>
 ## Brief Description
 
 This use case is a simplified carryover functionality of BuddyPress. The term "Groups" should be globally replaced by "Teams". A few screens of "Team Creation" flow have been removed (considered as unnecessary).
