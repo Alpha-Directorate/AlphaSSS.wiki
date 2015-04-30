@@ -1,5 +1,9 @@
 # Flow of Events for *Register* Use Case 2
-
+<br>
+<br>
+_Note this document is no longer maintained here. See the [AlphaSSS Confluence wiki](https://alphasss.atlassian.net/wiki/display/REQ/Use+Case+2+-+Register) for any further documentation updates._
+<br>
+<br>
 ## Brief Description
 
 The use case allows a non-member to become a member by providing only a minimum amount of necessary information: nickname and password. To join AlphaSSS, one must have an invitation code. Personal information is **not** collected.
