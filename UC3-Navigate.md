@@ -1,5 +1,9 @@
 # Flow of Events for *Navigate* Use Case 3
-
+<br>
+<br>
+_Note this document is no longer maintained here. See the [AlphaSSS Confluence wiki](https://alphasss.atlassian.net/wiki/display/REQ/Use+Case+3+-+Navigate) for any further documentation updates._
+<br>
+<br>
 ## Brief Description
 
 This use case describes top-level navigation actions by different user types. As much as possible, the lower-level functionality is carried over from WordPress, BuddyPress and/or BuddyBoss. Customized behaviors are described in other use cases as explained below.
