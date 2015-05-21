@@ -17,7 +17,7 @@
 * [**UC6 - Search**](UC6-Search)
 * [**UC7 - Blog**](UC7-Blog)
 * [**UC8 - Forum**](UC8-Forum)
-* [**UC10 - Video Chat**](UC10-Video-Chat)
+* [**UC10 - AV Chat**](UC10-AV-Chat)
 * [**UC11 - Rep Points**](UC11-Rep-Points)
 * [**UC12 - Request Invitation**](UC12-Request-Invitation)
 * [**UC13 - Transact**](UC13-Transact)
