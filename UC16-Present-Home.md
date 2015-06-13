@@ -9,5 +9,9 @@ The use case is crucial since it creates the first impression of our services to
 
 None. The home page is visible to anybody in the world.  
   
-*TODO: This use case is a stub. Need more thinking and more ideas.*
+<br>
+<br>
+_Note this document is no longer maintained here. See [AlphaSSS Home Page](https://alphasss.atlassian.net/wiki/display/REQ/AlphaSSS+Home+Page) document in Altassian Confluence for any further documentation updates._
+<br>
+<br>
 
