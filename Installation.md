@@ -17,7 +17,7 @@ Download and Install [Vagrant](https://www.vagrantup.com/downloads.html)
 
 Clone repository (if didn't before)
 ```bash
-git clone --recursive https://github.com/Alpha-Directorate/AlphaSSS alphasss.dev
+git clone --recursive -b development https://bitbucket.org/AlphaSSS/alpha-sss alphasss.dev
 ```
 Go to project folder
 ```bash
