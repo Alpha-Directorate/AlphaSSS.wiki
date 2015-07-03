@@ -23,10 +23,10 @@ Go to project folder
 ```bash
 cd alphasss.dev
 ```
-Add CodeSniffer hooks to git
+Add theme migrations
 ```bash
-cp ./hooks/pre-commit .git/hooks
-chmod +x .git/hooks/pre-commit
+cp ./hooks/post-merge .git/hooks
+chmod +x .git/hooks/post-merge
 ```
 Open .git/hooks/pre-commit file for edit and setup path to CodeSniffer like:
 ```nano
