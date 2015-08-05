@@ -17,7 +17,7 @@
 * [**UC6 - Search**](UC6-Search)
 * [**UC7 - Blog**](UC7-Blog)
 * [**UC8 - Forum**](UC8-Forum)
-* [**UC10 - Request Talk Session**](https://alphasss.atlassian.net/wiki/display/REQ/Use+Case+10++-+Request+Talk+Session)
+* [**UC10 - Request Talk Session**](UC10-Request-Talk-Session)
 * [**UC11 - Rep Points**](UC11-Rep-Points)
 * [**UC12 - Request Invitation**](UC12-Request-Invitation)
 * [**UC13 - Transact**](UC13-Transact)
